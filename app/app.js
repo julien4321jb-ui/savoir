@@ -94,8 +94,9 @@ function daily() {
     while (pick.length < (CFG.dailyNew || 5) && queues.some(q => q.length)) for (const q of queues) if (q.length && pick.length < (CFG.dailyNew || 5)) pick.push(q.shift().id);
     S.daily = { d: today(), ids: pick }; save();
   }
+  // Une carte faite disparaît de la sélection : une nouvelle carte une fois lue, une révision une fois reprogrammée.
   const due = CARDS.filter(c => isDue(c.id) && !S.daily.ids.includes(c.id));
-  return [...due, ...S.daily.ids.map(id => BY_ID.get(id)).filter(Boolean)];
+  return [...due, ...S.daily.ids.filter(id => !S.read[id] || isDue(id)).map(id => BY_ID.get(id)).filter(Boolean)];
 }
 
 // ---------- Accueil ----------
@@ -215,7 +216,16 @@ reader.addEventListener('scroll', () => { const m = reader.scrollHeight - reader
 body.addEventListener('click', e => {
   const link = e.target.closest('[data-open]');
   if (link) { e.preventDefault(); openCard(link.dataset.open); return; }
-  if (e.target.id === 'nextBtn') { const i = view.indexOf(cur.id); openCard(view[(i + 1) % view.length]); return; }
+  if (e.target.id === 'nextBtn') {
+    if (inToday()) {
+      // Sélection du jour : on passe à la prochaine carte encore à faire, ou on revient à l'accueil.
+      const left = daily().map(c => c.id).filter(id => id !== cur.id);
+      if (!left.length) { closeCard(); return; }
+      const after = view.slice(view.indexOf(cur.id) + 1).find(id => left.includes(id));
+      openCard(after || left[0]); return;
+    }
+    const i = view.indexOf(cur.id); openCard(view[(i + 1) % view.length]); return;
+  }
   const b = e.target.closest('.opts button'); if (!b) return;
   const qd = b.closest('.q'); if (qd.dataset.done) return; qd.dataset.done = 1;
   const q = cur.quiz[+qd.dataset.q], j = +b.dataset.j;
@@ -225,6 +235,7 @@ body.addEventListener('click', e => {
   answered++;
   if (answered === cur.quiz.length) finish();
 });
+const inToday = () => filter === 'today' && !query;
 function finish() {
   const m = $('srsMsg'); m.hidden = false;
   const r = S.srs[cur.id];
@@ -239,6 +250,7 @@ function finish() {
   if (!S.read[cur.id]) S.read[cur.id] = today();
   if (!S.days.includes(today())) S.days.push(today());
   save(); stats();
+  if (inToday() && !daily().some(c => c.id !== cur.id)) $('nextBtn').textContent = "Sélection terminée — retour à l'accueil";
 }
 
 // ---------- Sauvegarde ----------

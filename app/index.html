@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Savoir</title>
+<meta name="description" content="Une micro-leçon par jour, dans plein de domaines.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1217" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Savoir">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="top"><h1>Sa<i>v</i>oir</h1><span class="note" id="count"></span></div>
+  <div class="stats">
+    <div class="stat"><b id="sRead">0</b><span>cartes lues</span></div>
+    <div class="stat"><b id="sStreak">0</b><span>jours d'affilée</span></div>
+    <div class="stat"><b id="sRev">0</b><span>à réviser aujourd'hui</span></div>
+  </div>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <div class="cats" id="cats" role="toolbar" aria-label="Filtres et catégories"></div>
+</header>
+
+<main class="wrap">
+  <input id="q" type="search" placeholder="Rechercher une carte, un mot…" aria-label="Rechercher" autocomplete="off">
+  <p class="sec" id="secTitle">Ta sélection du jour</p>
+  <div class="list" id="list"><p class="empty">Chargement des cartes…</p></div>
+  <button class="more" id="more" hidden>Afficher plus de cartes</button>
+</main>
+
+<section class="bk wrap" aria-labelledby="bkTitle">
+  <h2 id="bkTitle">Sauvegarde</h2>
+  <p>Ta progression (cartes lues, révisions, favoris) est enregistrée uniquement sur ce téléphone. Exporte-la de temps en temps dans un fichier (dans Fichiers, Drive, ou envoyé par mail à toi-même) : tu pourras tout restaurer sur un autre appareil.</p>
+  <div class="row">
+    <button class="primary" id="bkExport">Exporter ma progression</button>
+    <label class="btn" for="bkFile">Importer un fichier</label>
+    <input type="file" id="bkFile" accept="application/json,.json" hidden>
+  </div>
+  <details>
+    <summary>Secours : code à copier-coller</summary>
+    <textarea id="bkCode" placeholder="Ton code de sauvegarde apparaît ici. Pour restaurer, colle un code puis touche Restaurer." aria-label="Code de sauvegarde"></textarea>
+    <div class="row"><button id="bkCopy">Copier le code</button><button id="bkLoad">Restaurer depuis le code</button></div>
+  </details>
+  <p id="bkMsg" aria-live="polite"></p>
+  <p class="ver" id="ver"></p>
+</section>
+
+<section id="reader" aria-modal="true" role="dialog" aria-label="Carte">
+  <div class="rbar"><div class="wrap"><button id="close" aria-label="Fermer">✕</button><div class="prog"><i id="bar"></i></div><span class="meta" id="pos"></span><button id="fav" aria-pressed="false" aria-label="Ajouter aux favoris" style="font-size:24px">☆</button></div></div>
+  <div id="body"></div>
+</section>
+
+</body>
+</html>

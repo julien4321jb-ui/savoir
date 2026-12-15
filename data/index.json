@@ -1,0 +1,83 @@
+{
+ "rev": "2026-12-15-9",
+ "files": [
+  {
+   "f": "2026-12-15.json",
+   "n": 9
+  }
+ ],
+ "cards": [
+  {
+   "id": "pourquoi-ciel-bleu",
+   "cat": "science",
+   "fmt": "lecon",
+   "title": "Pourquoi le ciel est bleu… et pas violet ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "memoire-poisson-rouge",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Le poisson rouge n'a que 3 secondes de mémoire",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "meteo-ou-climat",
+   "cat": "science",
+   "fmt": "comparaison",
+   "title": "Météo ou climat : quelle différence ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "conseil-securite-onu",
+   "cat": "geo",
+   "fmt": "serie",
+   "title": "Le Conseil de sécurité de l'ONU, comment ça marche ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "nombre-especes-terre",
+   "cat": "nature",
+   "fmt": "chiffre",
+   "title": "Combien d'espèces vivent sur Terre ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "arctique-revendications",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Arctique : qui revendique quoi ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "message-traverse-internet",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment un message traverse Internet ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "zero-virgule-neuf-egal-un",
+   "cat": "maths",
+   "fmt": "vrai-faux",
+   "title": "0,999… (avec des 9 à l'infini) est égal à 1",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "origine-signes-zodiaque",
+   "cat": "astro",
+   "fmt": "lecon",
+   "title": "D'où viennent les 12 signes du zodiaque ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  }
+ ]
+}

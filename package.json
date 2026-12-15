@@ -1,0 +1,10 @@
+{
+  "name": "savoir",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "index": "node scripts/build-index.mjs",
+    "test:offline": "node scripts/test-offline.mjs"
+  }
+}

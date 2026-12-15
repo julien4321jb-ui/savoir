@@ -1,0 +1,311 @@
+'use strict';
+// Savoir — app d'apprentissage. Tout tourne dans le téléphone : la progression ne le quitte jamais.
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+// ---------- Dates (format AAAA-MM-JJ, heure locale) ----------
+// ?date=AAAA-MM-JJ dans l'adresse permet de simuler un autre jour (tests).
+const FAKE = new URLSearchParams(location.search).get('date');
+const ymd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const parse = s => new Date(s + 'T12:00:00');
+const today = () => (FAKE && /^\d{4}-\d{2}-\d{2}$/.test(FAKE)) ? FAKE : ymd(new Date());
+const shift = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return ymd(d); };
+const daysBetween = (a, b) => Math.round((parse(b) - parse(a)) / 864e5);
+
+// ---------- Progression (localStorage, avec numéro de version) ----------
+const KEY = 'savoir';
+const DATA_VERSION = 1;
+const blank = () => ({ v: DATA_VERSION, read: {}, days: [], srs: {}, fav: {}, daily: { d: '', ids: [] }, known: 0 });
+function migrate(d) {
+  if (!d || typeof d !== 'object' || !d.read || typeof d.read !== 'object') throw new Error('format');
+  // v0 = prototype : read/fav en 1, "wrong" à convertir en révisions dues.
+  if (!d.v) {
+    d.srs = d.srs || {};
+    for (const id in d.wrong || {}) if (!d.srs[id]) d.srs[id] = { b: 0, due: today() };
+    delete d.wrong;
+    d.v = 1;
+  }
+  // Les futures versions s'ajouteront ici : if (d.v === 1) { …; d.v = 2; }
+  if (d.v > DATA_VERSION) throw new Error('version');
+  const s = Object.assign(blank(), d);
+  if (typeof s.read !== 'object' || !Array.isArray(s.days) || typeof s.srs !== 'object' || typeof s.fav !== 'object') throw new Error('format');
+  return s;
+}
+let S;
+try { S = migrate(JSON.parse(localStorage.getItem(KEY) || 'null') || blank()); } catch { S = blank(); }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+
+// ---------- Révision espacée ----------
+const STEPS = [1, 3, 7, 14, 30, 90];
+const isDue = id => !!S.srs[id] && S.srs[id].due <= today();
+function review(id, ok) {
+  const r = S.srs[id] || { b: -1 };
+  const b = ok ? Math.min(r.b + 1, STEPS.length - 1) : 0;
+  S.srs[id] = { b, due: shift(today(), STEPS[b]) };
+  return STEPS[b];
+}
+function streak() {
+  const set = new Set(S.days); let n = 0; let d = today();
+  if (!set.has(d)) d = shift(d, -1);
+  while (set.has(d)) { n++; d = shift(d, -1); }
+  return n;
+}
+
+// ---------- Contenu ----------
+let CATS = {}, CFG = { dailyNew: 5 }, CARDS = [], BY_ID = new Map(), REV = '';
+const FMT = { 'lecon': 'Leçon', 'vrai-faux': 'Vrai ou faux', 'comparaison': 'Comparaison', 'serie': 'Série', 'chiffre': 'Chiffre du jour', 'faits-positions-debats': 'Faits · positions · débats' };
+const fmtLabel = c => c.fmt === 'serie' && c.series ? `Série · épisode ${c.series.ep}/${c.series.total}` : (FMT[c.fmt] || c.fmt);
+const catOf = c => CATS[c.cat] || { name: c.cat, color: '#5b6170', icon: '' };
+// Une seule couleur par catégorie dans la config : accent et teinte en sont dérivés.
+const vars = k => {
+  const col = (CATS[k] || {}).color || '#5b6170';
+  return `--c:${col};--a:light-dark(${col},color-mix(in srgb,${col} 45%,#fff));--t:light-dark(color-mix(in srgb,${col} 7%,#fff),color-mix(in srgb,${col} 14%,#0f1217))`;
+};
+const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${esc((CATS[k] || {}).icon || '')}"/></svg>`;
+
+async function getJSON(url) {
+  const r = await fetch(url, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(url + ' : ' + r.status);
+  return r.json();
+}
+async function loadContent() {
+  const [cfg, idx] = await Promise.all([getJSON('config.json'), getJSON('data/index.json')]);
+  CFG = cfg; CATS = Object.fromEntries(cfg.categories.map(c => [c.id, c]));
+  if (idx.rev === REV) return 0;
+  // Le nombre de cartes fait partie de l'adresse : si un fichier change, il est retéléchargé.
+  const lists = await Promise.all(idx.files.map(f => getJSON(`data/cards/${f.f}?n=${f.n}`).catch(() => [])));
+  const before = CARDS.length;
+  CARDS = lists.flat().filter(c => c && c.id && c.quiz).sort((a, b) => (b.created || '').localeCompare(a.created || ''));
+  BY_ID = new Map(CARDS.map(c => [c.id, c]));
+  REV = idx.rev;
+  return CARDS.length - before;
+}
+
+// ---------- Sélection du jour ----------
+// Choisie une fois par jour : cartes jamais lues, les plus récentes d'abord, une catégorie après l'autre.
+function daily() {
+  if (S.daily.d !== today()) {
+    const fresh = CARDS.filter(c => !S.read[c.id] && !S.srs[c.id]);
+    const byCat = new Map();
+    for (const c of fresh) { if (!byCat.has(c.cat)) byCat.set(c.cat, []); byCat.get(c.cat).push(c); }
+    const pick = [], queues = [...byCat.values()];
+    while (pick.length < (CFG.dailyNew || 5) && queues.some(q => q.length)) for (const q of queues) if (q.length && pick.length < (CFG.dailyNew || 5)) pick.push(q.shift().id);
+    S.daily = { d: today(), ids: pick }; save();
+  }
+  const due = CARDS.filter(c => isDue(c.id) && !S.daily.ids.includes(c.id));
+  return [...due, ...S.daily.ids.map(id => BY_ID.get(id)).filter(Boolean)];
+}
+
+// ---------- Accueil ----------
+let filter = 'today', query = '', shown = 40, view = [];
+const dueCount = () => CARDS.filter(c => isDue(c.id)).length;
+function stats() {
+  $('sRead').textContent = Object.keys(S.read).length;
+  $('sStreak').textContent = streak();
+  $('sRev').textContent = dueCount();
+  $('count').textContent = CARDS.length + ' carte' + (CARDS.length > 1 ? 's' : '');
+}
+function renderCats() {
+  const opts = [['today', "Aujourd'hui"], ['all', 'Tout'], ['rev', 'À réviser (' + dueCount() + ')'], ['fav', 'Favoris'], ...Object.values(CATS).map(c => [c.id, c.name])];
+  $('cats').innerHTML = opts.map(([k, n]) => `<button data-k="${esc(k)}" aria-pressed="${filter === k}"${CATS[k] ? ` style="${vars(k)}"` : ''}>${esc(n)}</button>`).join('');
+}
+$('cats').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filter = b.dataset.k; shown = 40; renderCats(); renderList(); });
+$('q').addEventListener('input', e => { query = norm(e.target.value.trim()); shown = 40; renderList(); });
+$('more').addEventListener('click', () => { shown += 40; renderList(); });
+
+const hayCache = new WeakMap();
+const hay = c => {
+  if (!hayCache.has(c)) hayCache.set(c, norm([c.title, c.hook, fmtLabel(c), catOf(c).name, ...(c.keywords || []), ...(c.core || []), ...(c.facts || []), ...(c.debate || []), c.ex || '', c.deep || '', c.big || '', ...(c.cmp || []).flat(), ...(c.who || []).flat()].join(' ')));
+  return hayCache.get(c);
+};
+function nextLabel(id) {
+  const r = S.srs[id]; if (!r) return '';
+  if (r.due <= today()) return ' · à réviser';
+  const n = daysBetween(today(), r.due);
+  return ' · révision dans ' + n + ' j';
+}
+function renderList() {
+  let list;
+  if (query) list = CARDS;
+  else if (filter === 'today') list = daily();
+  else if (filter === 'all') list = CARDS;
+  else if (filter === 'rev') list = CARDS.filter(c => isDue(c.id));
+  else if (filter === 'fav') list = CARDS.filter(c => S.fav[c.id]);
+  else list = CARDS.filter(c => c.cat === filter);
+  if (query) {
+    const words = query.split(/\s+/);
+    list = list.filter(c => { const h = hay(c); return words.every(w => h.includes(w)); });
+  }
+  view = list.map(c => c.id);
+  const T = { today: 'Ta sélection du jour', all: 'Toutes les cartes', rev: "Cartes à réviser aujourd'hui", fav: 'Tes favoris' };
+  $('secTitle').textContent = query ? list.length + ' résultat' + (list.length > 1 ? 's' : '') : (T[filter] || (CATS[filter] || {}).name || '');
+  const E = {
+    today: "Tout est lu pour aujourd'hui ! De nouvelles cartes arrivent chaque nuit.",
+    rev: "Rien à réviser aujourd'hui. Chaque carte lue revient automatiquement : après 1 jour, puis 3, 7, 14, 30 et 90 jours si tu réussis le quiz.",
+    fav: "Aucun favori. Touche l'étoile en haut d'une carte pour l'ajouter ici."
+  };
+  const page = list.slice(0, shown);
+  $('list').innerHTML = page.length ? page.map(c => `<div class="${S.read[c.id] ? 'done' : ''}"><button class="item" data-id="${esc(c.id)}" style="${vars(c.cat)}"><span class="glyph">${icon(c.cat)}</span><span><span class="fmt">${esc(fmtLabel(c))}${S.fav[c.id] ? ' · ★' : ''}</span><h3>${esc(c.title)}</h3><span class="meta">${esc(catOf(c).name)} · ${c.min} min${nextLabel(c.id)}</span></span></button></div>`).join('')
+    : `<p class="empty">${query ? 'Aucune carte ne correspond à ta recherche.' : (E[filter] || "Aucune carte dans cette catégorie pour l'instant. De nouvelles cartes arrivent chaque nuit.")}</p>`;
+  $('more').hidden = list.length <= shown;
+}
+$('list').addEventListener('click', e => { const b = e.target.closest('.item'); if (b) openCard(b.dataset.id); });
+function refresh() { renderCats(); renderList(); stats(); }
+
+// ---------- Lecture d'une carte ----------
+const reader = $('reader'), body = $('body'), favBtn = $('fav');
+let cur = null, answered = 0, missed = false, lastFocus = null;
+const blk = (h, inner) => `<div class="blk"><h4>${h}</h4>${inner}</div>`;
+const ps = a => a.map(p => `<p>${esc(p)}</p>`).join('');
+const ul = a => `<ul>${a.map(f => `<li>${esc(f)}</li>`).join('')}</ul>`;
+function setFav() { const on = !!S.fav[cur.id]; favBtn.textContent = on ? '★' : '☆'; favBtn.setAttribute('aria-pressed', on); favBtn.setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris'); }
+favBtn.addEventListener('click', () => { if (S.fav[cur.id]) delete S.fav[cur.id]; else S.fav[cur.id] = 1; save(); setFav(); });
+
+function seriesBlock(c) {
+  if (!c.series) return '';
+  const eps = CARDS.filter(x => x.series && x.series.id === c.series.id);
+  const nxt = eps.find(x => x.series.ep === c.series.ep + 1);
+  const name = c.series.name ? `« ${esc(c.series.name)} » — ` : '';
+  if (nxt) return `<p class="series">${name}À suivre : <a href="#" data-open="${esc(nxt.id)}">épisode ${nxt.series.ep} — ${esc(nxt.title)}</a></p>`;
+  if (c.series.ep < c.series.total) return `<p class="series note">${name}L'épisode ${c.series.ep + 1} arrive bientôt.</p>`;
+  return `<p class="series note">${name}Dernier épisode de la série.</p>`;
+}
+
+function openCard(id) {
+  const c = BY_ID.get(id); if (!c) return;
+  if (!reader.classList.contains('open')) lastFocus = id;
+  cur = c; answered = 0; missed = false;
+  if (!view.includes(id)) view = CARDS.map(x => x.id);
+  reader.setAttribute('style', vars(c.cat));
+  const top = `<div class="hero"><div class="wrap"><span class="fmt">${esc(fmtLabel(c))}</span><h2>${esc(c.title)}</h2><div class="cat">${esc(catOf(c).name)} · ${c.min} min${isDue(c.id) ? ' · révision' : ''}</div></div></div>`;
+  let h = '';
+  if (c.big) h += `<div class="blk"><div class="big">${esc(c.big)}</div></div>`;
+  if (c.verdict) h += `<div class="blk"><span class="vf">${esc(c.verdict)}</span></div>`;
+  h += blk("L'accroche", `<p>${esc(c.hook)}</p>`);
+  if (c.cmp) h += blk('Côte à côte', `<div class="cmp">${c.cmp.map(([t, d]) => `<div><b>${esc(t)}</b>${esc(d)}</div>`).join('')}</div>`);
+  if (c.facts) h += blk('<span class="tag" style="color:var(--ok)">Faits établis</span>', ul(c.facts));
+  if (c.who) h += blk('<span class="tag" style="color:var(--blue)">Position de chaque acteur</span>', c.who.map(([w, d]) => `<div class="who"><b>${esc(w)}</b> — ${esc(d)}</div>`).join(''));
+  if (c.debate) h += blk('<span class="tag" style="color:var(--red)">Points de désaccord</span>', ul(c.debate));
+  if (c.core) h += blk("L'essentiel", ps(c.core));
+  if (c.ex) h += blk('Exemple concret', `<p>${esc(c.ex)}</p>`);
+  if (c.deep) h += blk('Pour aller plus loin', `<p>${esc(c.deep)}</p>`);
+  h += blk('Mini-quiz', c.quiz.map((q, i) => `<div class="q" data-q="${i}"><p>${esc(q.q)}</p><div class="opts">${q.o.map((o, j) => `<button data-j="${j}">${esc(o)}</button>`).join('')}</div><p class="why" hidden>${esc(q.w)}</p></div>`).join('') + '<p class="srs" id="srsMsg" hidden></p>');
+  h += blk('Sources', `<ul class="src">${(c.src || []).map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>`);
+  h += seriesBlock(c);
+  h += `<button class="next" id="nextBtn">Carte suivante</button>`;
+  body.innerHTML = top + '<div class="wrap">' + h + '</div>';
+  setFav();
+  reader.classList.add('open'); reader.scrollTop = 0; document.body.style.overflow = 'hidden';
+  const i = view.indexOf(id);
+  $('pos').textContent = (i + 1) + '/' + view.length;
+  $('bar').style.width = '0';
+  $('close').focus();
+}
+function closeCard() {
+  reader.classList.remove('open'); document.body.style.overflow = '';
+  refresh();
+  const b = lastFocus && document.querySelector(`.item[data-id="${CSS.escape(lastFocus)}"]`);
+  if (b) b.focus();
+}
+$('close').addEventListener('click', closeCard);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && reader.classList.contains('open')) closeCard(); });
+reader.addEventListener('scroll', () => { const m = reader.scrollHeight - reader.clientHeight; $('bar').style.width = (m > 0 ? Math.min(100, reader.scrollTop / m * 100) : 100) + '%'; });
+body.addEventListener('click', e => {
+  const link = e.target.closest('[data-open]');
+  if (link) { e.preventDefault(); openCard(link.dataset.open); return; }
+  if (e.target.id === 'nextBtn') { const i = view.indexOf(cur.id); openCard(view[(i + 1) % view.length]); return; }
+  const b = e.target.closest('.opts button'); if (!b) return;
+  const qd = b.closest('.q'); if (qd.dataset.done) return; qd.dataset.done = 1;
+  const q = cur.quiz[+qd.dataset.q], j = +b.dataset.j;
+  qd.querySelectorAll('.opts button').forEach((x, k) => { if (k === q.a) x.classList.add('good'); else if (k === j) x.classList.add('bad'); });
+  qd.querySelector('.why').hidden = false;
+  if (j !== q.a) missed = true;
+  answered++;
+  if (answered === cur.quiz.length) finish();
+});
+function finish() {
+  const m = $('srsMsg'); m.hidden = false;
+  const r = S.srs[cur.id];
+  // Le calendrier n'avance que pour une carte nouvelle ou une révision due : relire en avance ne compte pas.
+  if (!r || r.due <= today()) {
+    const n = review(cur.id, !missed);
+    m.textContent = missed ? 'Pas tout juste : cette carte reviendra demain.' : `Bravo ! Prochaine révision dans ${n} jour${n > 1 ? 's' : ''}.`;
+  } else {
+    const n = daysBetween(today(), r.due);
+    m.textContent = `Relecture libre : la révision reste prévue dans ${n} jour${n > 1 ? 's' : ''}.`;
+  }
+  if (!S.read[cur.id]) S.read[cur.id] = today();
+  if (!S.days.includes(today())) S.days.push(today());
+  save(); stats();
+}
+
+// ---------- Sauvegarde ----------
+const msg = t => { $('bkMsg').textContent = t; };
+const exportData = () => JSON.stringify({ app: 'savoir', exported: today(), ...S }, null, 1);
+function restore(d) {
+  const s = migrate(d);
+  const n = Object.keys(s.read).length;
+  if (!confirm(`Remplacer ta progression actuelle par cette sauvegarde (${n} carte${n > 1 ? 's' : ''} lue${n > 1 ? 's' : ''}) ?`)) return msg('Restauration annulée.');
+  delete s.app; delete s.exported;
+  S = s; save(); refresh();
+  msg('Progression restaurée.');
+}
+$('bkExport').addEventListener('click', async () => {
+  const name = `savoir-sauvegarde-${today()}.json`;
+  const file = new File([exportData()], name, { type: 'application/json' });
+  // Sur téléphone, la feuille de partage permet d'enregistrer dans Fichiers, Drive ou de s'envoyer le fichier.
+  if (matchMedia('(pointer:coarse)').matches && navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file], title: 'Sauvegarde Savoir' }); msg('Sauvegarde partagée.'); return; }
+    catch (e) { if (e.name === 'AbortError') return msg('Export annulé.'); }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(file); a.download = name;
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  msg('Fichier ' + name + ' enregistré.');
+});
+$('bkFile').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = '';
+  if (!f) return;
+  try { restore(JSON.parse(await f.text())); }
+  catch { msg("Ce fichier n'est pas une sauvegarde Savoir valide."); }
+});
+$('bkCopy').addEventListener('click', async () => {
+  const code = btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+  $('bkCode').value = code;
+  try { await navigator.clipboard.writeText(code); msg('Code copié. Colle-le dans une note ou un mail pour le garder.'); }
+  catch { $('bkCode').select(); msg('Copie automatique impossible : sélectionne le code ci-dessus et copie-le.'); }
+});
+$('bkLoad').addEventListener('click', () => {
+  try { restore(JSON.parse(decodeURIComponent(escape(atob($('bkCode').value.trim()))))); }
+  catch { msg("Ce code n'est pas valide. Vérifie qu'il est complet."); }
+});
+
+// ---------- Démarrage et mises à jour ----------
+function toast(t) { const el = $('toast'); el.textContent = t; el.hidden = !t; }
+async function update() {
+  try {
+    await loadContent();
+    if (S.known && CARDS.length > S.known) {
+      const n = CARDS.length - S.known;
+      toast(`${n} nouvelle${n > 1 ? 's' : ''} carte${n > 1 ? 's' : ''} depuis ta dernière visite.`);
+    }
+    S.known = CARDS.length; save();
+  } catch (e) {
+    if (!CARDS.length) { $('list').innerHTML = '<p class="empty">Impossible de charger les cartes. Vérifie ta connexion, puis rouvre l\'app.</p>'; return; }
+  }
+  if (!reader.classList.contains('open')) refresh(); else stats();
+}
+update();
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') update(); });
+
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+$('ver').textContent = 'Savoir · données v' + DATA_VERSION + (FAKE ? ' · jour simulé : ' + FAKE : '');
+
+// Accès pour les tests automatisés.
+window.__savoir = { get S() { return S; }, review, today, migrate };
+}

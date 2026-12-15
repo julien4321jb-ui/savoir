@@ -1,9 +1,9 @@
 {
- "rev": "2026-12-15-11",
+ "rev": "2026-12-15-13",
  "files": [
   {
    "f": "2026-12-15.json",
-   "n": 11
+   "n": 13
   }
  ],
  "cards": [
@@ -92,6 +92,22 @@
    "cat": "tech",
    "fmt": "faits-positions-debats",
    "title": "Administration : logiciels libres ou propriétaires ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "pourquoi-journee-24-heures",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "Pourquoi une journée fait-elle 24 heures ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "pourquoi-inflation-deux-pourcent",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Pourquoi les banques centrales visent-elles 2 % d'inflation ?",
    "created": "2026-12-15",
    "file": "2026-12-15.json"
   }

@@ -537,5 +537,110 @@
    ]
   ],
   "created": "2026-12-15"
+ },
+ {
+  "id": "pourquoi-journee-24-heures",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "Pourquoi une journée fait-elle 24 heures ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "temps",
+   "histoire",
+   "Égypte antique",
+   "astronomie",
+   "heures"
+  ],
+  "hook": "Pourquoi ne pas avoir divisé la journée en 10 ou 100 parties ? Notre découpage du temps vient de choix faits il y a plus de 4 000 ans.",
+  "core": [
+   "Les Égyptiens de l'Antiquité ont été les premiers à découper la journée : ils ont divisé la nuit en 12 périodes en observant le lever de 12 étoiles spécifiques.",
+   "Par symétrie, ils ont ensuite découpé la période de lumière du jour en 12 parties, ce qui donne un total de 24 heures.",
+   "Au départ, ces heures n'avaient pas une durée fixe : comme la longueur du jour et de la nuit varie selon les saisons, les heures d'été étaient plus longues que les heures d'hiver.",
+   "Plus tard, les astronomes grecs, puis les Romains, ont introduit le concept d'heure de durée égale toute l'année."
+  ],
+  "ex": "En été en Égypte antique, une heure de jour durait environ 70 minutes actuelles, alors qu'une heure de nuit n'en durait qu'environ 50 (estimation).",
+  "deep": "Selon une hypothèse historiquement avancée, le choix du chiffre 12 pourrait s'expliquer par la méthode de comptage sur les trois phalanges des quatre doigts d'une main. La division des heures en 60 minutes vient, elle, du système de calcul babylonien en base 60.",
+  "quiz": [
+   {
+    "q": "Pourquoi la durée des heures égyptiennes changeait-elle au fil des saisons ?",
+    "o": [
+     "Car ils utilisaient des bougies qui brûlaient plus vite en hiver",
+     "Car le jour et la nuit étaient toujours divisés en 12 parts égales, quelle que soit leur durée réelle",
+     "Car ils changeaient de calendrier tous les six mois"
+    ],
+    "a": 1,
+    "w": "En divisant toujours le jour et la nuit en 12 parts, les heures s'étiraient en été et se réduisaient en hiver."
+   },
+   {
+    "q": "Quelle civilisation a transmis la division de l'heure en 60 minutes ?",
+    "o": [
+     "Les Romains",
+     "Les Mayas",
+     "Les Babyloniens"
+    ],
+    "a": 2,
+    "w": "Les Babyloniens utilisaient un système mathématique en base 60 (sexagésimal), très pratique pour les divisions."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Heure",
+    "https://fr.wikipedia.org/wiki/Heure"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "pourquoi-inflation-deux-pourcent",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Pourquoi les banques centrales visent-elles 2 % d'inflation ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "inflation",
+   "banque centrale",
+   "prix",
+   "économie",
+   "stabilité"
+  ],
+  "hook": "On pense souvent qu'une économie idéale a des prix parfaitement stables. Alors pourquoi les banques centrales recherchent-elles une hausse de 2 % par an ?",
+  "core": [
+   "Une inflation modérée d'environ 2 % par an incite les consommateurs à acheter aujourd'hui plutôt que demain, car les prix vont légèrement augmenter. Cela soutient l'activité économique.",
+   "Elle offre une marge de sécurité contre la déflation, une baisse générale des prix qui paralyse l'économie car les consommateurs reportent leurs achats en attendant des prix encore plus bas.",
+   "Elle permet aussi d'ajuster plus facilement les salaires réels et facilite le travail des banques centrales lorsqu'elles baissent leurs taux d'intérêt."
+  ],
+  "ex": "Si tu sais qu'une voiture coûtera un peu plus cher l'année prochaine, tu as une petite incitation à réaliser ton achat dès cette année.",
+  "deep": "La cible de 2 % a été adoptée dans les années 2000 : la BCE l’a officialisée en 2003 et la Réserve fédérale américaine a formalisé un objectif symétrique de 2 % en 2012, avant que de nombreuses autres banques centrales ne l’adoptent comme norme mondiale.",
+  "quiz": [
+   {
+    "q": "Quel risque majeur une inflation de 2 % aide-t-elle à éviter ?",
+    "o": [
+     "L'hyperinflation",
+     "La déflation",
+     "La pénurie de matières premières"
+    ],
+    "a": 1,
+    "w": "Une hausse modérée des prix évite le piège de la déflation, où la baisse générale des prix paralyse la consommation."
+   },
+   {
+    "q": "Quel effet a une inflation de 2 % sur la consommation ?",
+    "o": [
+     "Elle incite à consommer plutôt qu'à reporter ses achats",
+     "Elle stoppe complètement les achats",
+     "Elle n'a aucun effet"
+    ],
+    "a": 0,
+    "w": "Savoir que les prix vont légèrement augmenter encourage à acheter sans tarder."
+   }
+  ],
+  "src": [
+   [
+    "Banque Centrale Européenne — Définition de la stabilité des prix",
+    "https://www.ecb.europa.eu/mopo/strategy/html/index.fr.html"
+   ]
+  ],
+  "created": "2026-12-15"
  }
 ]

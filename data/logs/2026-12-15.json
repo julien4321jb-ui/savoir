@@ -229,6 +229,82 @@
    ],
    "calls": 26,
    "failedCalls": 11
+  },
+  {
+   "date": "2026-12-15",
+   "started": "2026-12-15T11:49:03.040Z",
+   "finished": "2026-12-15T11:58:01.847Z",
+   "dry": false,
+   "target": 3,
+   "generated": 3,
+   "validated": 2,
+   "rejected": 1,
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : quota épuisé, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "histoire",
+     "title": "Pourquoi une journée fait-elle 24 heures ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Heure",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "pourquoi-journee-24-heures"
+    },
+    {
+     "cat": "economie",
+     "title": "Pourquoi les banques centrales visent-elles 2 % d'inflation ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.ecb.europa.eu/mopo/strategy/html/index.fr.html",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "pourquoi-inflation-deux-pourcent"
+    },
+    {
+     "cat": "geographie",
+     "title": "Pourquoi les frontières africaines sont-elles des lignes droites ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/conference-de-berlin/",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ]
+    }
+   ],
+   "calls": 19,
+   "failedCalls": 5
   }
  ]
 }

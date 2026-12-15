@@ -121,5 +121,29 @@
    "souveraineté numérique",
    "coût"
   ]
+ },
+ {
+  "id": "pourquoi-journee-24-heures",
+  "cat": "histoire",
+  "title": "Pourquoi une journée fait-elle 24 heures ?",
+  "keywords": [
+   "temps",
+   "histoire",
+   "Égypte antique",
+   "astronomie",
+   "heures"
+  ]
+ },
+ {
+  "id": "pourquoi-inflation-deux-pourcent",
+  "cat": "economie",
+  "title": "Pourquoi les banques centrales visent-elles 2 % d'inflation ?",
+  "keywords": [
+   "inflation",
+   "banque centrale",
+   "prix",
+   "économie",
+   "stabilité"
+  ]
  }
 ]

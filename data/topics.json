@@ -97,5 +97,29 @@
    "précession",
    "constellations"
   ]
+ },
+ {
+  "id": "dix-pourcent-du-cerveau",
+  "cat": "science",
+  "title": "On n'utilise que 10 % de notre cerveau",
+  "keywords": [
+   "cerveau",
+   "neuromythe",
+   "neurosciences",
+   "10 %",
+   "imagerie cérébrale"
+  ]
+ },
+ {
+  "id": "logiciels-libres-administration",
+  "cat": "tech",
+  "title": "Administration : logiciels libres ou propriétaires ?",
+  "keywords": [
+   "logiciel libre",
+   "open source",
+   "administration publique",
+   "souveraineté numérique",
+   "coût"
+  ]
  }
 ]

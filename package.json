@@ -5,6 +5,8 @@
   "scripts": {
     "serve": "node scripts/serve.mjs",
     "index": "node scripts/build-index.mjs",
-    "test:offline": "node scripts/test-offline.mjs"
+    "test:offline": "node scripts/test-offline.mjs",
+    "generate": "node scripts/generate.mjs",
+    "test:pipeline": "node scripts/test-pipeline.mjs"
   }
 }

@@ -1,6 +1,28 @@
 {
   "cardsPerNight": 13,
   "dailyNew": 5,
+  "ai": {
+    "providers": {
+      "gemini":     { "base": "https://generativelanguage.googleapis.com/v1beta/openai", "key": "GEMINI_API_KEY", "pauseMs": 7000 },
+      "groq":       { "base": "https://api.groq.com/openai/v1", "key": "GROQ_API_KEY", "pauseMs": 20000 },
+      "openrouter": { "base": "https://openrouter.ai/api/v1", "key": "OPENROUTER_API_KEY", "pauseMs": 4000 }
+    },
+    "generate": [
+      { "provider": "gemini", "model": "gemini-3.8-flash", "family": "google" },
+      { "provider": "gemini", "model": "gemini-3.6-flash", "family": "google" },
+      { "provider": "openrouter", "model": "z-ai/glm-5.3:free", "family": "zhipu" },
+      { "provider": "gemini", "model": "gemini-3.5-flash-lite", "family": "google" },
+      { "provider": "groq", "model": "openai/gpt-oss-120b", "family": "openai" }
+    ],
+    "review": [
+      { "provider": "groq", "model": "openai/gpt-oss-120b", "family": "openai" },
+      { "provider": "groq", "model": "qwen/qwen3.8-27b", "family": "alibaba" },
+      { "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "family": "nvidia" },
+      { "provider": "openrouter", "model": "z-ai/glm-5.3:free", "family": "zhipu" },
+      { "provider": "groq", "model": "openai/gpt-oss-20b", "family": "openai" },
+      { "provider": "gemini", "model": "gemini-3.8-flash", "family": "google" }
+    ]
+  },
   "categories": [
     { "id": "science",    "name": "Science",      "color": "#0b4f8a", "icon": "M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7 15h10" },
     { "id": "tech",       "name": "Tech",         "color": "#0d5c63", "icon": "M8 6h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" },

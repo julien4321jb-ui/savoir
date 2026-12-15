@@ -1,9 +1,9 @@
 {
- "rev": "2026-12-15-9",
+ "rev": "2026-12-15-11",
  "files": [
   {
    "f": "2026-12-15.json",
-   "n": 9
+   "n": 11
   }
  ],
  "cards": [
@@ -76,6 +76,22 @@
    "cat": "astro",
    "fmt": "lecon",
    "title": "D'où viennent les 12 signes du zodiaque ?",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "dix-pourcent-du-cerveau",
+   "cat": "science",
+   "fmt": "vrai-faux",
+   "title": "On n'utilise que 10 % de notre cerveau",
+   "created": "2026-12-15",
+   "file": "2026-12-15.json"
+  },
+  {
+   "id": "logiciels-libres-administration",
+   "cat": "tech",
+   "fmt": "faits-positions-debats",
+   "title": "Administration : logiciels libres ou propriétaires ?",
    "created": "2026-12-15",
    "file": "2026-12-15.json"
   }

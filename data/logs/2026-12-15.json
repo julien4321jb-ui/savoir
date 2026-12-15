@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-15",
+ "runs": [
+  {
+   "date": "2026-12-15",
+   "started": "2026-12-15T09:46:09.550Z",
+   "finished": "2026-12-15T09:51:10.264Z",
+   "dry": false,
+   "target": 3,
+   "generated": 3,
+   "validated": 0,
+   "rejected": 3,
+   "notes": [
+    "gemini:gemini-3.8-flash : HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in  — nouvel essai.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "On n'utilise que 10 % de notre cerveau",
+     "fmt": "vrai-faux",
+     "status": "rejetée",
+     "reason": "toujours à corriger après une correction : Le texte contient un jugement de valeur (« aberration ») qui contrevient à la neutralité exigée.",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.inserm.fr",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Cerveau",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le texte contient un jugement de valeur (« aberration ») qui contrevient à la neutralité exigée.",
+       "Le hook utilise également un ton trop catégorique (« idée reçue totale »).",
+       "Les sources listées sont trop générales : la page d'accueil de l'Inserm et la page Wikipédia du cerveau ne prouvent pas directement les faits avancés (IRMf, consommation énergétique du cerveau, origine du mythe).",
+       "Le chiffre « environ 20 % de notre énergie quotidienne » n’est pas sourcé.",
+       "Il manque une source précise sur l’IRM fonctionnelle montrant l’activation de l’ensemble du cerveau."
+      ]
+     }
+    },
+    {
+     "cat": "geo",
+     "title": "L'Assemblée générale de l'ONU : quel pouvoir réel ?",
+     "fmt": "serie",
+     "status": "rejetée",
+     "reason": "toujours à corriger après une correction : Le sujet du rôle de l'Assemblée générale est controversé mais n'est pas présenté selon le format obligatoire « faits-positions-debats ». Le champ \"deep\" doit être remplacé ou reformulé en respectant ce format.",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_g%C3%A9n%C3%A9rale_des_Nations_unies",
+       "ok": true
+      },
+      {
+       "url": "https://www.un.org/fr",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le sujet du rôle de l'Assemblée générale est controversé mais n'est pas présenté selon le format obligatoire « faits-positions-debats ». Le champ \"deep\" doit être remplacé ou reformulé en respectant ce format.",
+       "Le champ \"deep\" doit contenir séparément les faits et les positions de chaque acteur, avec leurs arguments, sans jugement de valeur.",
+       "Il serait judicieux d'ajouter une source officielle (ex. page du site de l'ONU sur la résolution 377 (A) ou la Charte des Nations Unies) pour étayer le fait historique mentionné."
+      ]
+     }
+    },
+    {
+     "cat": "histoire",
+     "title": "La Tulipomanie de 1637 a ruiné l'économie des Pays-Bas",
+     "fmt": "vrai-faux",
+     "status": "rejetée",
+     "reason": "toujours à corriger après une correction : Le paragraphe « deep » cite l'historienne Anne Goldgar sans fournir de source précise. Chaque affirmation factuelle ou d'interprétation doit être appuyée par une source vérifiable.",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Tulipomanie",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le paragraphe « deep » cite l'historienne Anne Goldgar sans fournir de source précise. Chaque affirmation factuelle ou d'interprétation doit être appuyée par une source vérifiable.",
+       "Le niveau \"intermediaire\" comporte une faute d'orthographe (accent manquant)."
+      ]
+     },
+     "corrected": true
+    }
+   ],
+   "calls": 15,
+   "failedCalls": 2
+  },
+  {
+   "date": "2026-12-15",
+   "started": "2026-12-15T10:01:57.307Z",
+   "finished": "2026-12-15T10:06:09.094Z",
+   "dry": false,
+   "target": 4,
+   "generated": 0,
+   "validated": 0,
+   "rejected": 0,
+   "stopped": "Plus aucune IA disponible pour « generate ».",
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in  — nouvel essai.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in  — nouvel essai.",
+    "gemini:gemini-3.5-flash-lite : échec répété, passage au suivant."
+   ],
+   "cards": [],
+   "calls": 6,
+   "failedCalls": 6
+  },
+  {
+   "date": "2026-12-15",
+   "started": "2026-12-15T10:06:47.200Z",
+   "finished": "2026-12-15T10:19:12.881Z",
+   "dry": false,
+   "target": 4,
+   "generated": 4,
+   "validated": 3,
+   "rejected": 1,
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "On n'utilise que 10 % de notre cerveau",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Cerveau",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "dix-pourcent-du-cerveau"
+    },
+    {
+     "cat": "tech",
+     "title": "Administration : logiciels libres ou propriétaires ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.numerique.gouv.fr",
+       "ok": true
+      },
+      {
+       "url": "https://www.fsf.org",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "logiciels-libres-administration"
+    },
+    {
+     "cat": "nature",
+     "title": "Comment les arbres communiquent entre eux",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Mycorhize",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "comment-les-arbres-communiquent"
+    },
+    {
+     "cat": "histoire",
+     "title": "La monnaie de pierre de Yap : une ancêtre du Bitcoin ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 403, HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.britannica.com/topic/stone-money-of-Yap",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://www.bbc.com/travel/article/20181002-the-ancient-currency-that-weighed-as-much-as-a-car",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ]
+    }
+   ],
+   "calls": 26,
+   "failedCalls": 11
+  }
+ ]
+}

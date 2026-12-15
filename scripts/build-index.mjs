@@ -5,9 +5,8 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const CARDS_DIR = join(ROOT, 'data', 'cards');
-
-export async function buildIndex() {
+export async function buildIndex(dataDir = join(ROOT, 'data')) {
+  const CARDS_DIR = join(dataDir, 'cards');
   const names = (await readdir(CARDS_DIR)).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
   const files = [], cards = [], topics = [];
   for (const f of names) {
@@ -22,8 +21,8 @@ export async function buildIndex() {
   for (const c of cards) { if (ids.has(c.id)) throw new Error('Identifiant en double : ' + c.id); ids.add(c.id); }
   // "rev" change dès que le contenu change : l'app s'en sert pour savoir s'il y a du nouveau.
   const rev = names.length ? names[names.length - 1].slice(0, 10) + '-' + cards.length : '0';
-  await writeFile(join(ROOT, 'data', 'index.json'), JSON.stringify({ rev, files, cards }, null, 1) + '\n');
-  await writeFile(join(ROOT, 'data', 'topics.json'), JSON.stringify(topics, null, 1) + '\n');
+  await writeFile(join(dataDir, 'index.json'), JSON.stringify({ rev, files, cards }, null, 1) + '\n');
+  await writeFile(join(dataDir, 'topics.json'), JSON.stringify(topics, null, 1) + '\n');
   return { files: files.length, cards: cards.length };
 }
 

@@ -1,220 +1,541 @@
 [
-  {
-    "id": "pourquoi-ciel-bleu",
-    "cat": "science",
-    "fmt": "lecon",
-    "title": "Pourquoi le ciel est bleu… et pas violet ?",
-    "min": 2,
-    "level": "debutant",
-    "keywords": ["lumière", "atmosphère", "diffusion de Rayleigh", "couleur du ciel"],
-    "hook": "La lumière du Soleil contient toutes les couleurs. Alors pourquoi le ciel en choisit-il une seule ?",
-    "core": [
-      "La lumière blanche du Soleil est un mélange de toutes les couleurs, chacune avec sa longueur d'onde.",
-      "En traversant l'atmosphère, elle rencontre des molécules d'azote et d'oxygène beaucoup plus petites qu'elle. Ces molécules dévient (diffusent) surtout les courtes longueurs d'onde : le bleu et le violet. C'est la diffusion de Rayleigh.",
-      "Cette lumière diffusée arrive de toutes les directions du ciel : d'où le bleu partout au-dessus de nous."
+ {
+  "id": "pourquoi-ciel-bleu",
+  "cat": "science",
+  "fmt": "lecon",
+  "title": "Pourquoi le ciel est bleu… et pas violet ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "lumière",
+   "atmosphère",
+   "diffusion de Rayleigh",
+   "couleur du ciel"
+  ],
+  "hook": "La lumière du Soleil contient toutes les couleurs. Alors pourquoi le ciel en choisit-il une seule ?",
+  "core": [
+   "La lumière blanche du Soleil est un mélange de toutes les couleurs, chacune avec sa longueur d'onde.",
+   "En traversant l'atmosphère, elle rencontre des molécules d'azote et d'oxygène beaucoup plus petites qu'elle. Ces molécules dévient (diffusent) surtout les courtes longueurs d'onde : le bleu et le violet. C'est la diffusion de Rayleigh.",
+   "Cette lumière diffusée arrive de toutes les directions du ciel : d'où le bleu partout au-dessus de nous."
+  ],
+  "ex": "Au coucher du soleil, la lumière traverse beaucoup plus d'atmosphère. Le bleu a été diffusé en chemin, il reste surtout l'orange et le rouge.",
+  "deep": "Le violet est encore plus diffusé que le bleu, mais le Soleil en émet moins, une partie est absorbée en haute atmosphère, et nos yeux y sont peu sensibles. Résultat perçu : bleu.",
+  "quiz": [
+   {
+    "q": "Quelle couleur l'atmosphère diffuse-t-elle le plus ?",
+    "o": [
+     "Le rouge",
+     "Le bleu-violet",
+     "Le vert"
     ],
-    "ex": "Au coucher du soleil, la lumière traverse beaucoup plus d'atmosphère. Le bleu a été diffusé en chemin, il reste surtout l'orange et le rouge.",
-    "deep": "Le violet est encore plus diffusé que le bleu, mais le Soleil en émet moins, une partie est absorbée en haute atmosphère, et nos yeux y sont peu sensibles. Résultat perçu : bleu.",
-    "quiz": [
-      { "q": "Quelle couleur l'atmosphère diffuse-t-elle le plus ?", "o": ["Le rouge", "Le bleu-violet", "Le vert"], "a": 1, "w": "Plus la longueur d'onde est courte, plus la diffusion est forte." },
-      { "q": "Pourquoi le coucher de soleil est-il orangé ?", "o": ["La lumière traverse plus d'atmosphère", "Le Soleil refroidit le soir", "La pollution colore le Soleil"], "a": 0, "w": "Le long trajet diffuse le bleu avant qu'il n'arrive jusqu'à nous." }
+    "a": 1,
+    "w": "Plus la longueur d'onde est courte, plus la diffusion est forte."
+   },
+   {
+    "q": "Pourquoi le coucher de soleil est-il orangé ?",
+    "o": [
+     "La lumière traverse plus d'atmosphère",
+     "Le Soleil refroidit le soir",
+     "La pollution colore le Soleil"
     ],
-    "src": [["NASA Space Place — Why is the sky blue?", "https://spaceplace.nasa.gov/blue-sky/"]],
-    "created": "2026-12-15"
+    "a": 0,
+    "w": "Le long trajet diffuse le bleu avant qu'il n'arrive jusqu'à nous."
+   }
+  ],
+  "src": [
+   [
+    "NASA Space Place — Why is the sky blue?",
+    "https://spaceplace.nasa.gov/blue-sky/"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "memoire-poisson-rouge",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Le poisson rouge n'a que 3 secondes de mémoire",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "poisson rouge",
+   "mémoire",
+   "idée reçue",
+   "conditionnement"
+  ],
+  "verdict": "FAUX",
+  "hook": "C'est une des idées reçues les plus répandues sur les animaux.",
+  "core": [
+   "Des expériences de conditionnement montrent que les poissons rouges apprennent à associer un son, une couleur ou un levier à de la nourriture.",
+   "Ils peuvent retenir ces associations pendant des semaines, voire des mois."
+  ],
+  "ex": "Dans une expérience de l'université de Plymouth (2003), des poissons ont appris à actionner un levier pour obtenir à manger, et seulement à une certaine heure de la journée.",
+  "deep": "L'origine exacte du mythe est inconnue. Il sert souvent à justifier les petits bocaux, alors que ces poissons ont en réalité besoin d'un grand aquarium filtré.",
+  "quiz": [
+   {
+    "q": "Combien de temps un poisson rouge peut-il retenir un apprentissage ?",
+    "o": [
+     "3 secondes",
+     "Quelques minutes",
+     "Des semaines à des mois"
+    ],
+    "a": 2,
+    "w": "Les études de conditionnement montrent une mémoire bien plus longue que le mythe."
+   }
+  ],
+  "src": [
+   [
+    "BBC Wildlife — Do goldfish really only have a 3 second memory?",
+    "https://www.discoverwildlife.com/fish/goldfish-memory"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "meteo-ou-climat",
+  "cat": "science",
+  "fmt": "comparaison",
+  "title": "Météo ou climat : quelle différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "météo",
+   "climat",
+   "normales climatiques",
+   "réchauffement"
+  ],
+  "hook": "« Il fait froid aujourd'hui, donc le réchauffement climatique n'existe pas. » Pourquoi ce raisonnement ne tient pas ?",
+  "cmp": [
+   [
+    "Météo",
+    "L'état de l'atmosphère à un endroit et un moment donnés : aujourd'hui, demain, la semaine prochaine."
+   ],
+   [
+    "Climat",
+    "La moyenne et la variabilité de la météo sur une longue période, en général 30 ans au minimum."
+   ]
+  ],
+  "core": [
+   "La météo, c'est ton humeur du jour. Le climat, c'est ton caractère.",
+   "Une journée froide est une donnée météo. Elle ne dit rien, à elle seule, de la tendance climatique."
+  ],
+  "ex": "Un hiver très froid dans les Landes est compatible avec une hausse des températures moyennes sur 30 ans : ce sont deux échelles différentes.",
+  "deep": "L'Organisation météorologique mondiale utilise des « normales » calculées sur 30 ans (par exemple 1991-2020) pour décrire le climat d'un lieu.",
+  "quiz": [
+   {
+    "q": "Sur quelle durée minimale décrit-on habituellement un climat ?",
+    "o": [
+     "1 an",
+     "10 ans",
+     "30 ans"
+    ],
+    "a": 2,
+    "w": "La référence internationale est une période de 30 ans."
+   }
+  ],
+  "src": [
+   [
+    "Organisation météorologique mondiale (OMM)",
+    "https://wmo.int/"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "conseil-securite-onu",
+  "cat": "geo",
+  "fmt": "serie",
+  "series": {
+   "id": "onu",
+   "name": "Comprendre l'ONU",
+   "ep": 1,
+   "total": 5
   },
-  {
-    "id": "memoire-poisson-rouge",
-    "cat": "nature",
-    "fmt": "vrai-faux",
-    "title": "Le poisson rouge n'a que 3 secondes de mémoire",
-    "min": 2,
-    "level": "debutant",
-    "keywords": ["poisson rouge", "mémoire", "idée reçue", "conditionnement"],
-    "verdict": "FAUX",
-    "hook": "C'est une des idées reçues les plus répandues sur les animaux.",
-    "core": [
-      "Des expériences de conditionnement montrent que les poissons rouges apprennent à associer un son, une couleur ou un levier à de la nourriture.",
-      "Ils peuvent retenir ces associations pendant des semaines, voire des mois."
+  "title": "Le Conseil de sécurité de l'ONU, comment ça marche ?",
+  "min": 3,
+  "level": "debutant",
+  "keywords": [
+   "ONU",
+   "Conseil de sécurité",
+   "droit de veto",
+   "membres permanents"
+  ],
+  "hook": "C'est le seul organe de l'ONU dont les décisions s'imposent à tous les États membres.",
+  "core": [
+   "Il compte 15 membres. 5 sont permanents : Chine, États-Unis, France, Royaume-Uni et Russie.",
+   "Les 10 autres sont élus par l'Assemblée générale pour 2 ans.",
+   "Pour adopter une décision importante, il faut 9 voix sur 15 et aucun vote contre d'un membre permanent : c'est le droit de veto."
+  ],
+  "ex": "Une abstention d'un membre permanent ne bloque pas une résolution. Seul un vote contre le fait.",
+  "deep": "La composition reflète l'équilibre de 1945. Des pays comme l'Inde, le Brésil, l'Allemagne ou le Japon, ainsi que l'Union africaine, demandent une réforme. Les membres permanents ne s'accordent pas sur sa forme.",
+  "quiz": [
+   {
+    "q": "Combien de voix faut-il pour adopter une résolution de fond ?",
+    "o": [
+     "8 sur 15",
+     "9 sur 15 sans veto",
+     "L'unanimité"
     ],
-    "ex": "Dans une expérience de l'université de Plymouth (2003), des poissons ont appris à actionner un levier pour obtenir à manger, et seulement à une certaine heure de la journée.",
-    "deep": "L'origine exacte du mythe est inconnue. Il sert souvent à justifier les petits bocaux, alors que ces poissons ont en réalité besoin d'un grand aquarium filtré.",
-    "quiz": [
-      { "q": "Combien de temps un poisson rouge peut-il retenir un apprentissage ?", "o": ["3 secondes", "Quelques minutes", "Des semaines à des mois"], "a": 2, "w": "Les études de conditionnement montrent une mémoire bien plus longue que le mythe." }
+    "a": 1,
+    "w": "Article 27 de la Charte des Nations unies."
+   },
+   {
+    "q": "Une abstention d'un membre permanent bloque-t-elle une résolution ?",
+    "o": [
+     "Oui",
+     "Non"
     ],
-    "src": [["BBC Wildlife — Do goldfish really only have a 3 second memory?", "https://www.discoverwildlife.com/fish/goldfish-memory"]],
-    "created": "2026-12-15"
-  },
-  {
-    "id": "meteo-ou-climat",
-    "cat": "science",
-    "fmt": "comparaison",
-    "title": "Météo ou climat : quelle différence ?",
-    "min": 2,
-    "level": "debutant",
-    "keywords": ["météo", "climat", "normales climatiques", "réchauffement"],
-    "hook": "« Il fait froid aujourd'hui, donc le réchauffement climatique n'existe pas. » Pourquoi ce raisonnement ne tient pas ?",
-    "cmp": [
-      ["Météo", "L'état de l'atmosphère à un endroit et un moment donnés : aujourd'hui, demain, la semaine prochaine."],
-      ["Climat", "La moyenne et la variabilité de la météo sur une longue période, en général 30 ans au minimum."]
+    "a": 1,
+    "w": "Par la pratique, seule une voix contre vaut veto."
+   }
+  ],
+  "src": [
+   [
+    "Charte des Nations unies, chapitre V",
+    "https://www.un.org/fr/about-us/un-charter/chapter-5"
+   ],
+   [
+    "Site officiel du Conseil de sécurité",
+    "https://main.un.org/securitycouncil/fr"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "nombre-especes-terre",
+  "cat": "nature",
+  "fmt": "chiffre",
+  "title": "Combien d'espèces vivent sur Terre ?",
+  "min": 1,
+  "level": "debutant",
+  "keywords": [
+   "biodiversité",
+   "espèces",
+   "estimation",
+   "eucaryotes"
+  ],
+  "big": "≈ 8,7 millions",
+  "hook": "C'est l'estimation la plus citée du nombre d'espèces eucaryotes (animaux, plantes, champignons…), publiée en 2011.",
+  "core": [
+   "Seule une petite partie, autour de 1,2 million, a été décrite et nommée par la science.",
+   "Selon cette même étude, environ 86 % des espèces terrestres et 91 % des espèces marines resteraient à découvrir."
+  ],
+  "ex": "Chaque année, les scientifiques décrivent encore des milliers de nouvelles espèces, surtout des insectes.",
+  "deep": "C'est une estimation, avec une marge d'erreur importante. Elle ne compte pas les bactéries, dont le nombre d'espèces est encore plus incertain.",
+  "quiz": [
+   {
+    "q": "Quelle part des espèces marines resterait à décrire ?",
+    "o": [
+     "Environ 10 %",
+     "Environ 50 %",
+     "Environ 91 %"
     ],
-    "core": [
-      "La météo, c'est ton humeur du jour. Le climat, c'est ton caractère.",
-      "Une journée froide est une donnée météo. Elle ne dit rien, à elle seule, de la tendance climatique."
+    "a": 2,
+    "w": "Les océans restent le milieu le moins exploré."
+   }
+  ],
+  "src": [
+   [
+    "Mora et al., PLOS Biology (2011)",
+    "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001127"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "arctique-revendications",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Arctique : qui revendique quoi ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "Arctique",
+   "plateau continental",
+   "dorsale de Lomonossov",
+   "droit de la mer"
+  ],
+  "hook": "Avec la fonte de la banquise, le fond de l'océan Arctique et ses routes maritimes deviennent un enjeu.",
+  "facts": [
+   "La Convention des Nations unies sur le droit de la mer (1982) donne à chaque État côtier une zone de 200 milles marins. Il peut demander une extension s'il prouve que son plateau continental se prolonge au-delà.",
+   "La Russie, le Danemark (pour le Groenland) et le Canada ont déposé des demandes qui se chevauchent et incluent toutes le pôle Nord.",
+   "Les États-Unis n'ont pas ratifié la Convention mais ont publié en 2023 leurs propres limites de plateau étendu."
+  ],
+  "who": [
+   [
+    "Russie",
+    "La dorsale de Lomonossov serait le prolongement de son plateau continental eurasien."
+   ],
+   [
+    "Danemark",
+    "Cette même dorsale serait reliée géologiquement au Groenland."
+   ],
+   [
+    "Canada",
+    "Elle serait rattachée à son territoire, depuis l'île d'Ellesmere."
+   ]
+  ],
+  "debate": [
+   "L'interprétation géologique de la dorsale est contestée entre les trois pays.",
+   "La commission de l'ONU ne fait que des recommandations : le tracé final se négocie entre États.",
+   "Le statut des routes maritimes divise aussi. Le Canada considère le passage du Nord-Ouest comme ses eaux intérieures, les États-Unis comme un détroit international."
+  ],
+  "quiz": [
+   {
+    "q": "Quels pays revendiquent tous le fond marin sous le pôle Nord ?",
+    "o": [
+     "Russie, Danemark, Canada",
+     "États-Unis, Norvège, Islande",
+     "Russie, Chine, Finlande"
     ],
-    "ex": "Un hiver très froid dans les Landes est compatible avec une hausse des températures moyennes sur 30 ans : ce sont deux échelles différentes.",
-    "deep": "L'Organisation météorologique mondiale utilise des « normales » calculées sur 30 ans (par exemple 1991-2020) pour décrire le climat d'un lieu.",
-    "quiz": [
-      { "q": "Sur quelle durée minimale décrit-on habituellement un climat ?", "o": ["1 an", "10 ans", "30 ans"], "a": 2, "w": "La référence internationale est une période de 30 ans." }
+    "a": 0,
+    "w": "Leurs trois demandes se chevauchent au niveau du pôle."
+   }
+  ],
+  "src": [
+   [
+    "Commission des limites du plateau continental (ONU)",
+    "https://www.un.org/depts/los/clcs_new/clcs_home.htm"
+   ],
+   [
+    "Convention des Nations unies sur le droit de la mer",
+    "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_f.pdf"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "message-traverse-internet",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment un message traverse Internet ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Internet",
+   "paquets",
+   "TCP/IP",
+   "routeurs"
+  ],
+  "hook": "Quand tu envoies une photo, elle ne voyage pas d'un bloc. Elle part en milliers de petits morceaux.",
+  "core": [
+   "Les données sont découpées en paquets. Chaque paquet porte l'adresse de départ, l'adresse d'arrivée et son numéro d'ordre.",
+   "Des routeurs font suivre chaque paquet de proche en proche. Deux paquets d'un même message peuvent prendre des chemins différents.",
+   "À l'arrivée, l'appareil remet les paquets dans l'ordre et redemande ceux qui se sont perdus."
+  ],
+  "ex": "Une photo de 3 Mo, découpée en paquets d'environ 1 500 octets, représente à peu près 2 000 paquets.",
+  "deep": "Ces règles s'appellent TCP/IP. Elles ont été conçues dans les années 1970 par Vint Cerf et Bob Kahn, et le réseau ARPANET, ancêtre d'Internet, les a adoptées le 1er janvier 1983.",
+  "quiz": [
+   {
+    "q": "Que se passe-t-il si un paquet se perd en route ?",
+    "o": [
+     "Tout le message est perdu",
+     "Le destinataire le redemande",
+     "Le message arrive incomplet"
     ],
-    "src": [["Organisation météorologique mondiale (OMM)", "https://wmo.int/"]],
-    "created": "2026-12-15"
-  },
-  {
-    "id": "conseil-securite-onu",
-    "cat": "geo",
-    "fmt": "serie",
-    "series": { "id": "onu", "name": "Comprendre l'ONU", "ep": 1, "total": 5 },
-    "title": "Le Conseil de sécurité de l'ONU, comment ça marche ?",
-    "min": 3,
-    "level": "debutant",
-    "keywords": ["ONU", "Conseil de sécurité", "droit de veto", "membres permanents"],
-    "hook": "C'est le seul organe de l'ONU dont les décisions s'imposent à tous les États membres.",
-    "core": [
-      "Il compte 15 membres. 5 sont permanents : Chine, États-Unis, France, Royaume-Uni et Russie.",
-      "Les 10 autres sont élus par l'Assemblée générale pour 2 ans.",
-      "Pour adopter une décision importante, il faut 9 voix sur 15 et aucun vote contre d'un membre permanent : c'est le droit de veto."
+    "a": 1,
+    "w": "Le protocole TCP détecte le manque et fait renvoyer le paquet."
+   }
+  ],
+  "src": [
+   [
+    "Internet Society — Brief History of the Internet",
+    "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "zero-virgule-neuf-egal-un",
+  "cat": "maths",
+  "fmt": "vrai-faux",
+  "title": "0,999… (avec des 9 à l'infini) est égal à 1",
+  "min": 2,
+  "level": "intermediaire",
+  "keywords": [
+   "0,999",
+   "nombres réels",
+   "développement décimal",
+   "limite"
+  ],
+  "verdict": "VRAI",
+  "hook": "Ça paraît faux : il manque toujours « un tout petit peu ». Pourtant, c'est exactement le même nombre.",
+  "core": [
+   "On sait que 1/3 = 0,333… En multipliant par 3 des deux côtés : 3/3 = 0,999… Donc 1 = 0,999…",
+   "Autre preuve : si x = 0,999…, alors 10x = 9,999… En soustrayant, 9x = 9, donc x = 1."
+  ],
+  "ex": "Pour que deux nombres soient différents, il faut pouvoir en glisser un troisième entre les deux. Entre 0,999… et 1, c'est impossible.",
+  "deep": "Le « tout petit peu » qui manque n'existe pas : une suite infinie de 9 n'est pas un processus qui avance, c'est une valeur fixe, définie comme une limite. Un même nombre peut donc avoir deux écritures décimales.",
+  "quiz": [
+   {
+    "q": "Si x = 0,999…, combien vaut 9x ?",
+    "o": [
+     "8,999…",
+     "9",
+     "9,1"
     ],
-    "ex": "Une abstention d'un membre permanent ne bloque pas une résolution. Seul un vote contre le fait.",
-    "deep": "La composition reflète l'équilibre de 1945. Des pays comme l'Inde, le Brésil, l'Allemagne ou le Japon, ainsi que l'Union africaine, demandent une réforme. Les membres permanents ne s'accordent pas sur sa forme.",
-    "quiz": [
-      { "q": "Combien de voix faut-il pour adopter une résolution de fond ?", "o": ["8 sur 15", "9 sur 15 sans veto", "L'unanimité"], "a": 1, "w": "Article 27 de la Charte des Nations unies." },
-      { "q": "Une abstention d'un membre permanent bloque-t-elle une résolution ?", "o": ["Oui", "Non"], "a": 1, "w": "Par la pratique, seule une voix contre vaut veto." }
+    "a": 1,
+    "w": "10x − x = 9,999… − 0,999… = 9."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Développement décimal de l'unité",
+    "https://fr.wikipedia.org/wiki/D%C3%A9veloppement_d%C3%A9cimal_de_l%27unit%C3%A9"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "origine-signes-zodiaque",
+  "cat": "astro",
+  "fmt": "lecon",
+  "title": "D'où viennent les 12 signes du zodiaque ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "zodiaque",
+   "Babylonie",
+   "précession",
+   "constellations"
+  ],
+  "hook": "Les signes astrologiques ont plus de 2 500 ans. Mais le ciel, lui, a bougé depuis.",
+  "core": [
+   "Le zodiaque vient de Mésopotamie : les astronomes babyloniens divisent la bande du ciel parcourue par le Soleil en 12 parts égales, vers le Ve siècle av. J.-C.",
+   "Chaque part porte le nom d'une constellation proche. La tradition grecque puis romaine y associe des traits de caractère."
+  ],
+  "ex": "À cause d'un lent basculement de l'axe de la Terre (la précession), les dates des signes ne correspondent plus aux constellations. Né fin mars, le Soleil était devant les Poissons, pas devant le Bélier.",
+  "deep": "L'astrologie est une tradition culturelle et symbolique. Les études contrôlées, comme celle de Shawn Carlson publiée dans Nature en 1985, n'ont pas trouvé de capacité prédictive. Elle n'est donc pas reconnue comme une science, contrairement à l'astronomie.",
+  "quiz": [
+   {
+    "q": "Quelle civilisation est à l'origine du zodiaque ?",
+    "o": [
+     "L'Égypte",
+     "La Babylonie",
+     "La Chine"
     ],
-    "src": [
-      ["Charte des Nations unies, chapitre V", "https://www.un.org/fr/about-us/un-charter/chapter-5"],
-      ["Site officiel du Conseil de sécurité", "https://main.un.org/securitycouncil/fr"]
+    "a": 1,
+    "w": "Les Babyloniens ont créé la division en 12 signes égaux."
+   },
+   {
+    "q": "Pourquoi les dates des signes ne collent-elles plus au ciel ?",
+    "o": [
+     "La précession de l'axe terrestre",
+     "Le changement de calendrier",
+     "Les étoiles se sont éteintes"
     ],
-    "created": "2026-12-15"
-  },
-  {
-    "id": "nombre-especes-terre",
-    "cat": "nature",
-    "fmt": "chiffre",
-    "title": "Combien d'espèces vivent sur Terre ?",
-    "min": 1,
-    "level": "debutant",
-    "keywords": ["biodiversité", "espèces", "estimation", "eucaryotes"],
-    "big": "≈ 8,7 millions",
-    "hook": "C'est l'estimation la plus citée du nombre d'espèces eucaryotes (animaux, plantes, champignons…), publiée en 2011.",
-    "core": [
-      "Seule une petite partie, autour de 1,2 million, a été décrite et nommée par la science.",
-      "Selon cette même étude, environ 86 % des espèces terrestres et 91 % des espèces marines resteraient à découvrir."
+    "a": 0,
+    "w": "L'axe de la Terre décrit un cercle complet en environ 26 000 ans."
+   }
+  ],
+  "src": [
+   [
+    "Carlson, « A double-blind test of astrology », Nature (1985)",
+    "https://www.nature.com/articles/318419a0"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "dix-pourcent-du-cerveau",
+  "cat": "science",
+  "fmt": "vrai-faux",
+  "title": "On n'utilise que 10 % de notre cerveau",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "cerveau",
+   "neuromythe",
+   "neurosciences",
+   "10 %",
+   "imagerie cérébrale"
+  ],
+  "hook": "C'est l'un des mythes les plus tenaces de la culture populaire, régulièrement entretenu par la science-fiction.",
+  "core": [
+   "L'imagerie médicale moderne, comme l'IRM fonctionnelle, montre que nous utilisons la quasi-totalité de notre cerveau au quotidien.",
+   "Même pendant le sommeil ou des tâches simples, de nombreuses régions cérébrales s'activent de manière coordonnée.",
+   "D'un point de vue évolutif, le cerveau consomme 20 % de notre énergie : entretenir 90 % de tissu inutile serait un gaspillage biologique impossible."
+  ],
+  "ex": "Une action basique comme attraper un objet mobilise simultanément la vision, la motricité, le toucher et la planification dans plusieurs zones du cerveau.",
+  "deep": "Ce neuromythe découle probablement d'une mauvaise interprétation des recherches du XIXe siècle, époque où l'on pensait à tort que certaines zones cérébrales n'avaient pas de fonction précise.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Que montre l'imagerie cérébrale sur notre activité cérébrale au cours d'une journée ?",
+    "o": [
+     "Seulement 10 % des neurones s'activent",
+     "La quasi-totalité du cerveau est sollicitée",
+     "Le cerveau s'éteint complètement pendant le sommeil"
     ],
-    "ex": "Chaque année, les scientifiques décrivent encore des milliers de nouvelles espèces, surtout des insectes.",
-    "deep": "C'est une estimation, avec une marge d'erreur importante. Elle ne compte pas les bactéries, dont le nombre d'espèces est encore plus incertain.",
-    "quiz": [
-      { "q": "Quelle part des espèces marines resterait à décrire ?", "o": ["Environ 10 %", "Environ 50 %", "Environ 91 %"], "a": 2, "w": "Les océans restent le milieu le moins exploré." }
+    "a": 1,
+    "w": "L'imagerie démontre que presque toutes les régions du cerveau fonctionnent à différents moments de la journée."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Cerveau",
+    "https://fr.wikipedia.org/wiki/Cerveau"
+   ]
+  ],
+  "created": "2026-12-15"
+ },
+ {
+  "id": "logiciels-libres-administration",
+  "cat": "tech",
+  "fmt": "faits-positions-debats",
+  "title": "Administration : logiciels libres ou propriétaires ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "logiciel libre",
+   "open source",
+   "administration publique",
+   "souveraineté numérique",
+   "coût"
+  ],
+  "hook": "Pourquoi certains États choisissent-ils d'imposer les logiciels libres dans leurs services publics quand d'autres conservent des solutions propriétaires ?",
+  "facts": [
+   "Plusieurs pays et collectivités intègrent l'usage des logiciels libres dans leurs stratégies numériques, à l'instar de la France avec son plan d'action présenté le 10 novembre 2021 pour le logiciel libre et les communs numériques.",
+   "Un logiciel libre garantit à ses utilisateurs la liberté d'exécuter, de copier, de modifier et d'améliorer le code source.",
+   "Un logiciel propriétaire est régi par des licences restrictives où le code source reste secret et contrôlé par une entreprise privée."
+  ],
+  "who": [
+   [
+    "Partisans du logiciel libre",
+    "Ils avancent des arguments de souveraineté numérique (indépendance vis-à-vis des éditeurs étrangers), de transparence démocratique (le code public doit appartenir à tous), de mutualisation des coûts entre administrations et de sécurité par l'auditabilité du code."
+   ],
+   [
+    "Défenseurs des solutions propriétaires",
+    "Ils soulignent la qualité du support technique fourni par les éditeurs, la simplicité de prise en main pour les agents, la responsabilité juridique en cas de bug et le coût total de possession qui peut inclure des dépenses cachées de maintenance en interne pour le libre."
+   ]
+  ],
+  "debate": [
+   "Le libre garantit-il réellement une meilleure sécurité informatique grâce à la relecture par les pairs, ou expose-t-il davantage à la découverte de vulnérabilités exploitables ?",
+   "Le coût global de migration et de formation vers des solutions libres est-il inférieur ou supérieur aux abonnements de licences logicielles à long terme ?",
+   "L'État doit-il légiférer pour imposer un choix technique ou laisser les administrations opter pour la solution la plus efficace au cas par cas ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel est l'un des principaux avantages mis en avant par les partisans des logiciels libres dans l'administration ?",
+    "o": [
+     "L'obligation de verser des redevances aux éditeurs privés",
+     "La liberté de modifier le code source et d'éviter la dépendance à un fournisseur unique",
+     "La garantie d'absence totale de bugs informatiques"
     ],
-    "src": [["Mora et al., PLOS Biology (2011)", "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001127"]],
-    "created": "2026-12-15"
-  },
-  {
-    "id": "arctique-revendications",
-    "cat": "geo",
-    "fmt": "faits-positions-debats",
-    "title": "Arctique : qui revendique quoi ?",
-    "min": 3,
-    "level": "intermediaire",
-    "keywords": ["Arctique", "plateau continental", "dorsale de Lomonossov", "droit de la mer"],
-    "hook": "Avec la fonte de la banquise, le fond de l'océan Arctique et ses routes maritimes deviennent un enjeu.",
-    "facts": [
-      "La Convention des Nations unies sur le droit de la mer (1982) donne à chaque État côtier une zone de 200 milles marins. Il peut demander une extension s'il prouve que son plateau continental se prolonge au-delà.",
-      "La Russie, le Danemark (pour le Groenland) et le Canada ont déposé des demandes qui se chevauchent et incluent toutes le pôle Nord.",
-      "Les États-Unis n'ont pas ratifié la Convention mais ont publié en 2023 leurs propres limites de plateau étendu."
-    ],
-    "who": [
-      ["Russie", "La dorsale de Lomonossov serait le prolongement de son plateau continental eurasien."],
-      ["Danemark", "Cette même dorsale serait reliée géologiquement au Groenland."],
-      ["Canada", "Elle serait rattachée à son territoire, depuis l'île d'Ellesmere."]
-    ],
-    "debate": [
-      "L'interprétation géologique de la dorsale est contestée entre les trois pays.",
-      "La commission de l'ONU ne fait que des recommandations : le tracé final se négocie entre États.",
-      "Le statut des routes maritimes divise aussi. Le Canada considère le passage du Nord-Ouest comme ses eaux intérieures, les États-Unis comme un détroit international."
-    ],
-    "quiz": [
-      { "q": "Quels pays revendiquent tous le fond marin sous le pôle Nord ?", "o": ["Russie, Danemark, Canada", "États-Unis, Norvège, Islande", "Russie, Chine, Finlande"], "a": 0, "w": "Leurs trois demandes se chevauchent au niveau du pôle." }
-    ],
-    "src": [
-      ["Commission des limites du plateau continental (ONU)", "https://www.un.org/depts/los/clcs_new/clcs_home.htm"],
-      ["Convention des Nations unies sur le droit de la mer", "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_f.pdf"]
-    ],
-    "created": "2026-12-15"
-  },
-  {
-    "id": "message-traverse-internet",
-    "cat": "tech",
-    "fmt": "lecon",
-    "title": "Comment un message traverse Internet ?",
-    "min": 2,
-    "level": "debutant",
-    "keywords": ["Internet", "paquets", "TCP/IP", "routeurs"],
-    "hook": "Quand tu envoies une photo, elle ne voyage pas d'un bloc. Elle part en milliers de petits morceaux.",
-    "core": [
-      "Les données sont découpées en paquets. Chaque paquet porte l'adresse de départ, l'adresse d'arrivée et son numéro d'ordre.",
-      "Des routeurs font suivre chaque paquet de proche en proche. Deux paquets d'un même message peuvent prendre des chemins différents.",
-      "À l'arrivée, l'appareil remet les paquets dans l'ordre et redemande ceux qui se sont perdus."
-    ],
-    "ex": "Une photo de 3 Mo, découpée en paquets d'environ 1 500 octets, représente à peu près 2 000 paquets.",
-    "deep": "Ces règles s'appellent TCP/IP. Elles ont été conçues dans les années 1970 par Vint Cerf et Bob Kahn, et le réseau ARPANET, ancêtre d'Internet, les a adoptées le 1er janvier 1983.",
-    "quiz": [
-      { "q": "Que se passe-t-il si un paquet se perd en route ?", "o": ["Tout le message est perdu", "Le destinataire le redemande", "Le message arrive incomplet"], "a": 1, "w": "Le protocole TCP détecte le manque et fait renvoyer le paquet." }
-    ],
-    "src": [["Internet Society — Brief History of the Internet", "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"]],
-    "created": "2026-12-15"
-  },
-  {
-    "id": "zero-virgule-neuf-egal-un",
-    "cat": "maths",
-    "fmt": "vrai-faux",
-    "title": "0,999… (avec des 9 à l'infini) est égal à 1",
-    "min": 2,
-    "level": "intermediaire",
-    "keywords": ["0,999", "nombres réels", "développement décimal", "limite"],
-    "verdict": "VRAI",
-    "hook": "Ça paraît faux : il manque toujours « un tout petit peu ». Pourtant, c'est exactement le même nombre.",
-    "core": [
-      "On sait que 1/3 = 0,333… En multipliant par 3 des deux côtés : 3/3 = 0,999… Donc 1 = 0,999…",
-      "Autre preuve : si x = 0,999…, alors 10x = 9,999… En soustrayant, 9x = 9, donc x = 1."
-    ],
-    "ex": "Pour que deux nombres soient différents, il faut pouvoir en glisser un troisième entre les deux. Entre 0,999… et 1, c'est impossible.",
-    "deep": "Le « tout petit peu » qui manque n'existe pas : une suite infinie de 9 n'est pas un processus qui avance, c'est une valeur fixe, définie comme une limite. Un même nombre peut donc avoir deux écritures décimales.",
-    "quiz": [
-      { "q": "Si x = 0,999…, combien vaut 9x ?", "o": ["8,999…", "9", "9,1"], "a": 1, "w": "10x − x = 9,999… − 0,999… = 9." }
-    ],
-    "src": [["Wikipédia — Développement décimal de l'unité", "https://fr.wikipedia.org/wiki/D%C3%A9veloppement_d%C3%A9cimal_de_l%27unit%C3%A9"]],
-    "created": "2026-12-15"
-  },
-  {
-    "id": "origine-signes-zodiaque",
-    "cat": "astro",
-    "fmt": "lecon",
-    "title": "D'où viennent les 12 signes du zodiaque ?",
-    "min": 2,
-    "level": "debutant",
-    "keywords": ["zodiaque", "Babylonie", "précession", "constellations"],
-    "hook": "Les signes astrologiques ont plus de 2 500 ans. Mais le ciel, lui, a bougé depuis.",
-    "core": [
-      "Le zodiaque vient de Mésopotamie : les astronomes babyloniens divisent la bande du ciel parcourue par le Soleil en 12 parts égales, vers le Ve siècle av. J.-C.",
-      "Chaque part porte le nom d'une constellation proche. La tradition grecque puis romaine y associe des traits de caractère."
-    ],
-    "ex": "À cause d'un lent basculement de l'axe de la Terre (la précession), les dates des signes ne correspondent plus aux constellations. Né fin mars, le Soleil était devant les Poissons, pas devant le Bélier.",
-    "deep": "L'astrologie est une tradition culturelle et symbolique. Les études contrôlées, comme celle de Shawn Carlson publiée dans Nature en 1985, n'ont pas trouvé de capacité prédictive. Elle n'est donc pas reconnue comme une science, contrairement à l'astronomie.",
-    "quiz": [
-      { "q": "Quelle civilisation est à l'origine du zodiaque ?", "o": ["L'Égypte", "La Babylonie", "La Chine"], "a": 1, "w": "Les Babyloniens ont créé la division en 12 signes égaux." },
-      { "q": "Pourquoi les dates des signes ne collent-elles plus au ciel ?", "o": ["La précession de l'axe terrestre", "Le changement de calendrier", "Les étoiles se sont éteintes"], "a": 0, "w": "L'axe de la Terre décrit un cercle complet en environ 26 000 ans." }
-    ],
-    "src": [["Carlson, « A double-blind test of astrology », Nature (1985)", "https://www.nature.com/articles/318419a0"]],
-    "created": "2026-12-15"
-  }
+    "a": 1,
+    "w": "Le logiciel libre offre la liberté d'accès au code et réduit le risque de dépendance (vendor lock-in)."
+   }
+  ],
+  "src": [
+   [
+    "Plan d'action national pour le logiciel libre et les communs numériques (DINUM)",
+    "https://www.numerique.gouv.fr"
+   ],
+   [
+    "Free Software Foundation",
+    "https://www.fsf.org"
+   ]
+  ],
+  "created": "2026-12-15"
+ }
 ]

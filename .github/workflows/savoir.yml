@@ -1,0 +1,78 @@
+# Savoir : fabrique les cartes chaque nuit, puis publie l'app sur GitHub Pages.
+# - Chaque nuit vers 3 h (heure de Paris en hiver, 4 h en été) : génération + publication.
+# - À chaque modification envoyée sur main : publication seule.
+# - Bouton « Run workflow » : génération + publication à la demande.
+name: Savoir
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Nombre de cartes à fabriquer (laisser vide pour le réglage normal)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: savoir
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Fabriquer les cartes
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Générer, vérifier et relire
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          COUNT: ${{ inputs.count }}
+        run: |
+          if [[ "$COUNT" =~ ^[0-9]+$ ]]; then node scripts/generate.mjs --count "$COUNT"; else node scripts/generate.mjs; fi
+      - name: Enregistrer les nouvelles cartes et le journal
+        run: |
+          git config user.name "savoir-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "cartes du $(TZ=Europe/Paris date +%F)"
+          git pull --rebase
+          git push
+
+  deploy:
+    name: Publier l'app
+    needs: generate
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/build-site.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: pages
+        uses: actions/deploy-pages@v4

@@ -145,5 +145,40 @@
    "économie",
    "stabilité"
   ]
+ },
+ {
+  "id": "pourquoi-oignons-pleurer",
+  "cat": "science",
+  "title": "Pourquoi couper des oignons fait-il pleurer ?",
+  "keywords": [
+   "oignon",
+   "chimie",
+   "larmes",
+   "enzymes",
+   "soufre"
+  ]
+ },
+ {
+  "id": "navigation-privee-anonymat",
+  "cat": "tech",
+  "title": "La navigation privée rend totalement anonyme sur Internet",
+  "keywords": [
+   "navigation privée",
+   "anonymat",
+   "cookies",
+   "historique",
+   "vie privée"
+  ]
+ },
+ {
+  "id": "paradoxe-anniversaires",
+  "cat": "maths",
+  "title": "Le paradoxe des anniversaires",
+  "keywords": [
+   "probabilités",
+   "paradoxe",
+   "anniversaire",
+   "mathématiques"
+  ]
  }
 ]

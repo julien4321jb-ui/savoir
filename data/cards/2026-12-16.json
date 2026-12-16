@@ -1,0 +1,140 @@
+[
+ {
+  "id": "pourquoi-oignons-pleurer",
+  "cat": "science",
+  "fmt": "lecon",
+  "title": "Pourquoi couper des oignons fait-il pleurer ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "oignon",
+   "chimie",
+   "larmes",
+   "enzymes",
+   "soufre"
+  ],
+  "hook": "Un simple coup de couteau dans un oignon, et les larmes montent aussitôt. Pourtant, l'oignon entier ne pique absolument pas.",
+  "core": [
+   "Dans un oignon intact, des composés soufrés et des enzymes spécifiques sont isolés dans des compartiments cellulaires distincts.",
+   "Lorsque la lame du couteau brise les parois cellulaires, ces deux éléments entrent en contact et se mélangent.",
+   "La réaction chimique produit un gaz volatil et irritant, le syn-propanethial-S-oxyde.",
+   "En s'évaporant dans l'air, ce gaz atteint la surface humide de l'œil, stimulant les nerfs qui déclenchent immédiatement un flot de larmes pour nettoyer la cornée."
+  ],
+  "ex": "Placer l'oignon au réfrigérateur avant de le couper ou utiliser un couteau très tranchant permet de limiter la dispersion du gaz irritant.",
+  "deep": "Pour la plante sauvage, cette réaction chimique instantanée sert d'arme de défense naturelle contre les rongeurs et les parasites souterrains.",
+  "quiz": [
+   {
+    "q": "Quel événement déclenche la formation du gaz irritant ?",
+    "o": [
+     "L'exposition de la chair de l'oignon à la lumière",
+     "Le contact de l'oignon avec l'air ambiant",
+     "La rupture mécanique des cellules par le couteau"
+    ],
+    "a": 2,
+    "w": "La coupe brise les cellules et met en contact des enzymes et des composés jusque-là séparés."
+   },
+   {
+    "q": "À quoi servent les larmes déclenchées par l'oignon ?",
+    "o": [
+     "À rincer l'œil pour évacuer l'irritant",
+     "À neutraliser chimiquement le soufre",
+     "À réchauffer la cornée agressée"
+    ],
+    "a": 0,
+    "w": "Il s'agit de larmes réflexes destinées à laver mécaniquement la surface de l'œil."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Oignon",
+    "https://fr.wikipedia.org/wiki/Oignon"
+   ]
+  ],
+  "created": "2026-12-16"
+ },
+ {
+  "id": "navigation-privee-anonymat",
+  "cat": "tech",
+  "fmt": "vrai-faux",
+  "title": "La navigation privée rend totalement anonyme sur Internet",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "navigation privée",
+   "anonymat",
+   "cookies",
+   "historique",
+   "vie privée"
+  ],
+  "hook": "Icône d'espion et fenêtre sombre : la navigation privée donne l'impression d'être invisible, mais la réalité est très différente.",
+  "core": [
+   "La navigation privée agit uniquement sur ton propre appareil.",
+   "À la fermeture de la fenêtre, le navigateur supprime simplement l'historique de recherche, les fichiers temporaires et les cookies créés durant la session.",
+   "En revanche, ton activité reste visible pour ton fournisseur d'accès à Internet, l'administrateur de ton réseau et les sites web que tu visites, qui identifient toujours ton adresse IP."
+  ],
+  "ex": "Si tu consultes un site depuis ton lieu de travail en mode navigation privée, le responsable informatique peut voir sur quels serveurs ou sites tu t'es connecté.",
+  "deep": "Pour masquer son adresse IP sur le réseau, il faut recourir à des outils comme un VPN ou le réseau Tor. Même avec ces solutions, l'anonymat absolu reste complexe en raison de techniques de pistage avancées comme l'empreinte numérique de ton navigateur (« browser fingerprinting »).",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Que fait réellement le mode navigation privée à la fermeture de la fenêtre ?",
+    "o": [
+     "Il masque l'adresse IP auprès des sites visités",
+     "Il efface l'historique et les cookies stockés sur l'appareil",
+     "Il bloque l'accès à tes données pour ton fournisseur d'accès"
+    ],
+    "a": 1,
+    "w": "Le mode privé nettoie uniquement les traces locales laissées sur ton ordinateur ou ton smartphone."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Navigation privée",
+    "https://fr.wikipedia.org/wiki/Navigation_priv%C3%A9e"
+   ]
+  ],
+  "created": "2026-12-16"
+ },
+ {
+  "id": "paradoxe-anniversaires",
+  "cat": "maths",
+  "fmt": "chiffre",
+  "title": "Le paradoxe des anniversaires",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "probabilités",
+   "paradoxe",
+   "anniversaire",
+   "mathématiques"
+  ],
+  "hook": "C'est le nombre magique à partir duquel il y a une chance sur deux (50 %) que deux personnes partagent la même date d'anniversaire dans un groupe.",
+  "core": [
+   "Notre intuition nous pousse à comparer chaque personne à une seule autre, ce qui fait paraître ce chiffre étonnamment bas.",
+   "En réalité, le calcul mathématique consiste à comparer chaque personne avec toutes les autres, ce qui crée un grand nombre de paires possibles.",
+   "Avec 23 personnes, il y a déjà 253 paires différentes à comparer, ce qui augmente considérablement les probabilités."
+  ],
+  "ex": "Dans une classe d'école primaire classique d'environ 25 élèves, il est donc très fréquent que deux enfants partagent leur anniversaire.",
+  "deep": "Le calcul ne cherche pas à savoir si quelqu'un a la même date que toi, mais si n'importe quelle paire du groupe a la même date. Pour arriver à une probabilité d'au moins 99 %, il ne faut d'ailleurs que 57 personnes.",
+  "big": "23 personnes",
+  "quiz": [
+   {
+    "q": "Combien de paires différentes peut-on former dans un groupe de 23 personnes ?",
+    "o": [
+     "23 paires",
+     "100 paires",
+     "253 paires"
+    ],
+    "a": 2,
+    "w": "Le nombre de paires se calcule avec la formule n(n-1)/2, ce qui donne 23 × 22 / 2 = 253."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia – Paradoxe des anniversaires",
+    "https://fr.wikipedia.org/wiki/Paradoxe_des_anniversaires"
+   ]
+  ],
+  "created": "2026-12-16"
+ }
+]

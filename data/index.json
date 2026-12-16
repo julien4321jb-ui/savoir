@@ -1,9 +1,13 @@
 {
- "rev": "2026-12-15-13",
+ "rev": "2026-12-16-16",
  "files": [
   {
    "f": "2026-12-15.json",
    "n": 13
+  },
+  {
+   "f": "2026-12-16.json",
+   "n": 3
   }
  ],
  "cards": [
@@ -110,6 +114,30 @@
    "title": "Pourquoi les banques centrales visent-elles 2 % d'inflation ?",
    "created": "2026-12-15",
    "file": "2026-12-15.json"
+  },
+  {
+   "id": "pourquoi-oignons-pleurer",
+   "cat": "science",
+   "fmt": "lecon",
+   "title": "Pourquoi couper des oignons fait-il pleurer ?",
+   "created": "2026-12-16",
+   "file": "2026-12-16.json"
+  },
+  {
+   "id": "navigation-privee-anonymat",
+   "cat": "tech",
+   "fmt": "vrai-faux",
+   "title": "La navigation privée rend totalement anonyme sur Internet",
+   "created": "2026-12-16",
+   "file": "2026-12-16.json"
+  },
+  {
+   "id": "paradoxe-anniversaires",
+   "cat": "maths",
+   "fmt": "chiffre",
+   "title": "Le paradoxe des anniversaires",
+   "created": "2026-12-16",
+   "file": "2026-12-16.json"
   }
  ]
 }

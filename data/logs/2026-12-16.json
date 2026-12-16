@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-16",
+ "runs": [
+  {
+   "date": "2026-12-16",
+   "started": "2026-12-16T12:57:43.639Z",
+   "finished": "2026-12-16T13:13:57.104Z",
+   "dry": false,
+   "target": 13,
+   "generated": 4,
+   "validated": 3,
+   "rejected": 1,
+   "stopped": "Plus aucune IA disponible pour « review » (hors famille openai).",
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : échec répété, passage au suivant.",
+    "groq:qwen/qwen3.8-27b : quota épuisé, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Pourquoi couper des oignons fait-il pleurer ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Oignon",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-oignons-pleurer"
+    },
+    {
+     "cat": "tech",
+     "title": "La navigation privée rend totalement anonyme sur Internet",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Navigation_priv%C3%A9e",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "navigation-privee-anonymat"
+    },
+    {
+     "cat": "maths",
+     "title": "Le paradoxe des anniversaires",
+     "fmt": "chiffre",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Paradoxe_des_anniversaires",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "paradoxe-anniversaires"
+    },
+    {
+     "cat": "geo",
+     "title": "Financement de l'ONU : qui paie quoi ?",
+     "fmt": "faits-positions-debats",
+     "status": "rejetée",
+     "reason": "interrompue (plus aucune IA disponible)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://www.un.org/en/ga/contributions/bureau.shtml",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://www.un.org/en/ga/contributions/assessment-scale",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://www.universalis.fr/encyclopedie/organisation-des-nations-unies-onu/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le texte indique que le barème du budget ordinaire de l'ONU est basé sur la « richesse nationale, revenu par habitant et dette extérieure ». En réalité, l'échelle d'évaluation utilise le revenu national brut (RNB) ou le PIB et le revenu par habitant, mais pas la dette extérieure.",
+       "La formulation « environ 22 % du budget ordinaire, plafond fixé par l'organisation » prête à confusion : il s'agit de la part des contributions évaluées (assessed contributions) des États‑Unis, pas d'un « plafond » imposé par l'ONU.",
+       "L'explication du quiz cite le PIB alors que le barème officiel se base sur le RNB (ou le PIB ajusté). Il faut harmoniser la terminologie avec le fait réel."
+      ]
+     },
+     "corrected": true
+    }
+   ],
+   "calls": 30,
+   "failedCalls": 14
+  }
+ ]
+}

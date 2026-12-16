@@ -43,6 +43,7 @@ main{padding-bottom:10px}
 .fmt{font-size:13px;font-weight:600}
 .done .item h3::after{content:" ✓";color:var(--ok)}
 .empty{color:var(--mute);font-size:15px}
+.hint{color:var(--mute);font-size:13px;margin:-4px 0 10px;line-height:1.4}
 .more{min-height:48px;width:100%;margin-top:12px;border:1.5px solid var(--ink);background:none;border-radius:12px;font-size:15px}
 
 /* Sauvegarde */

@@ -14,9 +14,15 @@ const today = () => (FAKE && /^\d{4}-\d{2}-\d{2}$/.test(FAKE)) ? FAKE : ymd(new 
 const shift = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return ymd(d); };
 const daysBetween = (a, b) => Math.round((parse(b) - parse(a)) / 864e5);
 
+// ---------- Révision espacée : délais ----------
+// Carte réussie : elle revient après 4 jours, puis 10, 21, 45, 90 et 180 jours.
+// Carte ratée : elle revient dans 2 jours, et le cycle repart du début.
+const STEPS = [4, 10, 21, 45, 90, 180];
+const MISS = 2;
+
 // ---------- Progression (localStorage, avec numéro de version) ----------
 const KEY = 'savoir';
-const DATA_VERSION = 1;
+const DATA_VERSION = 2;
 const blank = () => ({ v: DATA_VERSION, read: {}, days: [], srs: {}, fav: {}, daily: { d: '', ids: [] }, known: 0 });
 function migrate(d) {
   if (!d || typeof d !== 'object' || !d.read || typeof d.read !== 'object') throw new Error('format');
@@ -27,7 +33,18 @@ function migrate(d) {
     delete d.wrong;
     d.v = 1;
   }
-  // Les futures versions s'ajouteront ici : if (d.v === 1) { …; d.v = 2; }
+  // v1 → v2 : délais de révision allongés. On recale chaque révision prévue sur les nouveaux délais,
+  // à partir du jour où la carte a été faite.
+  if (d.v === 1) {
+    const OLD = [1, 3, 7, 14, 30, 90];
+    for (const id in d.srs || {}) {
+      const r = d.srs[id]; if (!r || typeof r.due !== 'string') continue;
+      const b = Math.max(0, Math.min(r.b | 0, OLD.length - 1));
+      r.due = shift(shift(r.due, -OLD[b]), STEPS[b]);
+    }
+    d.v = 2;
+  }
+  // Les futures versions s'ajouteront ici : if (d.v === 2) { …; d.v = 3; }
   if (d.v > DATA_VERSION) throw new Error('version');
   const s = Object.assign(blank(), d);
   if (typeof s.read !== 'object' || !Array.isArray(s.days) || typeof s.srs !== 'object' || typeof s.fav !== 'object') throw new Error('format');
@@ -38,11 +55,11 @@ try { S = migrate(JSON.parse(localStorage.getItem(KEY) || 'null') || blank()); }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 
 // ---------- Révision espacée ----------
-const STEPS = [1, 3, 7, 14, 30, 90];
 const isDue = id => !!S.srs[id] && S.srs[id].due <= today();
 function review(id, ok) {
   const r = S.srs[id] || { b: -1 };
-  const b = ok ? Math.min(r.b + 1, STEPS.length - 1) : 0;
+  if (!ok) { S.srs[id] = { b: -1, due: shift(today(), MISS) }; return MISS; }
+  const b = Math.min(r.b + 1, STEPS.length - 1);
   S.srs[id] = { b, due: shift(today(), STEPS[b]) };
   return STEPS[b];
 }
@@ -144,11 +161,22 @@ function renderList() {
   $('secTitle').textContent = query ? list.length + ' résultat' + (list.length > 1 ? 's' : '') : (T[filter] || (CATS[filter] || {}).name || '');
   const E = {
     today: "Tout est lu pour aujourd'hui ! De nouvelles cartes arrivent chaque nuit.",
-    rev: "Rien à réviser aujourd'hui. Chaque carte lue revient automatiquement : après 1 jour, puis 3, 7, 14, 30 et 90 jours si tu réussis le quiz.",
+    rev: "Rien à réviser aujourd'hui. Une carte réussie revient après 4 jours, puis 10, 21, 45, 90 et 180 jours. Une carte ratée revient dans 2 jours.",
     fav: "Aucun favori. Touche l'étoile en haut d'une carte pour l'ajouter ici."
   };
   const page = list.slice(0, shown);
-  $('list').innerHTML = page.length ? page.map(c => `<div class="${S.read[c.id] ? 'done' : ''}"><button class="item" data-id="${esc(c.id)}" style="${vars(c.cat)}"><span class="glyph">${icon(c.cat)}</span><span><span class="fmt">${esc(fmtLabel(c))}${S.fav[c.id] ? ' · ★' : ''}</span><h3>${esc(c.title)}</h3><span class="meta">${esc(catOf(c).name)} · ${c.min} min${nextLabel(c.id)}</span></span></button></div>`).join('')
+  const row = c => `<div class="${S.read[c.id] ? 'done' : ''}"><button class="item" data-id="${esc(c.id)}" style="${vars(c.cat)}"><span class="glyph">${icon(c.cat)}</span><span><span class="fmt">${esc(fmtLabel(c))}${S.fav[c.id] ? ' · ★' : ''}</span><h3>${esc(c.title)}</h3><span class="meta">${esc(catOf(c).name)} · ${c.min} min${nextLabel(c.id)}</span></span></button></div>`;
+  if (filter === 'today' && !query && page.length) {
+    // Deux parties : les nouvelles cartes du jour, puis les révisions prévues aujourd'hui.
+    const fresh = page.filter(c => !S.srs[c.id]), rev = page.filter(c => S.srs[c.id]);
+    view = [...fresh, ...rev].map(c => c.id);
+    $('secTitle').textContent = 'Nouvelles cartes du jour';
+    $('list').innerHTML = (fresh.length ? fresh.map(row).join('') : '<p class="empty">Nouvelles cartes du jour terminées.</p>')
+      + (rev.length ? `<p class="sec">À revoir aujourd'hui</p><p class="hint">Des cartes déjà faites, qui reviennent pour que tu les retiennes. Réponds juste au quiz pour les espacer davantage.</p>` + rev.map(row).join('') : '');
+    $('more').hidden = true;
+    return;
+  }
+  $('list').innerHTML = page.length ? page.map(row).join('')
     : `<p class="empty">${query ? 'Aucune carte ne correspond à ta recherche.' : (E[filter] || "Aucune carte dans cette catégorie pour l'instant. De nouvelles cartes arrivent chaque nuit.")}</p>`;
   $('more').hidden = list.length <= shown;
 }
@@ -242,7 +270,7 @@ function finish() {
   // Le calendrier n'avance que pour une carte nouvelle ou une révision due : relire en avance ne compte pas.
   if (!r || r.due <= today()) {
     const n = review(cur.id, !missed);
-    m.textContent = missed ? 'Pas tout juste : cette carte reviendra demain.' : `Bravo ! Prochaine révision dans ${n} jour${n > 1 ? 's' : ''}.`;
+    m.textContent = missed ? `Pas tout juste : cette carte reviendra dans ${n} jours pour la revoir.` : `Bravo ! Prochaine révision dans ${n} jours.`;
   } else {
     const n = daysBetween(today(), r.due);
     m.textContent = `Relecture libre : la révision reste prévue dans ${n} jour${n > 1 ? 's' : ''}.`;

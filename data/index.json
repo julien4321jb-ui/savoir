@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-16-16",
+ "rev": "2026-12-17-29",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -8,6 +8,10 @@
   {
    "f": "2026-12-16.json",
    "n": 3
+  },
+  {
+   "f": "2026-12-17.json",
+   "n": 13
   }
  ],
  "cards": [
@@ -138,6 +142,110 @@
    "title": "Le paradoxe des anniversaires",
    "created": "2026-12-16",
    "file": "2026-12-16.json"
+  },
+  {
+   "id": "virus-vs-bacterie",
+   "cat": "science",
+   "fmt": "comparaison",
+   "title": "Virus et bactéries : quelle est la différence ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "fichier-supprime-disparition-disque",
+   "cat": "tech",
+   "fmt": "vrai-faux",
+   "title": "Un fichier supprimé de la corbeille disparaît immédiatement du disque dur",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "paradoxe-de-monty-hall",
+   "cat": "maths",
+   "fmt": "vrai-faux",
+   "title": "Au jeu de Monty Hall, changer de porte double tes chances de gagner",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "assemblee-generale-onu",
+   "cat": "geo",
+   "fmt": "serie",
+   "title": "L'Assemblée générale de l'ONU : quelle est sa réelle influence ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "communication-arbres-mycorhize",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les arbres s'entraident intentionnellement via un réseau souterrain",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "astrologie-vs-astronomie-separation",
+   "cat": "astro",
+   "fmt": "comparaison",
+   "title": "Astrologie et astronomie : la grande séparation",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "pourquoi-on-roule-a-droite-ou-a-gauche",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "Pourquoi roule-t-on à droite en France et à gauche au Royaume-Uni ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "pib-vs-idh",
+   "cat": "economie",
+   "fmt": "comparaison",
+   "title": "PIB vs IDH : comment mesure-t-on le bien-être d'un pays ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "frontieres-afrique-lignes-droites",
+   "cat": "geographie",
+   "fmt": "faits-positions-debats",
+   "title": "Pourquoi les frontières africaines sont-elles des lignes droites ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "point-de-cote-course",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous parfois des points de côté en courant ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "hauteur-tableaux-musee",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi les musées accrochent-ils souvent les tableaux à hauteur des yeux ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "ethique-et-morale",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "D'où vient notre idée du bien et du mal ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
+  },
+  {
+   "id": "genres-grammaticaux-origine-fonctions",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "Pourquoi les langues attribuent un genre aux objets ?",
+   "created": "2026-12-17",
+   "file": "2026-12-17.json"
   }
  ]
 }

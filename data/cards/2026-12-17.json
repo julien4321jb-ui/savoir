@@ -1,0 +1,664 @@
+[
+ {
+  "id": "virus-vs-bacterie",
+  "cat": "science",
+  "fmt": "comparaison",
+  "title": "Virus et bactéries : quelle est la différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "virus",
+   "bactérie",
+   "antibiotiques",
+   "microbiologie",
+   "cellule"
+  ],
+  "hook": "Pourquoi les antibiotiques ne servent-ils à rien contre la grippe ? Tout s'explique par la nature du microbe.",
+  "core": [
+   "La bactérie est un organisme vivant unicellulaire autonome.",
+   "Le virus n'est pas une cellule autonome : il doit parasiter une cellule pour fabriquer des copies de lui-même.",
+   "Les antibiotiques bloquent les mécanismes vitaux des bactéries, mais n'ont aucun effet sur les virus."
+  ],
+  "ex": "En cas d'angine virale, le médecin ne prescrit pas d'antibiotiques car ils n'auraient aucun effet sur le virus. Ils ne sont utiles qu'en cas d'angine bactérienne.",
+  "deep": "En plus de leur fonctionnement, leur taille est très différente : une bactérie mesure généralement autour d'un micromètre, tandis qu'un virus est environ 10 à 100 fois plus petit.",
+  "cmp": [
+   [
+    "Bactérie",
+    "Cellule vivante autonome qui peut se nourrir et se reproduire toute seule."
+   ],
+   [
+    "Virus",
+    "Fragment de matériel génétique protégé par une coque, incapable de se multiplier sans infecter une cellule hôte."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Pourquoi les antibiotiques sont-ils inefficaces contre les virus ?",
+    "o": [
+     "Les virus sont trop petits pour être touchés",
+     "Les antibiotiques ciblent des structures spécifiques aux bactéries",
+     "Les virus absorbent les antibiotiques sans subir de dommages"
+    ],
+    "a": 1,
+    "w": "Les antibiotiques attaquent le fonctionnement cellulaire des bactéries, une structure que les virus ne possèdent pas."
+   }
+  ],
+  "src": [
+   [
+    "Inserm (Institut national de la santé et de la recherche médicale)",
+    "https://www.inserm.fr"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "fichier-supprime-disparition-disque",
+  "cat": "tech",
+  "fmt": "vrai-faux",
+  "title": "Un fichier supprimé de la corbeille disparaît immédiatement du disque dur",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "fichier supprimé",
+   "corbeille",
+   "disque dur",
+   "réécriture",
+   "données"
+  ],
+  "hook": "Tu penses qu'en vidant la corbeille de ton ordinateur, tes documents disparaissent à jamais ? La réalité informatique est bien différente.",
+  "core": [
+   "Quand tu vides la corbeille, le système d'exploitation ne supprime pas immédiatement le contenu du fichier.",
+   "Il retire simplement l'adresse du fichier dans son sommaire interne et marque cet espace mémoire comme « disponible ».",
+   "Les données d'origine restent intactes sur le disque tant que de nouvelles informations ne sont pas enregistrées par-dessus."
+  ],
+  "ex": "C'est comme effacer le titre d'un chapitre dans le sommaire d'un livre : la page reste bien là, mais le système ne sait plus directement où la trouver.",
+  "deep": "Pour effacer définitivement une donnée, il faut réécrire des informations aléatoires sur l'emplacement mémoire (un procédé appelé broyage numérique). Sur les disques SSD récents, la commande système TRIM effectue ce nettoyage plus rapidement, mais la récupération reste souvent possible avec des logiciels spécialisés avant l'écrasement.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Que fait réellement l'ordinateur lorsque l'on vide la corbeille ?",
+    "o": [
+     "Il détruit physiquement les données du disque",
+     "Il supprime le pointeur du fichier et marque l'emplacement comme disponible",
+     "Il compresse le fichier pour gagner de la place"
+    ],
+    "a": 1,
+    "w": "Le fichier reste physiquement sur le disque ; seul le lien vers celui-ci est effacé du sommaire du système."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Suppression de fichier",
+    "https://fr.wikipedia.org/wiki/Suppression_de_fichier"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "paradoxe-de-monty-hall",
+  "cat": "maths",
+  "fmt": "vrai-faux",
+  "title": "Au jeu de Monty Hall, changer de porte double tes chances de gagner",
+  "min": 2,
+  "level": "intermediaire",
+  "keywords": [
+   "probabilités",
+   "monty hall",
+   "paradoxe",
+   "statistiques",
+   "prise de décision"
+  ],
+  "hook": "Face à 3 portes dont une seule cache une voiture, l'intuition dit qu'une fois une mauvaise porte éliminée, c'est du 50/50. C'est une erreur !",
+  "core": [
+   "Au départ, tu as 1 chance sur 3 de choisir la bonne porte, et donc 2 chances sur 3 de choisir une chèvre.",
+   "Le présentateur, qui sait où se trouve la voiture, ouvre toujours une porte contenant une chèvre parmi celles que tu n'as pas choisies.",
+   "Si ton premier choix était mauvais (ce qui arrive 2 fois sur 3), la voiture se trouve obligatoirement derrière la dernière porte fermée.",
+   "En changeant systématiquement de porte, tu gagnes donc dans 2 cas sur 3, contre seulement 1 chance sur 3 si tu conserves ton choix initial."
+  ],
+  "ex": "Imagine le jeu avec 100 portes : tu en choisis une (1 % de chance). Le présentateur élimine 98 portes avec des chèvres. La seule porte restante a 99 % de chances de cacher la voiture !",
+  "deep": "Ce paradoxe repose sur le comportement du présentateur : il n'ouvre pas une porte au hasard, il injecte de l'information dans le jeu en évitant la voiture et ta porte initialement choisie.",
+  "verdict": "VRAI",
+  "quiz": [
+   {
+    "q": "Quelle est ta probabilité de gagner si tu gardes ton choix initial ?",
+    "o": [
+     "1 chance sur 3",
+     "1 chance sur 2",
+     "2 chances sur 3"
+    ],
+    "a": 0,
+    "w": "Ton premier choix a été fait au hasard parmi 3 portes, sans aucune information, donc la probabilité initiale de 1/3 ne change jamais pour cette porte."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Problème de Monty Hall",
+    "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "assemblee-generale-onu",
+  "cat": "geo",
+  "fmt": "serie",
+  "title": "L'Assemblée générale de l'ONU : quelle est sa réelle influence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "ONU",
+   "Assemblée générale",
+   "résolutions",
+   "droit international",
+   "vote"
+  ],
+  "hook": "À l'Assemblée générale de l'ONU, les Tuvalu ou Monaco disposent d'une voix qui pèse exactement autant que celle des États-Unis ou de la Chine.",
+  "core": [
+   "L'Assemblée générale réunit les 193 États membres de l'ONU sur un principe d'égalité : un État égale une voix.",
+   "Contrairement au Conseil de sécurité, ses résolutions n'ont pas de force juridique obligatoire et restent des recommandations.",
+   "Elles expriment toutefois l'opinion de la communauté internationale et possèdent un fort poids politique et moral.",
+   "Elle vote le budget de l'ONU, admet les nouveaux membres et élit les membres non permanents du Conseil de sécurité."
+  ],
+  "ex": "La Déclaration universelle des droits de l'homme a été adoptée en 1948 sous la forme d'une résolution de l'Assemblée générale.",
+  "deep": "Bien que non contraignantes, des résolutions répétées ou adoptées à une quasi-unanimité peuvent inspirer de futurs traités et façonner le droit international coutumier.",
+  "series": {
+   "id": "onu",
+   "name": "Comprendre l'ONU",
+   "ep": 2,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Quelle est la portée juridique principale des résolutions de l'Assemblée générale ?",
+    "o": [
+     "Elles sont obligatoires pour tous les États",
+     "Elles ont une valeur de recommandation non contraignante",
+     "Elles s'imposent uniquement aux pays qui ont voté contre"
+    ],
+    "a": 1,
+    "w": "Seul le Conseil de sécurité peut adopter des résolutions juridiquement contraignantes."
+   },
+   {
+    "q": "Combien de voix possède chaque pays membre à l'Assemblée générale ?",
+    "o": [
+     "Une seule voix pour chaque État",
+     "Un nombre de voix proportionnel à sa population",
+     "Un nombre de voix lié à sa contribution financière"
+    ],
+    "a": 0,
+    "w": "Le principe d'égalité souveraine garantit une voix par État, quelle que soit sa taille."
+   }
+  ],
+  "src": [
+   [
+    "Article Wikipédia - Assemblée générale des Nations unies",
+    "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_g%C3%A9n%C3%A9rale_des_Nations_unies"
+   ],
+   [
+    "Article Wikipédia - Charte des Nations unies",
+    "https://fr.wikipedia.org/wiki/Charte_des_Nations_unies"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "communication-arbres-mycorhize",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les arbres s'entraident intentionnellement via un réseau souterrain",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "arbres",
+   "forêt",
+   "mycorhize",
+   "champignons",
+   "wood wide web",
+   "écologie"
+  ],
+  "hook": "L'image d'une forêt solidaire connectée par un réseau de communication souterrain est très populaire. Pourtant, la réalité scientifique décrit des mécanismes d'échange bien plus opportunistes.",
+  "core": [
+   "Les racines des arbres s'associent à des champignons du sol pour former une symbiose appelée mycorhize.",
+   "Des nutriments et des signaux chimiques peuvent effectivement circuler d'une plante à l'autre par l'intermédiaire de ces fils microscopiques de champignons.",
+   "Cependant, les biologistes s'accordent sur le fait que ces transferts ne relèvent pas d'une intention d'entraide ou d'altruisme entre arbres, mais des besoins biologiques propres aux champignons et de réactions opportunistes."
+  ],
+  "ex": "Lorsqu'un arbre attaqué par des insectes émet des molécules de stress, l'arbre voisin peut les intercepter et renforcer ses défenses. Il s'agit d'une détection passive d'un signal diffusé dans l'environnement, et non d'un message d'avertissement envoyé délibérément.",
+  "deep": "Le concept de « Wood-Wide Web » a été popularisé à la fin des années 1990 à la suite d'études sur les flux de carbone entre plantes (comme les travaux de Suzanne Simard en 1997). Si les chercheurs reconnaissent l'existence de ces connexions, la biologie moderne recadre le phénomène dans le cadre de la compétition et du troc de ressources, loin de toute vision anthropomorphique.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle est la nature du lien entre les champignons du sol et les racines des arbres ?",
+    "o": [
+     "Une symbiose mycorhizienne",
+     "Un réseau de communication conscient",
+     "Un parasitisme destructeur"
+    ],
+    "a": 0,
+    "w": "Il s'agit d'une symbiose mycorhizienne où chaque organisme échange des ressources selon ses propres besoins."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Réseau mycorhizien",
+    "https://fr.wikipedia.org/wiki/R%C3%A9seau_mycorhizien"
+   ],
+   [
+    "Wikipédia — Mycorhize",
+    "https://fr.wikipedia.org/wiki/Mycorhize"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "astrologie-vs-astronomie-separation",
+  "cat": "astro",
+  "fmt": "comparaison",
+  "title": "Astrologie et astronomie : la grande séparation",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "astronomie",
+   "astrologie",
+   "histoire des sciences",
+   "Kepler",
+   "Lumières"
+  ],
+  "hook": "Pendant des siècles, observer les étoiles servait autant à calculer le calendrier qu'à prédire l'avenir. Quand et pourquoi ces deux pratiques se sont-elles séparées ?",
+  "core": [
+   "Pendant l'Antiquité et le Moyen Âge, astronomie et astrologie étaient indissociables et pratiquées par les mêmes savants.",
+   "La rupture s'est amorcée aux XVIe et XVIIe siècles grâce à la révolution scientifique portée par Copernic, Galilée et Newton.",
+   "L'usage de la lunette astronomique et l'essor des mathématiques ont permis d'expliquer le mouvement des planètes par des lois physiques simples.",
+   "Au XVIIIe siècle, la période des Lumières écarte définitivement l'astrologie des institutions scientifiques officielles."
+  ],
+  "ex": "L'astronome Johannes Kepler (1571-1630) dressait des thèmes astraux pour financer ses travaux, tout en découvrant les lois mathématiques fondamentales de l'orbite des planètes.",
+  "deep": "En France, dès la création de l'Académie royale des sciences en 1666, l'astrologie n'est pas retenue parmi les disciplines scientifiques et se trouve écartée des travaux officiels de l'institution.",
+  "cmp": [
+   [
+    "Astronomie",
+    "Science fondée sur l'observation méthodique et la physique pour étudier l'origine, le mouvement et la composition des corps célestes."
+   ],
+   [
+    "Astrologie",
+    "Tradition culturelle et symbolique associant la position des astres aux événements humains, non validée par la méthode scientifique."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "À quelle période l'astrologie a-t-elle été écartée des institutions scientifiques en Europe ?",
+    "o": [
+     "À l'Antiquité grecque",
+     "Pendant le Moyen Âge",
+     "Aux XVIIe et XVIIIe siècles"
+    ],
+    "a": 2,
+    "w": "C'est à l'époque moderne (XVIIe-XVIIIe siècles) avec l'essor de la méthode scientifique et des Lumières que la rupture est consommée."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Histoire de l'astrologie",
+    "https://fr.wikipedia.org/wiki/Histoire_de_l%27astrologie"
+   ],
+   [
+    "Encyclopædia Universalis - Astrologie et astronomie",
+    "https://www.universalis.fr/"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "pourquoi-on-roule-a-droite-ou-a-gauche",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "Pourquoi roule-t-on à droite en France et à gauche au Royaume-Uni ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "histoire",
+   "circulation",
+   "Royaume-Uni",
+   "France",
+   "Napoléon"
+  ],
+  "hook": "T'es-tu déjà demandé pourquoi les Britanniques roulent à gauche alors que la plupart des Européens roulent à droite ? L'explication remonte aux chevaliers du Moyen Âge et aux choix politiques français.",
+  "core": [
+   "Au Moyen Âge, les cavaliers circulaient plutôt à gauche : la majorité étant droite, tenir les rênes à gauche permettait de dégainer rapidement l'épée de la main droite face à un arrivant.",
+   "En France, la Révolution (1792-1794) a introduit la conduite à droite, puis Napoléon Bonaparte a consolidé et généralisé cette règle dans les territoires conquis.",
+   "Cette règle s'est ainsi imposée dans de nombreux pays d'Europe continentale comme l'Allemagne, l'Italie ou l'Espagne.",
+   "Le Royaume-Uni, n'ayant jamais été conquis par l'Empereur français, a simplement conservé la tradition médiévale de circuler à gauche."
+  ],
+  "ex": "La Suède a roulé à gauche jusqu'au 3 septembre 1967. Ce jour-là, appelé le « Dagen H », tout le pays s'est arrêté pour basculer définitivement la conduite à droite.",
+  "deep": "Aujourd'hui, environ 66 % de la population mondiale roule à droite et 34 % à gauche (estimation). La conduite à gauche reste majoritaire dans les pays de l'ancien Empire britannique comme l'Inde, l'Australie ou l'Afrique du Sud.",
+  "quiz": [
+   {
+    "q": "Pourquoi les chevaliers du Moyen Âge préféraient-ils circuler à gauche ?",
+    "o": [
+     "Pour éviter les projections de boue",
+     "Pour pouvoir dégainer leur épée de la main droite en cas d'attaque",
+     "Pour laisser passer les rois et les reines"
+    ],
+    "a": 1,
+    "w": "Étant majoritairement droitiers, circuler à gauche leur permettait de garder leur bras armé du côté du croisement."
+   },
+   {
+    "q": "Quel personnage historique a répandu la conduite à droite en Europe continentale ?",
+    "o": [
+     "Louis XIV",
+     "Napoléon Bonaparte",
+     "Jules César"
+    ],
+    "a": 1,
+    "w": "Napoléon a consolidé et étendu la conduite à droite à l'ensemble des territoires qu'il a conquis."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Sens de circulation (route)",
+    "https://fr.wikipedia.org/wiki/Sens_de_circulation_(route)"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "pib-vs-idh",
+  "cat": "economie",
+  "fmt": "comparaison",
+  "title": "PIB vs IDH : comment mesure-t-on le bien-être d'un pays ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "PIB",
+   "IDH",
+   "économie",
+   "développement",
+   "richesse"
+  ],
+  "hook": "Un pays peut-il être très riche selon sa monnaie, tout en ayant une population en mauvaise santé et mal instruite ?",
+  "core": [
+   "Le PIB montre la richesse matérielle globale d'une nation, mais il ne dit rien sur la répartition des richesses ou la qualité de vie des habitants.",
+   "L'IDH, créé par le Programme des Nations unies pour le développement (PNUD), complète cette vision en évaluant l'accès à la santé et au savoir."
+  ],
+  "ex": "Deux pays peuvent avoir le même PIB par habitant, mais l'un peut investir massivement dans ses hôpitaux et ses écoles (ce qui élève son IDH), tandis que l'autre non.",
+  "deep": "Le PIB ne prend pas en compte les inégalités internes, ni l'épuisement des ressources naturelles ou le travail non rémunéré. C'est pourquoi de nombreux économistes recommandent de le croiser avec l'IDH ou d'autres indicateurs environnementaux.",
+  "cmp": [
+   [
+    "PIB (Produit Intérieur Brut)",
+    "Mesure la valeur totale des biens et services produits dans un pays sur une année. Il indique la puissance économique pure."
+   ],
+   [
+    "IDH (Indice de Développement Humain)",
+    "Mesure le niveau de développement humain d'un pays à travers trois dimensions : la santé (espérance de vie), l'éducation et un niveau de vie décent."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Que mesure principalement le PIB ?",
+    "o": [
+     "Le niveau d'éducation d'une population",
+     "La valeur totale de la production économique",
+     "L'espérance de vie moyenne"
+    ],
+    "a": 1,
+    "w": "Le PIB (Produit Intérieur Brut) évalue la richesse monétaire créée par la production de biens et services."
+   }
+  ],
+  "src": [
+   [
+    "Programme des Nations unies pour le développement (PNUD)",
+    "https://hdr.undp.org/"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "frontieres-afrique-lignes-droites",
+  "cat": "geographie",
+  "fmt": "faits-positions-debats",
+  "title": "Pourquoi les frontières africaines sont-elles des lignes droites ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "frontières",
+   "colonisation",
+   "partage de l'Afrique",
+   "conférence de Berlin",
+   "géopolitique"
+  ],
+  "hook": "En regardant une carte de l'Afrique, on remarque que de nombreuses frontières suivent des lignes géométriques parfaites. D'où viennent ces tracés ?",
+  "facts": [
+   "Entre la fin du XIXe siècle et le début du XXe siècle, les puissances coloniales européennes ont délimité leurs zones d'influence en Afrique sans tenir compte des réalités locales.",
+   "La conférence de Berlin (1884-1885) a fixé les règles du partage du continent entre Européens par le biais de traités et de négociations diplomatiques menées à distance.",
+   "Lors des indépendances dans les années 1960, l'Organisation de l'unité africaine (OUA) a adopté le principe de l'intangibilité des frontières héritées de la colonisation pour éviter de vastes conflits territoriaux."
+  ],
+  "who": [
+   [
+    "Historiens et géographes",
+    "Ils rappellent que ces lignes géométriques ont été tracées sur des cartes en Europe par des diplomates qui ignoraient la géographie humaine, linguistique et culturelle du terrain."
+   ],
+   [
+    "Dirigeants africains post-indépendances",
+    "Ils ont choisi de maintenir ces frontières pour préserver la paix et l'intégrité territoriale des jeunes États, craignant qu'une modification n'entraîne une instabilité généralisée."
+   ]
+  ],
+  "debate": [
+   "Ces frontières artificielles sont-elles la cause principale des conflits ethniques et politiques actuels en séparant des peuples ou en forçant des communautés rivales à cohabiter ?",
+   "Modifier ces tracés historiques apporterait-il une solution pérenne ou ouvrirait-il la voie à une instabilité géopolitique ingérable ?",
+   "Quel est le rôle des dynamiques politiques internes et de la gouvernance actuelle dans les crises par rapport à l'héritage colonial ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel principe a été adopté par les États africains lors de leurs indépendances concernant les frontières coloniales ?",
+    "o": [
+     "Leur redécoupage total selon des critères ethniques",
+     "Leur maintien en l'état pour éviter des conflits territoriaux",
+     "Leur suppression pour créer un État continental unique"
+    ],
+    "a": 1,
+    "w": "L'OUA a acté le principe de l'intangibilité des frontières héritées de la colonisation pour préserver la stabilité."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis",
+    "https://www.universalis.fr"
+   ],
+   [
+    "Union africaine",
+    "https://au.int"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "point-de-cote-course",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous parfois des points de côté en courant ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "course à pied",
+   "point de côté",
+   "effort",
+   "diaphragme",
+   "recherche médicale"
+  ],
+  "hook": "Cette douleur aiguë dans le flanc s'invite souvent en plein effort. Mais de quoi s'agit-il vraiment ?",
+  "core": [
+   "La cause exacte du point de côté (ou douleur abdominale liée à l'effort) ne fait pas l'unanimité au sein de la communauté scientifique.",
+   "Plusieurs hypothèses principales sont avancées : l'irritation du péritoine par les mouvements des viscères, l'ischémie (manque d'oxygène) du diaphragme ou encore la traction exercée sur les ligaments soutenant les organes.",
+   "Aucun consensus définitif n'existe à ce jour, même si le phénomène est particulièrement documenté chez les coureurs et les nageurs."
+  ],
+  "ex": "Si tu cours trop vite après un repas copieux, les mouvements répétés combinés à la digestion augmentent la probabilité d'une de ces causes.",
+  "deep": "Pour tenter d'atténuer la douleur, les sportifs adoptent souvent des techniques empiriques : ralentir l'allure, expirer profondément en contractant les abdominaux ou presser la zone douloureuse.",
+  "quiz": [
+   {
+    "q": "La cause exacte du point de côté est-elle totalement élucidée par la science ?",
+    "o": [
+     "Oui, c'est un fait établi",
+     "Non, plusieurs hypothèses coexistent sans consensus définitif",
+     "Non, c'est un phénomène purement psychologique"
+    ],
+    "a": 1,
+    "w": "Plusieurs pistes sont étudiées (péritoine, diaphragme, ligaments), mais la recherche n'a pas encore tranché définitivement."
+   }
+  ],
+  "src": [
+   [
+    "Point de côté - Wikipédia",
+    "https://fr.wikipedia.org/wiki/Point_de_c%C3%B4t%C3%A9"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "hauteur-tableaux-musee",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi les musées accrochent-ils souvent les tableaux à hauteur des yeux ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "musée",
+   "scénographie",
+   "accrochage",
+   "art",
+   "exposition"
+  ],
+  "hook": "Dans un musée, tu as souvent l'impression que les œuvres sont placées juste en face de ton regard. Est-ce une règle stricte ?",
+  "core": [
+   "Il n'existe pas de règle universelle figée, mais la pratique courante consiste à placer le centre du tableau ou sa ligne médiane autour de 1,50 mètre ou 1,60 mètre du sol.",
+   "Cette hauteur d'accrochage approximative correspond à la vision naturelle d'un visiteur debout de taille moyenne.",
+   "Les musées et les galeries adaptent toutefois cette hauteur selon la taille des œuvres, l'espace des salles et le public attendu."
+  ],
+  "ex": "Dans une exposition de peintures anciennes de grande taille, le centre de l'œuvre est parfois abaissé pour que le haut du tableau reste visible sans effort excessif.",
+  "deep": "Cette habitude muséographique vise à offrir un confort de visite optimal et à réduire la fatigue visuelle. Elle peut varier si l'exposition est spécifiquement conçue pour des enfants ou pour des personnes en fauteuil roulant.",
+  "quiz": [
+   {
+    "q": "La hauteur d'accrochage autour de 1,50 m - 1,60 m est-elle une obligation absolue ?",
+    "o": [
+     "Oui, c'est une loi internationale obligatoire",
+     "Non, c'est une pratique courante et adaptable",
+     "Oui, tous les musées ont la même hauteur exacte"
+    ],
+    "a": 1,
+    "w": "Cette hauteur est une recommandation pratique pour le confort, mais elle varie selon les œuvres et les salles."
+   },
+   {
+    "q": "Quel facteur influence principalement le choix de cette hauteur d'accrochage ?",
+    "o": [
+     "La couleur du mur",
+     "La taille moyenne des visiteurs",
+     "Le prix du tableau"
+    ],
+    "a": 1,
+    "w": "L'accrochage cherche à s'aligner sur la vision naturelle d'un visiteur debout."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Musée",
+    "https://www.universalis.fr/encyclopedie/musee/"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "ethique-et-morale",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "D'où vient notre idée du bien et du mal ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "morale",
+   "éthique",
+   "philosophie",
+   "valeurs"
+  ],
+  "hook": "Pourquoi savons-nous intuitivement qu'il ne faut pas mentir ou voler ? Est-ce inné ou culturel ?",
+  "core": [
+   "La morale désigne l'ensemble des règles, des devoirs et des valeurs transmis par une société ou une religion pour guider nos actions.",
+   "L'éthique, quant à elle, est une démarche plus personnelle : c'est une réflexion critique sur ces règles pour décider de la meilleure façon d'agir dans une situation précise.",
+   "Historiquement, les philosophes ont cherché à fonder ces notions soit sur la raison (comme Kant), soit sur la recherche du bonheur et de l'utilité collective (comme les utilitaristes)."
+  ],
+  "ex": "Dire « ne pas tuer » est une règle morale universelle. Choisir d'interrompre ou non un traitement médical pour un proche relève d'un questionnement éthique.",
+  "deep": "En latin (mos) comme en grec (ethos), ces deux mots signifient à l'origine « les mœurs » ou « l'habitude ». La distinction moderne entre les deux est devenue centrale en bioéthique.",
+  "quiz": [
+   {
+    "q": "Quelle est la principale différence entre morale et éthique ?",
+    "o": [
+     "La morale est individuelle, l'éthique est collective",
+     "La morale vient des règles de la société, l'éthique est une réflexion personnelle",
+     "Il n'y a aucune différence, ce sont des synonymes"
+    ],
+    "a": 1,
+    "w": "La morale renvoie aux règles reçues, tandis que l'éthique interroge ces règles au cas par cas."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Stanford de Philosophie — Morale et Éthique",
+    "https://plato.stanford.edu/"
+   ]
+  ],
+  "created": "2026-12-17"
+ },
+ {
+  "id": "genres-grammaticaux-origine-fonctions",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "Pourquoi les langues attribuent un genre aux objets ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "genre grammatical",
+   "langues indo-européennes",
+   "cognition",
+   "histoire linguistique",
+   "classement des noms"
+  ],
+  "hook": "Tu as déjà entendu dire que le français parle d’une « table » féminine et d’un « livre » masculin. D’où vient cette habitude ?",
+  "core": [
+   "Le genre grammatical est une catégorie qui classe les noms en groupes, souvent appelés masculin, féminin (et parfois neutre).",
+   "Dans les langues indo‑européennes, le système de genre remonte à la proto‑langue indo‑européenne, où les noms étaient déjà marqués par des terminaisons différentes.",
+   "Ces marques ont aidé les locuteurs à suivre les accords entre noms, adjectifs et verbes, facilitant la cohérence du discours.",
+   "Des études cognitives montrent que le genre peut servir de repère mnémotechnique, aidant à mémoriser les relations syntaxiques.",
+   "D’autres familles, comme les langues bantoues ou finno‑ougriens, n’utilisent pas le genre ou l’utilisent différemment, ce qui montre que le phénomène n’est pas universel."
+  ],
+  "ex": "En français, on dit « la table » (féminin) et « le livre » (masculin) ; en finnois, le même mot « pöytä » (table) n’a aucun genre.",
+  "deep": "Certains linguistes pensent que le genre a d’abord été un système de classification basé sur des caractéristiques perceptibles (forme, fonction), puis s’est figé en règles grammaticales, tandis que d’autres soulignent son rôle purement grammatical comme moyen d’éviter les ambiguïtés.",
+  "quiz": [
+   {
+    "q": "Dans la langue proto‑indo‑européenne, le genre grammatical était déjà présent.",
+    "o": [
+     "Vrai",
+     "Faux"
+    ],
+    "a": 0,
+    "w": "Les reconstructions linguistiques montrent que le système de genre existait déjà dans la langue mère."
+   },
+   {
+    "q": "Quel avantage cognitif le genre grammatical peut‑il offrir aux locuteurs ?",
+    "o": [
+     "Faciliter la mémorisation des accords",
+     "Permettre de prononcer plus vite",
+     "Éliminer les pluriels"
+    ],
+    "a": 0,
+    "w": "Le genre crée des repères qui aident à suivre les relations syntaxiques et à retenir les formes des mots."
+   }
+  ],
+  "src": [
+   [
+    "Grammatical gender – Wikipedia",
+    "https://en.wikipedia.org/wiki/Grammatical_gender"
+   ],
+   [
+    "Indo-European languages – Wikipedia",
+    "https://en.wikipedia.org/wiki/Indo-European_languages"
+   ]
+  ],
+  "created": "2026-12-17"
+ }
+]

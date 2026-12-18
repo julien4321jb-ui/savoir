@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-17-29",
+ "rev": "2026-12-18-39",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -12,6 +12,10 @@
   {
    "f": "2026-12-17.json",
    "n": 13
+  },
+  {
+   "f": "2026-12-18.json",
+   "n": 10
   }
  ],
  "cards": [
@@ -246,6 +250,86 @@
    "title": "Pourquoi les langues attribuent un genre aux objets ?",
    "created": "2026-12-17",
    "file": "2026-12-17.json"
+  },
+  {
+   "id": "micro-ondes-interieur-exterieur",
+   "cat": "science",
+   "fmt": "vrai-faux",
+   "title": "Le micro-ondes chauffe les aliments de l'intérieur vers l'extérieur",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "pourcentages-inverses-pieges",
+   "cat": "maths",
+   "fmt": "lecon",
+   "title": "Comment déjouer les pièges des pourcentages",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "horoscope-diversite-culturelle-zodiaque",
+   "cat": "astro",
+   "fmt": "comparaison",
+   "title": "Un même ciel, des horoscopes différents",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "origine-expression-poser-un-lapin",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "D'où vient l'expression « poser un lapin » ?",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "taxe-carbone-frontieres-europe",
+   "cat": "economie",
+   "fmt": "faits-positions-debats",
+   "title": "La taxe carbone aux frontières de l'Europe : protectionnisme vert ou outil climatique ?",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "pourquoi-clipperton-est-francaise",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Pourquoi l'île de Clipperton est-elle française ?",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "tremblement-paupiere",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi nos paupières se mettent-elles parfois à trembler ?",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "trompe-l-oeil-art",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Le trompe-l'œil : quand la peinture joue avec notre cerveau",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "peut-on-etre-totalement-altruiste",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Peut-on vraiment être totalement altruiste ?",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
+  },
+  {
+   "id": "origine-et-impact-des-insultes",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "D'où viennent nos insultes et pourquoi soulagent-elles ?",
+   "created": "2026-12-18",
+   "file": "2026-12-18.json"
   }
  ]
 }

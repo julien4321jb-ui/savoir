@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-19",
+ "runs": [
+  {
+   "date": "2026-12-19",
+   "started": "2026-12-19T07:10:55.493Z",
+   "finished": "2026-12-19T07:29:35.472Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 13,
+   "rejected": 0,
+   "notes": [
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : quota épuisé, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Masse et poids : quelle est la différence ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://www.bipm.org/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "masse-vs-poids"
+    },
+    {
+     "cat": "tech",
+     "title": "Il faut vider entièrement la batterie de son smartphone avant de le recharger",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "decharger-completement-batterie-smartphone"
+    },
+    {
+     "cat": "maths",
+     "title": "Pourquoi le chiffre 1 domine le monde",
+     "fmt": "chiffre",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Loi_de_Benford",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "loi-de-benford"
+    },
+    {
+     "cat": "geo",
+     "title": "Les Casques bleus : quel est le réel pouvoir des forces de l'ONU ?",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://peacekeeping.un.org/fr",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Maintien_de_la_paix",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "casques-bleus-onu-pouvoir"
+    },
+    {
+     "cat": "nature",
+     "title": "D'où vient l'odeur de la terre après la pluie ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/P%C3%A9trichor",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "odeur-pluie-petrichor"
+    },
+    {
+     "cat": "astro",
+     "title": "La NASA a créé un 13e signe du zodiaque",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://spaceplace.nasa.gov/starfinder2/en/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Ophiuchus_(astrologie)",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "nasa-13e-signe-zodiaque"
+    },
+    {
+     "cat": "histoire",
+     "title": "Les Vikings portaient des casques à cornes",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://en.natmus.dk/historical-knowledge/denmark/the-viking-age/the-myth-of-the-viking-helmet/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "vikings-casques-a-cornes"
+    },
+    {
+     "cat": "economie",
+     "title": "La taxe de séjour : à quoi sert vraiment l'argent de nos vacances ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.service-public.fr/particuliers/vosdroits/F2042",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "La source citée ne correspond pas au titre réel de la page indiquée : l’URL https://www.service-public.fr/particuliers/vosdroits/F2042 pointe vers la page « Taxe de séjour », alors que la vérification indique le titre « Logement à louer décent | Service Public ». Cette incohérence doit être corrigée."
+      ]
+     },
+     "corrected": true,
+     "id": "taxe-de-sejour-tourisme",
+     "minorLeft": true
+    },
+    {
+     "cat": "geographie",
+     "title": "Comment la France a-t-elle autant de fuseaux horaires ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "La source citée est la page d'accueil de Wikipédia, qui ne pointe pas directement vers l'information sur les fuseaux horaires de la France. Il faut une source plus précise qui couvre le sujet."
+      ]
+     },
+     "corrected": true,
+     "id": "france-fuseaux-horaires",
+     "minorLeft": true
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi bâillons-nous quand les autres bâillent ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/B%C3%A2illement",
+       "ok": true
+      },
+      {
+       "url": "https://www.inserm.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "contagion-baillement"
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi les statues grecques antiques ont-elles souvent le nez cassé ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Sculpture_grecque_antique",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "nez-casse-statues-grecques"
+    },
+    {
+     "cat": "philo",
+     "title": "La liberté des uns s'arrête-t-elle là où commence celle des autres ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/entries/mill/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "limites-de-la-liberte"
+    },
+    {
+     "cat": "langues",
+     "title": "Le bilinguisme protège-t-il vraiment le cerveau ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://pubmed.ncbi.nlm.nih.gov/17983634/",
+       "ok": false,
+       "why": "HTTP 203"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Bilinguisme",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "bilinguisme-effets-cognitifs"
+    }
+   ],
+   "calls": 64,
+   "failedCalls": 10
+  }
+ ]
+}

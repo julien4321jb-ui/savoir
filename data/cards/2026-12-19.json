@@ -1,0 +1,629 @@
+[
+ {
+  "id": "masse-vs-poids",
+  "cat": "science",
+  "fmt": "comparaison",
+  "title": "Masse et poids : quelle est la différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "masse",
+   "poids",
+   "gravité",
+   "physique",
+   "newton",
+   "kilogramme"
+  ],
+  "hook": "Tu pèses 70 kg sur Terre, mais seulement 12 kg sur la Lune ? En réalité, c'est un abus de langage du quotidien.",
+  "core": [
+   "Dans la vie de tous les jours, on confond souvent masse et poids car nous vivons tous sous la même gravité terrestre.",
+   "Ta masse dépend uniquement du nombre d'atomes qui te constituent : elle ne change jamais, que tu sois à Paris, en orbite ou sur Mars.",
+   "Le poids, lui, est la force d'attraction avec laquelle un astre t'attire vers son centre.",
+   "Si tu marches sur la Lune, ta masse est inchangée, mais ton poids est divisé par six car la gravité lunaire est plus faible."
+  ],
+  "ex": "Un astronaute de 80 kg a toujours une masse de 80 kg sur la Lune, mais son poids y passe d'environ 784 newtons sur Terre à seulement 130 newtons.",
+  "deep": "Le pèse-personne de ta salle de bain mesure en réalité une force (ton poids pressant un capteur) et la convertit en kilogrammes en supposant que tu te trouves à la surface de la Terre.",
+  "cmp": [
+   [
+    "Masse",
+    "La quantité de matière qui compose un objet. Elle s'exprime en kilogrammes et reste identique partout dans l'Univers."
+   ],
+   [
+    "Poids",
+    "La force gravitationnelle exercée sur cette masse. Elle s'exprime en newtons et varie selon l'endroit où l'on se trouve."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Si tu voyages sur la Lune, que devient ta masse ?",
+    "o": [
+     "Elle diminue par six",
+     "Elle reste rigoureusement identique",
+     "Elle tombe à zéro"
+    ],
+    "a": 1,
+    "w": "La masse représente la quantité de matière : elle ne dépend pas de la gravité locale et reste donc inchangée."
+   }
+  ],
+  "src": [
+   [
+    "Bureau international des poids et mesures (BIPM)",
+    "https://www.bipm.org/"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "decharger-completement-batterie-smartphone",
+  "cat": "tech",
+  "fmt": "vrai-faux",
+  "title": "Il faut vider entièrement la batterie de son smartphone avant de le recharger",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "batterie",
+   "smartphone",
+   "lithium-ion",
+   "effet mémoire",
+   "recharge"
+  ],
+  "hook": "Attendre que ton téléphone tombe à 0 % avant de le brancher est un vieux réflexe qui nuit en réalité aux appareils modernes.",
+  "core": [
+   "Les anciennes technologies d'accumulateurs (au nickel) souffraient d'un « effet mémoire » : les recharger avant épuisement réduisait artificiellement leur capacité maximale.",
+   "Les smartphones actuels utilisent tous des batteries au lithium-ion ou lithium-polymère, qui ne connaissent aucun effet mémoire.",
+   "Au contraire, les décharges complètes à 0 % imposent une forte contrainte chimique aux cellules de la batterie et accélèrent sa dégradation."
+  ],
+  "ex": "Plutôt que d'attendre la panne sèche, l'idéal pour préserver la santé d'une batterie au lithium est de maintenir son niveau de charge entre environ 20 % et 80 %.",
+  "deep": "Pour limiter l'usure provoquée par les tensions électriques élevées à 100 %, la plupart des smartphones récents intègrent une fonction de « recharge optimisée » qui suspend la charge à 80 % durant la nuit et ne la termine que juste avant ton réveil.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi les smartphones récents ne doivent-ils pas être vidés à 0 % ?",
+    "o": [
+     "Parce que les batteries lithium-ion n'ont pas d'effet mémoire et s'usent lors des décharges profondes",
+     "Parce que cela réinitialise les paramètres d'usine du téléphone",
+     "Parce que la batterie ne pourrait plus jamais accepter de charge rapide"
+    ],
+    "a": 0,
+    "w": "Les batteries lithium-ion n'ont pas d'effet mémoire ; descendre fréquemment à 0 % accélère au contraire le vieillissement chimique de leurs cellules."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Accumulateur lithium-ion",
+    "https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "loi-de-benford",
+  "cat": "maths",
+  "fmt": "chiffre",
+  "title": "Pourquoi le chiffre 1 domine le monde",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "loi de benford",
+   "statistiques",
+   "mathématiques",
+   "probabilités",
+   "fraude fiscale"
+  ],
+  "hook": "C'est la fréquence théorique à laquelle le chiffre 1 apparaît comme premier chiffre selon la loi de Benford (1938), contre moins de 5 % pour le chiffre 9.",
+  "core": [
+   "On pourrait supposer que chaque chiffre de 1 à 9 a une chance égale (environ 11 %) d'être le premier d'un nombre.",
+   "Observée d'abord par Simon Newcomb en 1881 puis par Frank Benford en 1938, cette loi montre que la répartition n'est pas uniforme dans les données naturelles.",
+   "La raison est logarithmique : pour qu'une grandeur passe de 100 à 200, elle doit doubler (+100 %), alors que passer de 800 à 900 ne demande qu'une hausse de 12,5 %.",
+   "Les grandeurs qui s'étalent sur plusieurs ordres de grandeur passent donc bien plus de temps à commencer par un 1."
+  ],
+  "ex": "Cette anomalie apparente s'observe sur les populations des pays, la longueur des fleuves ou les cours de la bourse.",
+  "deep": "Puisqu'un humain qui invente des données tend à répartir les chiffres au hasard, les auditeurs fiscaux utilisent cette loi pour repérer les déclarations comptables falsifiées.",
+  "big": "≈ 30,1 %",
+  "quiz": [
+   {
+    "q": "Comment les experts utilisent-ils la loi de Benford pour repérer des fraudes comptables ?",
+    "o": [
+     "Ils vérifient que les totaux se terminent par un chiffre impair",
+     "Ils repèrent les séries de chiffres où le 1 n'apparaît pas assez souvent",
+     "Ils cherchent des erreurs dans les opérations d'addition"
+    ],
+    "a": 1,
+    "w": "Les faussaires répartissent souvent les chiffres de 1 à 9 de manière égale, ce qui trahit la manipulation puisque les données réelles favorisent le 1."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia – Loi de Benford",
+    "https://fr.wikipedia.org/wiki/Loi_de_Benford"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "casques-bleus-onu-pouvoir",
+  "cat": "geo",
+  "fmt": "serie",
+  "title": "Les Casques bleus : quel est le réel pouvoir des forces de l'ONU ?",
+  "min": 3,
+  "level": "debutant",
+  "keywords": [
+   "Casques bleus",
+   "ONU",
+   "maintien de la paix",
+   "Conseil de sécurité",
+   "droit international"
+  ],
+  "hook": "Contrairement à une idée répandue, l'ONU ne possède pas sa propre armée permanente : les Casques bleus sont des soldats prêtés par les États membres.",
+  "core": [
+   "Les opérations de maintien de la paix sont autorisées et définies par le Conseil de sécurité de l'ONU.",
+   "Leur cadre d'action repose traditionnellement sur trois principes : le consentement des parties au conflit, une stricte impartialité, et le non-recours à la force sauf en cas de légitime défense ou de protection du mandat.",
+   "Les militaires envoyés sur le terrain restent soumis aux lois de leur pays d'origine, tout en servant sous commandement opérationnel de l'ONU.",
+   "Leur pouvoir réel est ainsi strictement borné par le mandat rédigé à New York et par le niveau d'équipement fourni par les pays contributeurs."
+  ],
+  "ex": "Au Rwanda en 1994 ou à Srebrenica en 1995, des mandats trop stricts et des effectifs réduits ont empêché les forces de l'ONU d'intervenir pour stopper des massacres de civils.",
+  "deep": "Face à ces tragédies historiques, l'ONU adopte désormais souvent des mandats dits « robustes » sous le Chapitre VII de la Charte, qui permettent aux troupes de recourir proactivement à la force pour protéger les civils en danger immédiat.",
+  "series": {
+   "id": "onu",
+   "name": "Comprendre l'ONU",
+   "ep": 3,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Qui fournit les troupes des Casques bleus sur le terrain ?",
+    "o": [
+     "Une armée de métier recrutée directement par l'ONU",
+     "Les États membres volontaires qui prêtent leurs soldats",
+     "L'OTAN de façon exclusive"
+    ],
+    "a": 1,
+    "w": "L'ONU ne dispose d'aucun contingent permanent propre et dépend entièrement des contributions militaires des États membres."
+   },
+   {
+    "q": "Quel organe de l'ONU décide du mandat et de l'envoi d'une mission de paix ?",
+    "o": [
+     "La Cour internationale de justice",
+     "L'Assemblée générale seule",
+     "Le Conseil de sécurité"
+    ],
+    "a": 2,
+    "w": "Seul le Conseil de sécurité est juridiquement habilité à créer et mandater une opération de maintien de la paix."
+   }
+  ],
+  "src": [
+   [
+    "Article Wikipédia - Maintien de la paix",
+    "https://fr.wikipedia.org/wiki/Maintien_de_la_paix"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "odeur-pluie-petrichor",
+  "cat": "nature",
+  "fmt": "lecon",
+  "title": "D'où vient l'odeur de la terre après la pluie ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "pétrichor",
+   "géosmine",
+   "pluie",
+   "bactéries",
+   "terre"
+  ],
+  "hook": "Cette odeur fraîche et terreuse qui monte quand la pluie touche un sol sec a un nom poétique : le pétrichor. Mais sais-tu qui la fabrique ?",
+  "core": [
+   "Le principal responsable est un composé chimique appelé géosmine, produit naturellement par des bactéries microscopiques vivant dans le sol.",
+   "Quand une goutte de pluie s'écrase sur une terre sèche et poreuse, elle emprisonne de minuscules poches d'air à l'impact.",
+   "Ces microbulles remontent à la surface de la goutte et éclatent, projetant une fine brume d'aérosols dans l'air.",
+   "Le vent disperse ensuite ces microgouttelettes chargées de géosmine et d'huiles végétales jusqu'à tes narines."
+  ],
+  "ex": "Le nez humain est spectaculairement sensible à la géosmine : nous pouvons la détecter même diluée à l'équivalent d'une seule goutte dans une piscine olympique.",
+  "deep": "Le terme « pétrichor » a été forgé en 1964 par deux scientifiques australiens, à partir du grec « petra » (la pierre) et « ichor » (le fluide mythique qui coulait dans les veines des dieux).",
+  "quiz": [
+   {
+    "q": "Quelle molécule est la cause principale de cette odeur de terre humide ?",
+    "o": [
+     "L'ozone",
+     "La géosmine",
+     "La chlorophylle"
+    ],
+    "a": 1,
+    "w": "La géosmine est sécrétée par des bactéries du sol et libérée dans l'air lors de l'averse."
+   },
+   {
+    "q": "Comment l'odeur parvient-elle jusqu'à notre nez ?",
+    "o": [
+     "Des bulles d'air éclatent à l'impact de la goutte et créent des aérosols",
+     "La pluie fait chauffer brutalement la terre",
+     "Les plantes rejettent du pollen sous l'eau"
+    ],
+    "a": 0,
+    "w": "L'écrasement des gouttes forme des bulles d'air qui projettent de minuscules particules odorantes en suspension."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Pétrichor",
+    "https://fr.wikipedia.org/wiki/P%C3%A9trichor"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "nasa-13e-signe-zodiaque",
+  "cat": "astro",
+  "fmt": "vrai-faux",
+  "title": "La NASA a créé un 13e signe du zodiaque",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "astrologie",
+   "astronomie",
+   "Ophiuchus",
+   "zodiaque",
+   "NASA"
+  ],
+  "hook": "Régulièrement, Internet s'enflamme : la NASA aurait intégré Ophiuchus et chamboulé toutes les dates des signes astrologiques.",
+  "core": [
+   "La NASA étudie l'astronomie, une science qui observe les corps célestes, et ne s'occupe pas d'astrologie, une tradition culturelle et symbolique sans validation scientifique.",
+   "Sur le plan astronomique, le Soleil traverse effectivement 13 constellations le long de l'écliptique, dont Ophiuchus (le Serpentaire), un fait connu depuis l'Antiquité.",
+   "Il y a environ 3 000 ans, les Babyloniens ont délibérément divisé le ciel en 12 secteurs égaux de 30 degrés pour correspondre à leurs 12 mois lunaires, laissant Ophiuchus de côté.",
+   "L'agence spatiale américaine a simplement rappelé cette réalité astronomique et historique dans un article éducatif, sans jamais modifier les pratiques astrologiques."
+  ],
+  "ex": "Entre la fin novembre et la mi-décembre, le Soleil passe réellement devant les étoiles d'Ophiuchus, mais l'astrologie occidentale traditionnelle conserve son calendrier conventionnel à 12 signes.",
+  "deep": "En astronomie, les constellations ont des tailles inégales et leur alignement évolue à cause de la précession des équinoxes. L'astrologie tropicale la plus courante en Occident n'est pas calée sur les constellations physiques actuelles, mais sur un découpage géométrique lié aux saisons terrestres.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi la NASA n'a-t-elle pas modifié le zodiaque astrologique ?",
+    "o": [
+     "Elle a perdu le vote face aux astrologues",
+     "Elle est une agence scientifique qui ne définit aucun signe astrologique",
+     "Elle a seulement ajouté une planète, pas une constellation"
+    ],
+    "a": 1,
+    "w": "La NASA étudie la physique de l'espace et rappelle souvent qu'astronomie et astrologie sont deux domaines totalement distincts."
+   }
+  ],
+  "src": [
+   [
+    "NASA Space Place — Constellations and the Zodiac",
+    "https://spaceplace.nasa.gov/starfinder2/en/"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "vikings-casques-a-cornes",
+  "cat": "histoire",
+  "fmt": "vrai-faux",
+  "title": "Les Vikings portaient des casques à cornes",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Vikings",
+   "archéologie",
+   "idées reçues",
+   "Moyen Âge"
+  ],
+  "hook": "C'est l'image classique du guerrier viking, présente dans de nombreuses fictions. Pourtant, l'histoire et l'archéologie racontent tout autre chose.",
+  "core": [
+   "Aucun casque à cornes viking n'a jamais été retrouvé lors de fouilles archéologiques.",
+   "Les casques authentiques découverts sont simples, ronds ou coniques, conçus pour protéger efficacement la tête au combat sans offrir de prise facile à l'adversaire."
+  ],
+  "ex": "Le mythe populaire a été forgé au XIXe siècle, notamment par le costumier Carl Emil Doepler pour la création de l'opéra « L'Anneau du Nibelung » de Richard Wagner.",
+  "deep": "Si l'on trouve bien des représentations de casques ornés de cornes dans l'art scandinave, elles datent de l'âge du bronze, soit plus d'un millénaire avant l'époque des Vikings, et avaient un usage purement rituel.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "D'où vient principalement l'image du casque à cornes viking ?",
+    "o": [
+     "Des fouilles archéologiques en Norvège",
+     "Des récits historiques rédigés par les moines",
+     "Des costumes d'opéra du XIXe siècle"
+    ],
+    "a": 2,
+    "w": "Le mythe a été popularisé au XIXe siècle pour les besoins de la mise en scène d'opéras."
+   }
+  ],
+  "src": [
+   [
+    "Musée national du Danemark — Did Vikings really wear horned helmets?",
+    "https://en.natmus.dk/historical-knowledge/denmark/the-viking-age/the-myth-of-the-viking-helmet/"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "taxe-de-sejour-tourisme",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "La taxe de séjour : à quoi sert vraiment l'argent de nos vacances ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "taxe de séjour",
+   "tourisme",
+   "collectivité",
+   "budget",
+   "hébergement"
+  ],
+  "hook": "Quand tu réserves un hôtel ou un meublé de tourisme en France, tu ajoutes souvent une petite somme par nuitée appelée taxe de séjour. Mais où va cet argent ?",
+  "core": [
+   "La taxe de séjour est collectée par les hébergeurs (hôtels, campings, plateformes de location) auprès des touristes pour le compte de la commune ou de l'intercommunalité.",
+   "Son montant varie selon le type d'hébergement et son classement, allant de quelques centimes à plusieurs euros par nuit et par personne.",
+   "Les fonds récoltés doivent obligatoirement servir à financer des dépenses qui favorisent le tourisme ou améliorent l'accueil des visiteurs sur place."
+  ],
+  "ex": "Dans une commune touristique, l'argent de la taxe de séjour peut financer l'entretien des sentiers de randonnée, la gratuité des navettes estivales ou le fonctionnement de l'office de tourisme.",
+  "deep": "Dans certaines grandes villes, une partie de la taxe de séjour peut être affectée à des projets de transport ou de développement touristique durable, selon les décisions des collectivités locales.",
+  "quiz": [
+   {
+    "q": "À quoi sert principalement l'argent de la taxe de séjour ?",
+    "o": [
+     "À financer les dépenses liées au tourisme et à l'accueil",
+     "À rembourser la dette de l'État central",
+     "À baisser les impôts locaux des habitants permanents"
+    ],
+    "a": 0,
+    "w": "La loi impose que ces recettes soient affectées à des actions de promotion touristique et d'amélioration des équipements locaux."
+   },
+   {
+    "q": "Qui collecte directement la taxe de séjour auprès du voyageur ?",
+    "o": [
+     "L'office de tourisme national",
+     "L'hébergeur ou la plateforme de réservation",
+     "Le ministère de l'Économie"
+    ],
+    "a": 1,
+    "w": "C'est l'hébergeur (ou la plateforme en ligne pour les locations de particuliers) qui perçoit la taxe et la reverse ensuite à la collectivité."
+   }
+  ],
+  "src": [
+   [
+    "Service-Public.fr — Taxe de séjour",
+    "https://www.service-public.fr/particuliers/vosdroits/F2042"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "france-fuseaux-horaires",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Comment la France a-t-elle autant de fuseaux horaires ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "fuseaux horaires",
+   "France",
+   "outre-mer",
+   "géographie",
+   "histoire"
+  ],
+  "hook": "Le soleil ne se couche jamais sur la République française. Grâce à ses territoires répartis sur tous les océans, la France compte de nombreux fuseaux horaires à travers le monde.",
+  "core": [
+   "La France métropolitaine et ses territoires d'outre-mer couvrent au total douze fuseaux horaires différents.",
+   "Cette particularité géographique s'explique par l'histoire coloniale du pays et le maintien de territoires souverains éloignés.",
+   "Ces îles et archipels, situés dans les Caraïbes, l'océan Indien, le Pacifique et l'Atlantique, permettent cette vaste couverture horaire."
+  ],
+  "ex": "Quand il est midi à Paris en hiver (UTC+1), il est 23h à Wallis-et-Futuna (UTC+12) et 07h en Guadeloupe (UTC-4).",
+  "deep": "La gestion de ces différents fuseaux horaires nécessite des règles d'adaptation locales pour les institutions et les communications avec la métropole.",
+  "quiz": [
+   {
+    "q": "Combien de fuseaux horaires la France compte-t-elle au total avec ses territoires d'outre-mer ?",
+    "o": [
+     "6",
+     "12",
+     "24"
+    ],
+    "a": 1,
+    "w": "La France compte 12 fuseaux horaires grâce à la dispersion de ses territoires ultramarins."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Accueil",
+    "https://fr.wikipedia.org/"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "contagion-baillement",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi bâillons-nous quand les autres bâillent ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "bâillement",
+   "contagion",
+   "empathie",
+   "cerveau",
+   "neurosciences"
+  ],
+  "hook": "Il suffit qu'une personne bâille pour que tu aies envie de l'imiter. Mais pourquoi ce réflexe est-il si contagieux ?",
+  "core": [
+   "Le bâillement contagieux est un phénomène documenté chez les humains et certains animaux sociaux, comme les grands singes et les chiens.",
+   "Des études suggèrent un lien entre ce phénomène et l'empathie, mais ce lien fait encore l'objet de débats au sein de la communauté scientifique.",
+   "Lorsque tu vois ou entends quelqu'un bâiller, des zones cérébrales associées à l'imitation motrice, comme le système des neurones miroirs, peuvent s'activer, et certaines recherches les associent à l'empathie."
+  ],
+  "ex": "Si tu es fatigué lors d'une réunion et qu'un collègue bâille, ton cerveau déclenche parfois la même réaction, même si d'autres facteurs entrent en jeu.",
+  "deep": "Certains chercheurs nuancent le lien systématique entre empathie et bâillement contagieux, estimant que la contagion pourrait simplement résulter de mécanismes d'attention partagée ou d'imitation automatique sans rapport direct avec la compassion.",
+  "quiz": [
+   {
+    "q": "Quel est le statut du lien entre empathie et bâillement contagieux dans la recherche ?",
+    "o": [
+     "Il est totalement prouvé et incontesté",
+     "Il est suggéré par des études mais fait encore l'objet de débats",
+     "Il a été formellement réfuté par les neurosciences"
+    ],
+    "a": 1,
+    "w": "Bien que plusieurs études explorent cette piste, la communauté scientifique débat encore de la nature exacte du lien entre empathie et contagion du bâillement."
+   }
+  ],
+  "src": [
+   [
+    "Bâillement - Wikipédia",
+    "https://fr.wikipedia.org/wiki/B%C3%A2illement"
+   ],
+   [
+    "Inserm — La science au banc de test (exemples de vulgarisation)",
+    "https://www.inserm.fr/"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "nez-casse-statues-grecques",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi les statues grecques antiques ont-elles souvent le nez cassé ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "sculpture",
+   "Grèce antique",
+   "art",
+   "restauration",
+   "histoire"
+  ],
+  "hook": "En visitant un musée, as-tu remarqué que de nombreuses statues grecques en marbre ont un point commun : il leur manque le nez ?",
+  "core": [
+   "Le nez est la partie la plus saillante du visage, ce qui le rend particulièrement fragile face aux chocs.",
+   "Au fil des siècles, les guerres, les pillages et les chutes accidentelles ont détérioré ces sculptures exposées aux intempéries ou enfouies sous terre.",
+   "Au XIXe siècle, les méthodes de nettoyage muséales, parfois trop agressives, ont achevé d'effacer ces fragiles reliefs."
+  ],
+  "ex": "Lorsqu'une statue tombe face contre terre, le choc absorbe toute l'énergie sur son nez, qui se brise net en premier.",
+  "deep": "Longtemps, les musées ont tenté de réparer ces statues en ajoutant des faux nez, une pratique aujourd'hui abandonnée pour respecter l'état authentique de l'œuvre.",
+  "quiz": [
+   {
+    "q": "Pourquoi le nez est-il la partie du visage la plus souvent brisée sur les statues anciennes ?",
+    "o": [
+     "Parce qu'il était sculpté dans une pierre différente",
+     "Parce qu'il est en relief et dépasse du visage",
+     "Parce que les artistes retiraient le nez volontairement"
+    ],
+    "a": 1,
+    "w": "En étant la partie la plus saillante, le nez est le premier touché lors des chutes ou des chocs."
+   },
+   {
+    "q": "Quelle a été l'influence du XIXe siècle sur ces dégradations ?",
+    "o": [
+     "Des nettoyages trop abrasifs ont abîmé les détails",
+     "Une interdiction totale de toucher les statues",
+     "La destruction systématique des têtes"
+    ],
+    "a": 0,
+    "w": "À l'époque, les méthodes de nettoyage manquaient de douceur et ont souvent endommagé les parties fragiles."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Sculpture grecque antique",
+    "https://fr.wikipedia.org/wiki/Sculpture_grecque_antique"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "limites-de-la-liberte",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "La liberté des uns s'arrête-t-elle là où commence celle des autres ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "liberté",
+   "droits",
+   "philosophie",
+   "vivre-ensemble",
+   "loi"
+  ],
+  "hook": "Pouvons-nous tout faire au nom de notre liberté, ou existe-t-il des barrières naturelles à nos désirs ?",
+  "core": [
+   "Cette célèbre maxime signifie que l'exercice d'une liberté individuelle trouve une limite légitime dès qu'il nuit aux droits ou à la liberté d'une autre personne.",
+   "Philosophiquement, elle traduit l'idée que la liberté totale sans règles mène au chaos et à la loi du plus fort, transformant la liberté en oppression.",
+   "Pour garantir le vivre-ensemble, les sociétés fixent des lois qui délimitent ces frontières : mes droits s'arrêtent là où commence l'atteinte portée aux droits d'autrui."
+  ],
+  "ex": "Écouter de la musique chez soi est un droit (liberté individuelle), mais mettre le volume au maximum la nuit empêche les voisins de dormir (atteinte à leur liberté d'être tranquilles).",
+  "deep": "Bien que souvent attribuée à tort à Emmanuel Kant ou Jean-Jacques Rousseau, cette formule résume la pensée du philosophe libéral John Stuart Mill, qui estimait que la seule justification pour limiter la liberté d'un individu est d'empêcher de nuire aux autres.",
+  "quiz": [
+   {
+    "q": "Que signifie principalement cette maxime ?",
+    "o": [
+     "Que personne n'a le droit d'être libre",
+     "Que notre liberté est limitée pour respecter celle d'autrui",
+     "Que la liberté des autres est plus importante que la nôtre"
+    ],
+    "a": 1,
+    "w": "Elle pose l'idée d'un équilibre : la liberté de chacun s'exerce à condition de ne pas empiéter sur celle des autres."
+   }
+  ],
+  "src": [
+   [
+    "Stanford Encyclopedia of Philosophy – John Stuart Mill",
+    "https://plato.stanford.edu/entries/mill/"
+   ]
+  ],
+  "created": "2026-12-19"
+ },
+ {
+  "id": "bilinguisme-effets-cognitifs",
+  "cat": "langues",
+  "fmt": "faits-positions-debats",
+  "title": "Le bilinguisme protège-t-il vraiment le cerveau ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "bilinguisme",
+   "cognition",
+   "réserve cognitive",
+   "neurosciences",
+   "méthodologie"
+  ],
+  "hook": "Pratiquer deux langues au quotidien modifie-t-il la structure de notre cerveau et retarde-t-il le vieillissement mental ?",
+  "facts": [
+   "Le cerveau des personnes bilingues gère en permanence deux systèmes linguistiques, ce qui sollicite les zones liées à l'attention, au contrôle inhibiteur et à la flexibilité mentale (fonctions exécutives).",
+   "Plusieurs études pionnières, menées notamment par l'équipe de la chercheuse Ellen Bialystok au cours des années 2000, ont estimé que les bilingues développaient des symptômes de démence ou de la maladie d'Alzheimer avec un retard moyen d'environ 4 à 5 ans par rapport aux monolingues.",
+   "Des recherches plus récentes peinent toutefois à reproduire systématiquement ces résultats de manière unanime à grande échelle."
+  ],
+  "who": [
+   [
+    "Partisans de l'effet protecteur",
+    "Ils estiment que l'effort constant de sélection d'une langue et d'inhibition de l'autre renforce la « réserve cognitive », permettant au cerveau de mieux résister aux lésions liées à l'âge."
+   ],
+   [
+    "Sceptiques et chercheurs en méta-analyse",
+    "Ils soulignent que de nombreuses études souffrent de biais méthodologiques (taille d'échantillon trop faible, non-prise en compte du statut socio-économique, du niveau d'éducation ou de l'immigration)."
+   ]
+  ],
+  "debate": [
+   "L'avantage cognitif observé est-il directement causé par le bilinguisme, ou par des facteurs sociodémographiques confondants (niveau d'études, accès aux soins) souvent liés aux populations bilingues ?",
+   "La reproductibilité des résultats en laboratoire est-elle suffisante pour affirmer qu'un bilingue possède un cerveau structurellement plus résistant face à la neurodégénérescence ?",
+   "Le bilinguisme précoce a-t-il les mêmes effets sur le cerveau que l'apprentissage d'une langue seconde à l'âge adulte ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel mécanisme est souvent avancé pour expliquer l'effet bénéfique supposé du bilinguisme sur le cerveau vieillissant ?",
+    "o": [
+     "L'augmentation du volume des cordes vocales",
+     "Le renforcement de la réserve cognitive grâce à la gestion constante de deux langues",
+     "L'éradication totale des risques de maladies neurodégénératives"
+    ],
+    "a": 1,
+    "w": "L'exercice mental lié au passage d'une langue à l'autre stimule les fonctions exécutives et participe à la réserve cognitive."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Bilinguisme",
+    "https://fr.wikipedia.org/wiki/Bilinguisme"
+   ]
+  ],
+  "created": "2026-12-19"
+ }
+]

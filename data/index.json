@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-18-39",
+ "rev": "2026-12-19-52",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -16,6 +16,10 @@
   {
    "f": "2026-12-18.json",
    "n": 10
+  },
+  {
+   "f": "2026-12-19.json",
+   "n": 13
   }
  ],
  "cards": [
@@ -330,6 +334,110 @@
    "title": "D'où viennent nos insultes et pourquoi soulagent-elles ?",
    "created": "2026-12-18",
    "file": "2026-12-18.json"
+  },
+  {
+   "id": "masse-vs-poids",
+   "cat": "science",
+   "fmt": "comparaison",
+   "title": "Masse et poids : quelle est la différence ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "decharger-completement-batterie-smartphone",
+   "cat": "tech",
+   "fmt": "vrai-faux",
+   "title": "Il faut vider entièrement la batterie de son smartphone avant de le recharger",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "loi-de-benford",
+   "cat": "maths",
+   "fmt": "chiffre",
+   "title": "Pourquoi le chiffre 1 domine le monde",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "casques-bleus-onu-pouvoir",
+   "cat": "geo",
+   "fmt": "serie",
+   "title": "Les Casques bleus : quel est le réel pouvoir des forces de l'ONU ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "odeur-pluie-petrichor",
+   "cat": "nature",
+   "fmt": "lecon",
+   "title": "D'où vient l'odeur de la terre après la pluie ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "nasa-13e-signe-zodiaque",
+   "cat": "astro",
+   "fmt": "vrai-faux",
+   "title": "La NASA a créé un 13e signe du zodiaque",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "vikings-casques-a-cornes",
+   "cat": "histoire",
+   "fmt": "vrai-faux",
+   "title": "Les Vikings portaient des casques à cornes",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "taxe-de-sejour-tourisme",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "La taxe de séjour : à quoi sert vraiment l'argent de nos vacances ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "france-fuseaux-horaires",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Comment la France a-t-elle autant de fuseaux horaires ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "contagion-baillement",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi bâillons-nous quand les autres bâillent ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "nez-casse-statues-grecques",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi les statues grecques antiques ont-elles souvent le nez cassé ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "limites-de-la-liberte",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "La liberté des uns s'arrête-t-elle là où commence celle des autres ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
+  },
+  {
+   "id": "bilinguisme-effets-cognitifs",
+   "cat": "langues",
+   "fmt": "faits-positions-debats",
+   "title": "Le bilinguisme protège-t-il vraiment le cerveau ?",
+   "created": "2026-12-19",
+   "file": "2026-12-19.json"
   }
  ]
 }

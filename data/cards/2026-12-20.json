@@ -1,0 +1,647 @@
+[
+ {
+  "id": "foudre-deux-fois-meme-endroit",
+  "cat": "science",
+  "fmt": "vrai-faux",
+  "title": "La foudre ne tombe jamais deux fois au même endroit",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "foudre",
+   "orage",
+   "électricité",
+   "paratonnerre",
+   "idée reçue"
+  ],
+  "hook": "Ce dicton populaire est souvent utilisé pour se rassurer, mais sur le plan physique, la réalité est exactement inverse.",
+  "core": [
+   "La foudre cherche toujours le chemin de moindre résistance électrique entre le nuage d'orage et la surface de la Terre.",
+   "L'air ambiant étant un très mauvais conducteur, l'éclair privilégie le trajet le plus court et le plus facile pour décharger son énergie.",
+   "Les structures élevées, pointues et conductrices réduisent cette distance et attirent donc naturellement les décharges de façon répétée."
+  ],
+  "ex": "L'Empire State Building à New York est frappé par la foudre en moyenne 25 fois par an, et la Tour Eiffel subit elle aussi plusieurs impacts chaque année.",
+  "deep": "C'est exactement sur cette propriété que repose le paratonnerre, inventé au XVIIIe siècle : attirer volontairement et à répétition la foudre pour canaliser son courant vers le sol en toute sécurité.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi la foudre frappe-t-elle régulièrement les mêmes endroits ?",
+    "o": [
+     "Parce qu'elle cherche le chemin qui offre la moindre résistance électrique",
+     "Parce que le sol garde une charge magnétique pendant plusieurs mois",
+     "Parce que les nuages d'orage restent toujours immobiles"
+    ],
+    "a": 0,
+    "w": "L'électricité choisit le trajet le plus court et conducteur : les points élevés sont donc frappés de manière répétée."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Foudre",
+    "https://fr.wikipedia.org/wiki/Foudre"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "gps-smartphone-sans-internet",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment ton smartphone te localise sans Internet",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "GPS",
+   "géolocalisation",
+   "satellites",
+   "trilatération",
+   "ondes radio"
+  ],
+  "hook": "Même en mode avion, au milieu d'une forêt sans aucun réseau, ton smartphone sait exactement où tu te trouves. Comment fait-il ?",
+  "core": [
+   "La puce GPS de ton smartphone fonctionne comme un simple poste de radio : elle se contente d'écouter les signaux venus du ciel sans jamais rien émettre vers l'espace.",
+   "En orbite à plus de 20 000 km, des dizaines de satellites diffusent en continu l'heure ultra-précise de leur horloge atomique et leur position.",
+   "En mesurant le décalage infime entre l'envoi du signal à la vitesse de la lumière et sa réception, ton téléphone calcule sa distance exacte avec chaque satellite.",
+   "En croisant les distances d'au moins quatre satellites visibles, ton appareil déduit mathématiquement ta latitude, ta longitude et ton altitude : c'est le principe de la trilatération."
+  ],
+  "ex": "Si tu traces un cercle autour de trois villes différentes sur une carte en connaissant ta distance exacte à chacune, tes trois cercles ne se croisent qu'en un point unique : ta position.",
+  "deep": "Le réseau mobile n'est donc pas indispensable au GPS. En revanche, la connexion Internet (via le GPS assisté ou A-GPS) télécharge la carte des satellites en quelques secondes, ce qui évite d'attendre de longues minutes que le téléphone les découvre tout seul par les ondes radio.",
+  "quiz": [
+   {
+    "q": "Ton smartphone envoie-t-il des données aux satellites pour se repérer ?",
+    "o": [
+     "Oui, il leur transmet ses coordonnées",
+     "Non, il capte seulement leurs signaux sans rien émettre",
+     "Oui, mais uniquement quand il est connecté au Wi-Fi"
+    ],
+    "a": 1,
+    "w": "La puce GPS est un récepteur passif : elle écoute les ondes radio des satellites sans émettre le moindre signal en retour."
+   },
+   {
+    "q": "Combien de satellites faut-il capter au minimum pour obtenir une position GPS complète ?",
+    "o": [
+     "2 satellites",
+     "4 satellites",
+     "10 satellites"
+    ],
+    "a": 1,
+    "w": "Trois satellites suffisent pour les trois dimensions de l'espace, et un quatrième est indispensable pour corriger le décalage de l'horloge interne de ton téléphone."
+   }
+  ],
+  "src": [
+   [
+    "GPS.gov — Portail officiel du gouvernement américain",
+    "https://www.gps.gov/"
+   ],
+   [
+    "Wikipédia — Global Positioning System",
+    "https://fr.wikipedia.org/wiki/Global_Positioning_System"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "illusion-du-joueur-pile-ou-face",
+  "cat": "maths",
+  "fmt": "vrai-faux",
+  "title": "Après 5 « pile » d'affilée, une pièce a plus de chances de faire « face »",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "probabilités",
+   "hasard",
+   "illusion du joueur",
+   "pile ou face",
+   "indépendance"
+  ],
+  "hook": "On a souvent l'impression que le hasard doit « équilibrer les comptes ». Pourtant, une pièce de monnaie n'a pas de mémoire.",
+  "core": [
+   "Chaque lancer d'une pièce équilibrée est un événement strictement indépendant des précédents.",
+   "Obtenir une série de 5 « pile » d'affilée est rare avant de commencer, mais une fois ces lancers réalisés, le passé n'a plus aucun impact.",
+   "Au 6e lancer, la pièce a toujours exactement 1 chance sur 2 (50 %) de faire « pile » et 1 chance sur 2 de faire « face ».",
+   "Croire qu'une issue devient plus probable pour compenser une série passée est un biais cognitif classique appelé « l'illusion du joueur ».",
+   "Le hasard ne se souvient de rien : il ne cherche ni à compenser, ni à punir, ni à récompenser."
+  ],
+  "ex": "En 1913, au casino de Monte-Carlo, la bille de la roulette s'est arrêtée 26 fois de suite sur le noir. Persuadés que le rouge devait sortir, des parieurs ont misé des fortunes et ont tout perdu.",
+  "deep": "La loi des grands nombres garantit bien qu'après des millions de lancers, la fréquence de chaque face s'approche de 50 %. Mais cela s'obtient par dilution des premiers tirages parmi une masse énorme de nouveaux lancers, jamais par une compensation magique.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Si tu obtiens 10 fois « face » d'affilée, quelle est la probabilité d'obtenir « pile » au 11e lancer ?",
+    "o": [
+     "Plus de 50 %",
+     "Exactement 50 %",
+     "Moins de 50 %"
+    ],
+    "a": 1,
+    "w": "Chaque lancer est indépendant du précédent : la probabilité reste toujours de 1 chance sur 2 pour une pièce normale."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Erreur du parieur",
+    "https://fr.wikipedia.org/wiki/Sophisme_du_joueur"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "cour-internationale-justice-cij",
+  "cat": "geo",
+  "fmt": "serie",
+  "title": "Cour internationale de Justice : que valent ses décisions ?",
+  "min": 3,
+  "level": "debutant",
+  "keywords": [
+   "ONU",
+   "CIJ",
+   "justice internationale",
+   "droit international",
+   "souveraineté"
+  ],
+  "hook": "La Cour internationale de Justice peut trancher un conflit territorial ou condamner un pays souverain, mais elle ne dispose d'aucune police pour faire appliquer ses arrêts.",
+  "core": [
+   "Établie à La Haye, la CIJ est l'organe judiciaire principal de l'ONU chargé de régler les différends juridiques entre États.",
+   "Elle ne peut se prononcer que si les États concernés ont expressément accepté sa compétence, par exemple via un traité ou une déclaration préalable.",
+   "Ses arrêts sont formellement obligatoires, définitifs et sans appel pour les pays impliqués dans l'affaire.",
+   "Si un État refuse d'exécuter un arrêt, l'autre partie peut saisir le Conseil de sécurité de l'ONU pour tenter de faire appliquer la décision, sous réserve d'un éventuel veto."
+  ],
+  "ex": "En 1986, la CIJ a condamné les États-Unis pour leur soutien armé aux Contras au Nicaragua, mais Washington a refusé de reconnaître le verdict et a bloqué l'intervention du Conseil de sécurité.",
+  "deep": "Il ne faut pas confondre la CIJ avec la CPI (Cour pénale internationale) : la CIJ juge les litiges entre États, tandis que la CPI juge la responsabilité pénale d'individus pour crimes de guerre ou génocide.",
+  "series": {
+   "id": "onu",
+   "name": "Comprendre l'ONU",
+   "ep": 4,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Qui peut comparaître comme partie devant la Cour internationale de Justice ?",
+    "o": [
+     "Des dirigeants politiques ou des chefs militaires",
+     "Uniquement des États souverains",
+     "Des ONG et des entreprises multinationales"
+    ],
+    "a": 1,
+    "w": "Seuls les États ont qualité pour agir dans le cadre du règlement des différends devant la CIJ."
+   },
+   {
+    "q": "Quel organe peut être saisi si un État refuse d'exécuter une décision de la CIJ ?",
+    "o": [
+     "Le Conseil de sécurité de l'ONU",
+     "La Cour pénale internationale",
+     "L'Assemblée parlementaire européenne"
+    ],
+    "a": 0,
+    "w": "L'article 94 de la Charte de l'ONU permet de recourir au Conseil de sécurité pour faire exécuter un arrêt."
+   }
+  ],
+  "src": [
+   [
+    "Article Wikipédia - Cour internationale de justice",
+    "https://fr.wikipedia.org/wiki/Cour_internationale_de_justice"
+   ],
+   [
+    "Article Wikipédia - Charte des Nations unies",
+    "https://fr.wikipedia.org/wiki/Charte_des_Nations_unies"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "cameleon-couleur-camouflage",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les caméléons changent de couleur pour se camoufler",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "caméléon",
+   "camouflage",
+   "communication animale",
+   "thermorégulation",
+   "idée reçue"
+  ],
+  "hook": "On imagine souvent le caméléon analysant son support pour copier les couleurs de son environnement. En réalité, ses métamorphoses répondent à de tout autres besoins.",
+  "core": [
+   "La couleur de base du caméléon lui offre déjà un camouflage passif très efficace dans la végétation.",
+   "Ses changements de teinte servent principalement à réguler sa température interne, car une peau sombre absorbe la chaleur du soleil alors qu'une teinte claire la renvoie.",
+   "Ils permettent également de communiquer avec ses congénères en exprimant des émotions comme la peur, la rivalité territoriale ou la parade amoureuse.",
+   "Ces variations rapides s'expliquent par l'espacement modulable de minuscules cristaux situés dans sa peau, qui modifient la réflexion de la lumière."
+  ],
+  "ex": "Lorsqu'un mâle caméléon panthère rencontre un rival, il vire rapidement au jaune vif ou à l'orange flamboyant pour l'intimider, quitte à devenir extrêmement visible pour d'éventuels prédateurs.",
+  "deep": "Une étude publiée en 2015 par l'université de Genève a montré que ce mécanisme n'est pas lié à des pigments chimiques qui se déplacent, mais à des nanocristaux photoniques logés dans des cellules appelées iridophores.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle est l'une des fonctions réelles du changement de couleur du caméléon ?",
+    "o": [
+     "Copier fidèlement les motifs de la surface où il marche",
+     "Réguler sa température corporelle",
+     "Éliminer les parasites fixés sur ses écailles"
+    ],
+    "a": 1,
+    "w": "Le caméléon adapte sa couleur pour mieux absorber ou repousser la chaleur du soleil, ainsi que pour communiquer."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Chamaeleonidae",
+    "https://fr.wikipedia.org/wiki/Chamaeleonidae"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "effet-barnum-horoscope",
+  "cat": "astro",
+  "fmt": "lecon",
+  "title": "Pourquoi l'horoscope semble-t-il si précis ? L'effet Barnum",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "effet Barnum",
+   "psychologie",
+   "horoscope",
+   "Bertram Forer",
+   "biais cognitif"
+  ],
+  "hook": "As-tu déjà lu un horoscope en te disant : « C'est incroyable, ça parle exactement de moi » ?",
+  "core": [
+   "En 1948, le psychologue américain Bertram Forer fait passer un test à ses étudiants, puis leur remet à chacun une analyse de personnalité prétendument sur mesure.",
+   "En réalité, il donne exactement le même texte à tout le monde, composé de phrases vagues découpées dans un livre d'astrologie en kiosque.",
+   "Résultat : les étudiants attribuent la note moyenne de 4,26 sur 5 à la précision du résultat, convaincus que le texte décrivait leur profil unique."
+  ],
+  "ex": "Une phrase comme « Tu as besoin d'être aimé, mais tu te montres parfois critique envers toi-même » s'applique à presque tout le monde, mais chacun y associe ses propres souvenirs.",
+  "deep": "Ce phénomène porte le nom d'effet Barnum. Il montre comment notre cerveau complète les informations floues pour leur donner un sens personnel, ce qui explique l'efficacité persuasive des horoscopes sans qu'une validation scientifique soit nécessaire.",
+  "quiz": [
+   {
+    "q": "Qu'a fait Bertram Forer lors de son expérience en 1948 ?",
+    "o": [
+     "Il a calculé le thème astral de chaque étudiant",
+     "Il a distribué le même texte vague à tous les étudiants",
+     "Il a prouvé l'efficacité scientifique des horoscopes"
+    ],
+    "a": 1,
+    "w": "Forer a donné le même extrait d'astrologie à toute la classe pour tester leur réaction."
+   },
+   {
+    "q": "Qu'est-ce que l'effet Barnum ?",
+    "o": [
+     "La tendance à trouver une description vague très personnalisée",
+     "La capacité des astrologues à lire dans les étoiles",
+     "Le refus d'accepter les critiques sur sa personnalité"
+    ],
+    "a": 0,
+    "w": "C'est le biais psychologique qui nous fait reconnaître notre propre vie dans des propos très généraux."
+   }
+  ],
+  "src": [
+   [
+    "Article « Effet Barnum », Wikipédia",
+    "https://fr.wikipedia.org/wiki/Effet_Barnum"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "invention-du-metre-revolution-francaise",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "Comment la Révolution française a-t-elle inventé le mètre ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "histoire",
+   "Révolution française",
+   "mètre",
+   "sciences",
+   "mesures"
+  ],
+  "hook": "Avant 1789, la France utilisait plusieurs milliers d'unités de mesure différentes. As-tu déjà pensé à la confusion que cela créait pour le commerce ?",
+  "core": [
+   "Sous l'Ancien Régime, chaque région ou ville avait ses propres mesures (le pied, la toise, la coudée), souvent basées sur la morphologie locale ou des coutumes anciennes.",
+   "En 1790, pendant la Révolution française, l'Assemblée nationale décide de créer un système de mesure unique et rationnel pour unifier le pays.",
+   "Les savants rejettent les références locales et choisissent de baser la nouvelle unité sur la Terre elle-même : le mètre devient la dix-millionième partie du quart du méridien terrestre.",
+   "Deux astronomes, Jean-Baptiste Delambre et Pierre Méchain, passent alors plusieurs années à mesurer la distance exacte entre Dunkerque et Barcelone pour fixer cette longueur."
+  ],
+  "ex": "Avant le mètre, la mesure d'une « toise » à Paris n'était pas la même qu'à Lyon, ce qui pouvait entraîner des erreurs et des abus dans le commerce ainsi que lors du paiement des impôts.",
+  "deep": "En 1799, un « mètre étalon » est fabriqué en platine et déposé aux Archives nationales. Aujourd'hui, la définition a évolué : depuis 1983, le mètre est défini scientifiquement par la distance parcourue par la lumière dans le vide en 1/299 792 458 de seconde.",
+  "quiz": [
+   {
+    "q": "Sur quoi repose la première définition officielle du mètre en 1791 ?",
+    "o": [
+     "La longueur du pied de Napoléon Bonaparte",
+     "Une fraction de la mesure de la Terre",
+     "La distance entre Paris et Marseille"
+    ],
+    "a": 1,
+    "w": "Le mètre a été défini comme la dix-millionième partie du quart du méridien terrestre pour reposer sur une référence naturelle universelle."
+   },
+   {
+    "q": "Quel était le problème principal des mesures sous l'Ancien Régime ?",
+    "o": [
+     "Elles variaient d'une ville ou d'une région à l'autre",
+     "Elles étaient trop compliquées à calculer en base 10",
+     "Elles étaient écrites exclusivement en latin"
+    ],
+    "a": 0,
+    "w": "L'absence de normes nationales entraînait des milliers de mesures locales différentes, rendant le commerce complexe et propice aux contestations."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Histoire du mètre",
+    "https://fr.wikipedia.org/wiki/Histoire_du_m%C3%A8tre"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "decote-vehicule-neuf-concessionnaire",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Pourquoi une voiture neuve perd-elle de la valeur dès sa sortie ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "automobile",
+   "décote",
+   "valeur",
+   "investissement",
+   "marché"
+  ],
+  "hook": "Tu as sûrement déjà entendu dire qu'une voiture perd de la valeur dès qu'elle quitte le concessionnaire. Mais pourquoi cette perte se produit-elle ?",
+  "core": [
+   "Dès qu'un véhicule neuf est immatriculé et quitte la concession, il change de statut et devient une voiture « d'occasion », ce qui entraîne une perte immédiate de valeur.",
+   "Cette décote s'explique par la fin des avantages du neuf et par le fait que le prix d'achat initial inclut la TVA, une taxe que l'on ne récupère pas lors d'une revente entre particuliers.",
+   "L'offre et la demande sur le marché de l'occasion jouent également un rôle : les acheteurs recherchent des tarifs inférieurs au neuf pour accepter d'acheter un bien déjà utilisé."
+  ],
+  "ex": "Si tu achètes une voiture neuve à 30 000 €, sa valeur sur le marché de l'occasion baisse dès ses premiers kilomètres sur la route.",
+  "deep": "La vitesse de la décote varie selon les marques et les modèles. Les véhicules très demandés sur le marché de l'occasion conservent généralement mieux leur valeur au fil des ans.",
+  "quiz": [
+   {
+    "q": "Quel statut change dès qu'une voiture neuve quitte le concessionnaire ?",
+    "o": [
+     "Elle devient un véhicule de collection",
+     "Elle devient un véhicule d'occasion",
+     "Elle devient un bien exonéré d'impôt"
+    ],
+    "a": 1,
+    "w": "Le passage du statut de véhicule neuf à celui de véhicule d'occasion provoque la décote immédiate."
+   },
+   {
+    "q": "Quel est l'un des facteurs de la perte de valeur initiale ?",
+    "o": [
+     "L'obligation de changer immédiatement de carburant",
+     "L'absence de TVA récupérable lors de la revente entre particuliers et la perte du statut de premier propriétaire",
+     "L'interdiction de rouler sur autoroute la première année"
+    ],
+    "a": 1,
+    "w": "La TVA s'applique sur le neuf et la voiture perd les avantages liés au premier achat, ce qui pèse sur son prix futur sur le marché."
+   }
+  ],
+  "src": [
+   [
+    "Service-Public.fr — Achat d'un véhicule d'occasion",
+    "https://www.service-public.fr/"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "enclaves-et-exclaves-geographie",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Le secret des enclaves et exclaves : quand un pays est coincé dans un autre",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "enclave",
+   "exclave",
+   "frontières",
+   "géographie",
+   "Llívia"
+  ],
+  "hook": "Te es-tu déjà demandé pourquoi certaines parcelles de terre appartiennent à un pays alors qu'elles sont totalement entourées par un autre ?",
+  "core": [
+   "Une enclave est un territoire entièrement entouré par les terres d'un seul autre pays. Si ce territoire appartient à une autre nation, on l'appelle alors une exclave pour ce pays d'origine.",
+   "Ces situations insolites proviennent souvent de tracés de frontières anciens, issus de traités féodaux, de mariages princiers ou de partages de successions dynastiques.",
+   "Au lieu de dessiner des lignes simples, les accords d'autrefois ont parfois découpé les terres en fonction de propriétés seigneuriales ou de paroisses, qui ont traversé les siècles."
+  ],
+  "ex": "La ville espagnole de Llívia est totalement enclavée en France, à quelques kilomètres de la frontière. Sa situation s'explique par un traité du XVIIe siècle qui n'attribuait à la France que les « villages », et non Llívia, considérée alors comme une ville.",
+  "deep": "Certaines frontières sont encore plus complexes, comme à Baarle-Hertog en Belgique et Baarle-Nassau aux Pays-Bas, où des parcelles de territoire s'imbriquent les unes dans les autres au point de couper parfois des maisons en deux.",
+  "quiz": [
+   {
+    "q": "Comment appelle-t-on un territoire totalement entouré par un autre pays et appartenant à une nation étrangère ?",
+    "o": [
+     "Une péninsule",
+     "Une enclave",
+     "Un archipel"
+    ],
+    "a": 1,
+    "w": "Une enclave est un territoire totalement enclavé dans un autre pays. Vu de son pays d'origine, on parle aussi d'exclave."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Enclave",
+    "https://fr.wikipedia.org/wiki/Enclave"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "chair-de-poule-origine",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous la chair de poule ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "chair de poule",
+   "piloérection",
+   "évolution",
+   "système nerveux",
+   "froid"
+  ],
+  "hook": "Ce petit relief inopiné sur la peau se manifeste face au froid ou lors d'une émotion intense. Mais à quoi cela sert-il ?",
+  "core": [
+   "Ce phénomène s'appelle scientifiquement la piloérection : de minuscules muscles situés à la base de chaque poil se contractent involontairement.",
+   "Sous l'action du système nerveux sympathique, les poils se redressent, ce qui fait bomber légèrement la peau autour d'eux.",
+   "Il s'agit d'un héritage de nos lointains ancêtres mammifères, pour qui ce mécanisme jouait un rôle vital."
+  ],
+  "ex": "Quand tu sors soudainement par un temps glacial sans manteau, ta peau se couvre instantanément de ces petites aspérités.",
+  "deep": "Chez les animaux dotés d'une vraie fourrure, gonfler les poils emprisonne une couche d'air chaud qui isole du froid, ou donne l'illusion d'une taille plus imposante face à un prédateur. Chez l'humain, dont la pilosité a fortement régressé, le réflexe est resté mais a perdu son utilité première.",
+  "quiz": [
+   {
+    "q": "Comment nomme-t-on scientifiquement la chair de poule ?",
+    "o": [
+     "La piloérection",
+     "La myokymie",
+     "L'hyperthermie"
+    ],
+    "a": 0,
+    "w": "La piloérection désigne le redressement des poils sous l'effet de la contraction musculaire."
+   }
+  ],
+  "src": [
+   [
+    "Chair de poule — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Chair_de_poule"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "origine-applaudissements-spectacle",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "D'où vient la coutume d'applaudir à la fin d'un spectacle ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "spectacle",
+   "applaudissements",
+   "théâtre",
+   "histoire",
+   "société"
+  ],
+  "hook": "Pourquoi frappons-nous dans nos mains pour saluer la fin d'une représentation artistique ?",
+  "core": [
+   "L'usage d'applaudir remonte à l'Antiquité, notamment chez les Grecs et les Romains lors des représentations théâtrales et des discours politiques.",
+   "À Rome, les spectateurs suivaient des codes précis pour manifester leur approbation. Le phénomène de la claque, où des personnes étaient rémunérées pour applaudir, apparaît plus tard, au XIXe siècle, notamment en France.",
+   "Au-delà de la simple marque d'admiration, l'applaudissement fonctionne comme un signal collectif qui permet au public de participer activement et de remercier les artistes."
+  ],
+  "ex": "À la fin d'un opéra ou d'une pièce de théâtre, le public se lève parfois pour offrir une « ovation debout », prolongeant les applaudissements pour exprimer un enthousiasme exceptionnel.",
+  "deep": "Cette gestuelle utilise le bruit corporel comme moyen de communication non verbal universel. Elle marque une transition nette entre le temps de la fiction (le spectacle) et le retour à la réalité.",
+  "quiz": [
+   {
+    "q": "À quelle époque remonte principalement l'usage codifié des applaudissements au théâtre ?",
+    "o": [
+     "À l'Antiquité grecque et romaine",
+     "Au début du XXe siècle",
+     "Pendant la Révolution industrielle"
+    ],
+    "a": 0,
+    "w": "Les Grecs et les Romains utilisaient déjà les applaudissements pour réagir lors des spectacles et des assemblées."
+   },
+   {
+    "q": "Quelle est la fonction principale des applaudissements à la fin d'un spectacle ?",
+    "o": [
+     "Permettre aux artistes de quitter la scène en silence",
+     "Signaler collectivement la satisfaction du public et remercier les artistes",
+     "Animer l'entracte avant la suite de la représentation"
+    ],
+    "a": 1,
+    "w": "Applaudir est un rituel social qui traduit la reconnaissance du public envers le travail des artistes."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Applaudissement",
+    "https://fr.wikipedia.org/wiki/Applaudissement"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "le-paradoxe-du-menteur",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Qu'est-ce que le paradoxe du menteur ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "logique",
+   "paradoxe",
+   "philosophie",
+   "vérité",
+   "langage"
+  ],
+  "hook": "Que se passe-t-il si quelqu'un vous dit calmement : « En ce moment précis, je suis en train de mentir » ?",
+  "core": [
+   "Le paradoxe du menteur est une énigme logique connue depuis l'Antiquité grecque.",
+   "Si la phrase est vraie, alors la personne ment, ce qui signifie qu'elle est fausse.",
+   "Mais si la phrase est fausse, alors la personne dit la vérité, ce qui signifie qu'elle est vraie.",
+   "Cette boucle sans fin bloque les règles classiques de la logique, car la phrase ne peut être ni vraie ni fausse sans contradiction."
+  ],
+  "ex": "Imagine un écriteau sur lequel est inscrit une unique phrase : « La phrase écrite sur cet écriteau est fausse. » Si elle est vraie, elle dit qu'elle est fausse. Si elle est fausse, elle dit le contraire, ce qui la rend vraie.",
+  "deep": "Ce paradoxe a inspiré de grands logiciens comme Bertrand Russell ou Alfred Tarski. Il a montré aux mathématiciens et aux philosophes qu'il fallait structurer les langages formels pour éviter que les phrases parlent d'elles-mêmes de manière trop directe.",
+  "quiz": [
+   {
+    "q": "Quel est le problème principal avec la phrase « Je suis en train de mentir » si elle est vraie ?",
+    "o": [
+     "Elle devient immédiatement fausse",
+     "Elle devient une vérité absolue",
+     "Elle n'a aucun sens grammatical"
+    ],
+    "a": 0,
+    "w": "Si elle est vraie, la personne ment, ce qui rend la phrase fausse. C'est le cœur du paradoxe."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Stanford de Philosophie — Les paradoxes du menteur",
+    "https://plato.stanford.edu/"
+   ]
+  ],
+  "created": "2026-12-20"
+ },
+ {
+  "id": "mots-francais-origine-arabe-histoire",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "D'où viennent nos mots du quotidien empruntés à l'arabe ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "mots empruntés",
+   "arabe",
+   "étymologie",
+   "histoire de la langue",
+   "commerce et sciences"
+  ],
+  "hook": "Tu utilises sans doute des mots comme « orange », « abricot » ou « chiffre » sans savoir qu'ils ont voyagé depuis l'arabe. Comment sont-ils arrivés jusqu'à nous ?",
+  "core": [
+   "Le français a intégré de nombreux mots d'origine arabe au fil des siècles, principalement par le biais des contacts commerciaux, des conquêtes et des échanges culturels en Méditerranée.",
+   "Au Moyen Âge, l'Espagne andalouse et la Sicile ont été des carrefours majeurs où les savoirs scientifiques et philosophiques du monde arabe ont été traduits en latin.",
+   "De nombreux termes liés aux mathématiques, à l'astronomie, à la médecine ou au commerce sont ainsi entrés dans les langues européennes.",
+   "Plus tard, la colonisation et les relations diplomatiques ont également favorisé l'arrivée de nouveaux termes familiers ou culturels dans le vocabulaire français."
+  ],
+  "ex": "Le mot « algèbre » vient de l'arabe « al-jabr », popularisé par le mathématicien persan Al-Khwârizmî au IXe siècle.",
+  "deep": "Certains mots ont emprunté un chemin tortueux : un terme arabe a pu passer par l'espagnol ou l'italien avant d'arriver en français, ce qui modifie parfois sa forme initiale et rend son étymologie passionnante à retracer.",
+  "quiz": [
+   {
+    "q": "Par quel canal principal de nombreux termes scientifiques arabes sont-ils entrés en Europe au Moyen Âge ?",
+    "o": [
+     "Par les traductions réalisées dans des régions comme l'Espagne andalouse",
+     "Par les explorations maritimes directes vers l'Asie",
+     "Par l'usage exclusif de l'anglais ancien"
+    ],
+    "a": 0,
+    "w": "L'Espagne andalouse et la Sicile ont été des centres majeurs de traduction des textes scientifiques arabes vers le latin."
+   },
+   {
+    "q": "Quel domaine a particulièrement enrichi le vocabulaire européen avec des mots d'origine arabe ?",
+    "o": [
+     "Les mathématiques et l'astronomie",
+     "L'informatique moderne du XIXe siècle",
+     "La navigation spatiale antique"
+    ],
+    "a": 0,
+    "w": "Les savants du monde arabo-musulman ont fait progresser les mathématiques (comme l'algèbre) et l'astronomie, dont les termes ont été adoptés."
+   }
+  ],
+  "src": [
+   [
+    "Centre National de Ressources Textuelles et Lexicales (CNRTL)",
+    "https://www.cnrtl.fr/"
+   ],
+   [
+    "Arabic influence on the Spanish language – Wikipedia",
+    "https://en.wikipedia.org/wiki/Arabic_influence_on_the_Spanish_language"
+   ]
+  ],
+  "created": "2026-12-20"
+ }
+]

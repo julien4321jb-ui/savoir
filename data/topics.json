@@ -613,5 +613,161 @@
    "neurosciences",
    "méthodologie"
   ]
+ },
+ {
+  "id": "foudre-deux-fois-meme-endroit",
+  "cat": "science",
+  "title": "La foudre ne tombe jamais deux fois au même endroit",
+  "keywords": [
+   "foudre",
+   "orage",
+   "électricité",
+   "paratonnerre",
+   "idée reçue"
+  ]
+ },
+ {
+  "id": "gps-smartphone-sans-internet",
+  "cat": "tech",
+  "title": "Comment ton smartphone te localise sans Internet",
+  "keywords": [
+   "GPS",
+   "géolocalisation",
+   "satellites",
+   "trilatération",
+   "ondes radio"
+  ]
+ },
+ {
+  "id": "illusion-du-joueur-pile-ou-face",
+  "cat": "maths",
+  "title": "Après 5 « pile » d'affilée, une pièce a plus de chances de faire « face »",
+  "keywords": [
+   "probabilités",
+   "hasard",
+   "illusion du joueur",
+   "pile ou face",
+   "indépendance"
+  ]
+ },
+ {
+  "id": "cour-internationale-justice-cij",
+  "cat": "geo",
+  "title": "Cour internationale de Justice : que valent ses décisions ?",
+  "keywords": [
+   "ONU",
+   "CIJ",
+   "justice internationale",
+   "droit international",
+   "souveraineté"
+  ]
+ },
+ {
+  "id": "cameleon-couleur-camouflage",
+  "cat": "nature",
+  "title": "Les caméléons changent de couleur pour se camoufler",
+  "keywords": [
+   "caméléon",
+   "camouflage",
+   "communication animale",
+   "thermorégulation",
+   "idée reçue"
+  ]
+ },
+ {
+  "id": "effet-barnum-horoscope",
+  "cat": "astro",
+  "title": "Pourquoi l'horoscope semble-t-il si précis ? L'effet Barnum",
+  "keywords": [
+   "effet Barnum",
+   "psychologie",
+   "horoscope",
+   "Bertram Forer",
+   "biais cognitif"
+  ]
+ },
+ {
+  "id": "invention-du-metre-revolution-francaise",
+  "cat": "histoire",
+  "title": "Comment la Révolution française a-t-elle inventé le mètre ?",
+  "keywords": [
+   "histoire",
+   "Révolution française",
+   "mètre",
+   "sciences",
+   "mesures"
+  ]
+ },
+ {
+  "id": "decote-vehicule-neuf-concessionnaire",
+  "cat": "economie",
+  "title": "Pourquoi une voiture neuve perd-elle de la valeur dès sa sortie ?",
+  "keywords": [
+   "automobile",
+   "décote",
+   "valeur",
+   "investissement",
+   "marché"
+  ]
+ },
+ {
+  "id": "enclaves-et-exclaves-geographie",
+  "cat": "geographie",
+  "title": "Le secret des enclaves et exclaves : quand un pays est coincé dans un autre",
+  "keywords": [
+   "enclave",
+   "exclave",
+   "frontières",
+   "géographie",
+   "Llívia"
+  ]
+ },
+ {
+  "id": "chair-de-poule-origine",
+  "cat": "sante",
+  "title": "Pourquoi avons-nous la chair de poule ?",
+  "keywords": [
+   "chair de poule",
+   "piloérection",
+   "évolution",
+   "système nerveux",
+   "froid"
+  ]
+ },
+ {
+  "id": "origine-applaudissements-spectacle",
+  "cat": "arts",
+  "title": "D'où vient la coutume d'applaudir à la fin d'un spectacle ?",
+  "keywords": [
+   "spectacle",
+   "applaudissements",
+   "théâtre",
+   "histoire",
+   "société"
+  ]
+ },
+ {
+  "id": "le-paradoxe-du-menteur",
+  "cat": "philo",
+  "title": "Qu'est-ce que le paradoxe du menteur ?",
+  "keywords": [
+   "logique",
+   "paradoxe",
+   "philosophie",
+   "vérité",
+   "langage"
+  ]
+ },
+ {
+  "id": "mots-francais-origine-arabe-histoire",
+  "cat": "langues",
+  "title": "D'où viennent nos mots du quotidien empruntés à l'arabe ?",
+  "keywords": [
+   "mots empruntés",
+   "arabe",
+   "étymologie",
+   "histoire de la langue",
+   "commerce et sciences"
+  ]
  }
 ]

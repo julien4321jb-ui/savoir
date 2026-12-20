@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-20",
+ "runs": [
+  {
+   "date": "2026-12-20",
+   "started": "2026-12-20T07:20:10.425Z",
+   "finished": "2026-12-20T07:40:37.969Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 13,
+   "rejected": 0,
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : quota épuisé, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "La foudre ne tombe jamais deux fois au même endroit",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Foudre",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "foudre-deux-fois-meme-endroit"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment ton smartphone te localise sans Internet",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://www.gps.gov/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "gps-smartphone-sans-internet"
+    },
+    {
+     "cat": "maths",
+     "title": "Après 5 « pile » d'affilée, une pièce a plus de chances de faire « face »",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Sophisme_du_joueur",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "illusion-du-joueur-pile-ou-face"
+    },
+    {
+     "cat": "geo",
+     "title": "Cour internationale de Justice : que valent ses décisions ?",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Cour_internationale_de_justice",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Charte_des_Nations_unies",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "cour-internationale-justice-cij"
+    },
+    {
+     "cat": "nature",
+     "title": "Les caméléons changent de couleur pour se camoufler",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Chamaeleonidae",
+       "ok": true
+      },
+      {
+       "url": "https://www.nature.com/articles/ncomms7368",
+       "ok": false,
+       "why": "page anti-robot, lien non vérifiable"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "cameleon-couleur-camouflage"
+    },
+    {
+     "cat": "astro",
+     "title": "Pourquoi l'horoscope semble-t-il si précis ? L'effet Barnum",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Effet_Barnum",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "effet-barnum-horoscope"
+    },
+    {
+     "cat": "histoire",
+     "title": "Comment la Révolution française a-t-elle inventé le mètre ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Histoire_du_m%C3%A8tre",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "invention-du-metre-revolution-francaise"
+    },
+    {
+     "cat": "economie",
+     "title": "Pourquoi une voiture neuve perd-elle de la valeur dès sa sortie ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.service-public.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "La source citée (https://www.service-public.fr/) pointe seulement vers la page d'accueil du site, dont le titre réel est « Accueil | Service Public ». Elle ne couvre pas spécifiquement la décote d’un véhicule neuf à sa première revente, ce qui ne satisfait pas l’exigence d’une source réelle et pertinente."
+      ]
+     },
+     "corrected": true,
+     "id": "decote-vehicule-neuf-concessionnaire",
+     "minorLeft": true
+    },
+    {
+     "cat": "geographie",
+     "title": "Le secret des enclaves et exclaves : quand un pays est coincé dans un autre",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Enclave",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "enclaves-et-exclaves-geographie"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi avons-nous la chair de poule ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Chair_de_poule",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "chair-de-poule-origine"
+    },
+    {
+     "cat": "arts",
+     "title": "D'où vient la coutume d'applaudir à la fin d'un spectacle ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Applaudissement",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "origine-applaudissements-spectacle"
+    },
+    {
+     "cat": "philo",
+     "title": "Qu'est-ce que le paradoxe du menteur ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "le-paradoxe-du-menteur"
+    },
+    {
+     "cat": "langues",
+     "title": "D'où viennent nos mots du quotidien empruntés à l'arabe ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.cnrtl.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Arabic_influence_on_the_Spanish_language",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "mots-francais-origine-arabe-histoire"
+    }
+   ],
+   "calls": 63,
+   "failedCalls": 12
+  }
+ ]
+}

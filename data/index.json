@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-19-52",
+ "rev": "2026-12-20-65",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -19,6 +19,10 @@
   },
   {
    "f": "2026-12-19.json",
+   "n": 13
+  },
+  {
+   "f": "2026-12-20.json",
    "n": 13
   }
  ],
@@ -438,6 +442,110 @@
    "title": "Le bilinguisme protège-t-il vraiment le cerveau ?",
    "created": "2026-12-19",
    "file": "2026-12-19.json"
+  },
+  {
+   "id": "foudre-deux-fois-meme-endroit",
+   "cat": "science",
+   "fmt": "vrai-faux",
+   "title": "La foudre ne tombe jamais deux fois au même endroit",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "gps-smartphone-sans-internet",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment ton smartphone te localise sans Internet",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "illusion-du-joueur-pile-ou-face",
+   "cat": "maths",
+   "fmt": "vrai-faux",
+   "title": "Après 5 « pile » d'affilée, une pièce a plus de chances de faire « face »",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "cour-internationale-justice-cij",
+   "cat": "geo",
+   "fmt": "serie",
+   "title": "Cour internationale de Justice : que valent ses décisions ?",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "cameleon-couleur-camouflage",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les caméléons changent de couleur pour se camoufler",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "effet-barnum-horoscope",
+   "cat": "astro",
+   "fmt": "lecon",
+   "title": "Pourquoi l'horoscope semble-t-il si précis ? L'effet Barnum",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "invention-du-metre-revolution-francaise",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "Comment la Révolution française a-t-elle inventé le mètre ?",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "decote-vehicule-neuf-concessionnaire",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Pourquoi une voiture neuve perd-elle de la valeur dès sa sortie ?",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "enclaves-et-exclaves-geographie",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Le secret des enclaves et exclaves : quand un pays est coincé dans un autre",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "chair-de-poule-origine",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous la chair de poule ?",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "origine-applaudissements-spectacle",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "D'où vient la coutume d'applaudir à la fin d'un spectacle ?",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "le-paradoxe-du-menteur",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Qu'est-ce que le paradoxe du menteur ?",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
+  },
+  {
+   "id": "mots-francais-origine-arabe-histoire",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "D'où viennent nos mots du quotidien empruntés à l'arabe ?",
+   "created": "2026-12-20",
+   "file": "2026-12-20.json"
   }
  ]
 }

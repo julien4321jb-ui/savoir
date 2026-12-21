@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-21",
+ "runs": [
+  {
+   "date": "2026-12-21",
+   "started": "2026-12-21T08:02:21.508Z",
+   "finished": "2026-12-21T08:15:15.994Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 13,
+   "rejected": 0,
+   "notes": [
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : Expected ',' or ']' after array element in JSON at position 1253 (line 18 column 8) — nouvel essai.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Le temps que met la lumière du Soleil pour nous atteindre",
+     "fmt": "chiffre",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "temps-lumiere-soleil-terre"
+    },
+    {
+     "cat": "tech",
+     "title": "Plonger un téléphone mouillé dans du riz est le meilleur moyen de le sécher",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://support.apple.com/fr-fr/HT204455",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "La source indiquée ne correspond pas au titre réel de la page Apple (le titre fourni est celui d’une autre page).",
+       "Il serait utile d’ajouter une source supplémentaire qui explique pourquoi le riz n’est pas efficace (ex. article iFixit ou page Wikipédia sur la récupération d’appareils mouillés)."
+      ]
+     },
+     "corrected": true,
+     "id": "riz-telephone-mouille-sechage",
+     "minorLeft": true
+    },
+    {
+     "cat": "maths",
+     "title": "Comment les maths devinent vos goûts musicaux et vidéos",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_recommandation",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "algorithmes-recommandation-gouts"
+    },
+    {
+     "cat": "geo",
+     "title": "Le financement de l'ONU : qui paie et qui décide ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.un.org/fr/",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "financement-onu-qui-paie-qui-decide"
+    },
+    {
+     "cat": "nature",
+     "title": "Les plantes émettent des sons quand elles ont soif",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Stress_hydrique",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "plantes-crient-soif-stress"
+    },
+    {
+     "cat": "astro",
+     "title": "Comment la Lune influence-t-elle les mythes astrologiques ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Astrologie",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "lune-symbolique-signes-eau"
+    },
+    {
+     "cat": "histoire",
+     "title": "D'où viennent les noms des jours de la semaine ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Semaine",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "origine-noms-jours-semaine"
+    },
+    {
+     "cat": "economie",
+     "title": "Comment fonctionne le prix de l'électricité en Europe ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://ec.europa.eu/commission/presscorner/detail/fr/qanda_23_1491",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "marche-electricite-europe-prix-gaz"
+    },
+    {
+     "cat": "geographie",
+     "title": "Le mont Blanc n'est pas le point culminant de la France",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.ign.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "point-culminant-france-mont-blanc"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi avons-nous la nausée en voiture ou en bateau ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Mal_des_transports",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "mal-des-transports-conflit-sensoriel"
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi l'ordre des noms sur les affiches de films obéit-il à des règles strictes ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/cinema/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "ordre-noms-acteurs-affiche-cinema"
+    },
+    {
+     "cat": "philo",
+     "title": "Qu'est-ce que le rasoir d'Ockham ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "le-rasoir-dockham"
+    },
+    {
+     "cat": "langues",
+     "title": "Pourquoi le français compte-t-il autant d'exceptions orthographiques ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_langue_fran%C3%A7aise",
+       "ok": true
+      },
+      {
+       "url": "https://www.academie-francaise.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-exceptions-orthographe-francaise"
+    }
+   ],
+   "calls": 59,
+   "failedCalls": 10
+  }
+ ]
+}

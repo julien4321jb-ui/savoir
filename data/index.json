@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-20-65",
+ "rev": "2026-12-21-78",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -23,6 +23,10 @@
   },
   {
    "f": "2026-12-20.json",
+   "n": 13
+  },
+  {
+   "f": "2026-12-21.json",
    "n": 13
   }
  ],
@@ -546,6 +550,110 @@
    "title": "D'où viennent nos mots du quotidien empruntés à l'arabe ?",
    "created": "2026-12-20",
    "file": "2026-12-20.json"
+  },
+  {
+   "id": "temps-lumiere-soleil-terre",
+   "cat": "science",
+   "fmt": "chiffre",
+   "title": "Le temps que met la lumière du Soleil pour nous atteindre",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "riz-telephone-mouille-sechage",
+   "cat": "tech",
+   "fmt": "vrai-faux",
+   "title": "Plonger un téléphone mouillé dans du riz est le meilleur moyen de le sécher",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "algorithmes-recommandation-gouts",
+   "cat": "maths",
+   "fmt": "lecon",
+   "title": "Comment les maths devinent vos goûts musicaux et vidéos",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "financement-onu-qui-paie-qui-decide",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Le financement de l'ONU : qui paie et qui décide ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "plantes-crient-soif-stress",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les plantes émettent des sons quand elles ont soif",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "lune-symbolique-signes-eau",
+   "cat": "astro",
+   "fmt": "lecon",
+   "title": "Comment la Lune influence-t-elle les mythes astrologiques ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "origine-noms-jours-semaine",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "D'où viennent les noms des jours de la semaine ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "marche-electricite-europe-prix-gaz",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Comment fonctionne le prix de l'électricité en Europe ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "point-culminant-france-mont-blanc",
+   "cat": "geographie",
+   "fmt": "vrai-faux",
+   "title": "Le mont Blanc n'est pas le point culminant de la France",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "mal-des-transports-conflit-sensoriel",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous la nausée en voiture ou en bateau ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "ordre-noms-acteurs-affiche-cinema",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi l'ordre des noms sur les affiches de films obéit-il à des règles strictes ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "le-rasoir-dockham",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Qu'est-ce que le rasoir d'Ockham ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
+  },
+  {
+   "id": "pourquoi-exceptions-orthographe-francaise",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "Pourquoi le français compte-t-il autant d'exceptions orthographiques ?",
+   "created": "2026-12-21",
+   "file": "2026-12-21.json"
   }
  ]
 }

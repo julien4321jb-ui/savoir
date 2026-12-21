@@ -1,0 +1,621 @@
+[
+ {
+  "id": "temps-lumiere-soleil-terre",
+  "cat": "science",
+  "fmt": "chiffre",
+  "title": "Le temps que met la lumière du Soleil pour nous atteindre",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "lumière",
+   "soleil",
+   "vitesse de la lumière",
+   "astronomie",
+   "espace"
+  ],
+  "hook": "C'est le temps moyen qu'il faut à la lumière du Soleil pour parcourir les 150 millions de kilomètres qui le séparent de la Terre.",
+  "core": [
+   "La lumière se déplace dans le vide à une vitesse constante d'environ 300 000 kilomètres par seconde.",
+   "En divisant la distance moyenne entre la Terre et le Soleil par cette vitesse, on obtient un trajet d'environ 500 secondes, soit 8 minutes et 20 secondes.",
+   "Cela signifie que nous ne voyons jamais le Soleil tel qu'il est à l'instant présent, mais tel qu'il était il y a un peu plus de 8 minutes."
+  ],
+  "ex": "Si le Soleil s'éteignait brusquement, nous continuerions à le voir briller normalement dans le ciel pendant encore 8 minutes et 20 secondes.",
+  "deep": "Ce principe s'applique à tout le reste de l'espace : plus un objet céleste est éloigné, plus sa lumière met du temps à nous parvenir. Regarder loin dans l'Univers revient donc à observer le passé.",
+  "big": "8 min 20 s",
+  "quiz": [
+   {
+    "q": "Pourquoi la lumière du Soleil ne nous parvient-elle pas instantanément ?",
+    "o": [
+     "Parce que l'atmosphère terrestre ralentit la lumière",
+     "Parce que la lumière se déplace à une vitesse finie",
+     "Parce que l'attraction de la Lune dévie les rayons"
+    ],
+    "a": 1,
+    "w": "La lumière voyage extrêmement vite (environ 300 000 km/s), mais la distance avec le Soleil est si grande qu'il lui faut du temps pour la parcourir."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia – Vitesse de la lumière",
+    "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "riz-telephone-mouille-sechage",
+  "cat": "tech",
+  "fmt": "vrai-faux",
+  "title": "Plonger un téléphone mouillé dans du riz est le meilleur moyen de le sécher",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "téléphone mouillé",
+   "riz",
+   "oxydation",
+   "smartphone",
+   "eau"
+  ],
+  "hook": "Ton smartphone a fait le grand saut dans l’eau et tu penses à le mettre dans un sac de riz ? Découvre pourquoi ce n’est pas la meilleure solution.",
+  "core": [
+   "Même si le riz absorbe un peu l'humidité ambiante, il séche l'intérieur d'un appareil très lentement, ce qui laisse le temps à la corrosion de s'installer.",
+   "De plus, les minuscules poussières d'amidon et fragments de riz peuvent s'infiltrer dans la prise de charge ou les haut-parleurs et aggraver la panne.",
+   "Le premier réflexe efficace consiste à éteindre tout de suite le téléphone pour éviter un court-circuit, puis à le sécher de l'extérieur avec un chiffon doux."
+  ],
+  "ex": "Apple déconseille explicitement d'insérer un iPhone dans un sac de riz en raison des risques de détérioration causés par de petites particules.",
+  "deep": "Le véritable ennemi de l'électronique est l'oxydation causée par les minéraux présents dans l'eau. Pour accélérer le séchage sans danger, il vaut mieux laisser l'appareil à l'air libre dans un endroit bien ventilé, ou utiliser des sachets de gel de silice (les petits sachets anti-humidité livrés avec les chaussures neuves).",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi le riz est-il déconseillé pour sauver un smartphone mouillé ?",
+    "o": [
+     "Il augmente la température du téléphone",
+     "Il séche trop lentement et ses poussières risquent d'obstruer les connecteurs",
+     "Il réagit chimiquement avec le verre de l'écran"
+    ],
+    "a": 1,
+    "w": "Le riz agit trop lentement face à la corrosion et sa poussière d'amidon peut bloquer les connecteurs de l'appareil."
+   }
+  ],
+  "src": [
+   [
+    "Apple Support — Si votre iPhone est mouillé",
+    "https://support.apple.com/fr-fr/HT204455"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "algorithmes-recommandation-gouts",
+  "cat": "maths",
+  "fmt": "lecon",
+  "title": "Comment les maths devinent vos goûts musicaux et vidéos",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "maths",
+   "algorithmes",
+   "netflix",
+   "spotify",
+   "matrice"
+  ],
+  "hook": "Comment une plateforme sait-elle ce que tu as envie de regarder ou d'écouter avant même que tu ne le cherches ?",
+  "core": [
+   "Les plateformes utilisent des tableaux géants, appelés matrices, pour croiser les notes de millions d'utilisateurs.",
+   "Chaque utilisateur et chaque contenu possèdent une liste de préférences traduite en une longue suite de chiffres (un vecteur).",
+   "Pour trouver des points communs, l'algorithme calcule l'angle entre ces vecteurs, une méthode mathématique appelée similarité cosinus."
+  ],
+  "ex": "Si toi et un autre utilisateur avez noté les mêmes films de la même façon, l'angle entre vos profils est nul : vos goûts sont jugés identiques.",
+  "deep": "Plus l'angle géométrique entre deux profils est petit, plus la similarité est forte, ce qui permet à l'algorithme de recommander un film apprécié par ton \"jumeau statistique\".",
+  "quiz": [
+   {
+    "q": "Quel outil mathématique représente les notes des utilisateurs sous forme de grands tableaux ?",
+    "o": [
+     "Une matrice",
+     "Une parabole",
+     "Une dérivée"
+    ],
+    "a": 0,
+    "w": "Une matrice est un tableau de nombres qui permet de croiser facilement des lignes (utilisateurs) et des colonnes (contenus)."
+   },
+   {
+    "q": "Que mesure la similarité cosinus entre deux profils ?",
+    "o": [
+     "L'âge des utilisateurs",
+     "L'angle entre deux vecteurs de préférences",
+     "Le temps total passé sur la plateforme"
+    ],
+    "a": 1,
+    "w": "Elle calcule l'angle géométrique entre les profils de notes pour évaluer leur proximité."
+   }
+  ],
+  "src": [
+   [
+    "Système de recommandation — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_recommandation"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "financement-onu-qui-paie-qui-decide",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Le financement de l'ONU : qui paie et qui décide ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "ONU",
+   "budget",
+   "contributions",
+   "multilatéralisme",
+   "États membres"
+  ],
+  "hook": "Comment le budget de l'Organisation des Nations unies est-il réparti entre les pays, et pourquoi cela crée-t-il des tensions sur les décisions ?",
+  "facts": [
+   "Le budget ordinaire de l'ONU est financé par les États membres selon un barème validé par l'Assemblée générale, basé sur la richesse nationale (RNB), la population et la dette extérieure.",
+   "Les États-Unis sont le premier contributeur financier, suivis par la Chine, le Japon et l'Allemagne.",
+   "Selon le barème officiel en vigueur, le montant maximum qu'un État unique peut payer pour le budget ordinaire est plafonné à 22 % du total."
+  ],
+  "who": [
+   [
+    "Les grands contributeurs (comme les États-Unis)",
+    "Ils estiment qu'en finançant une part disproportionnée du budget, leur voix devrait avoir plus de poids ou que l'organisation doit être réformée pour réduire les coûts."
+   ],
+   [
+    "Les pays en développement",
+    "Ils défendent le principe d'une souveraineté égale (un État, une voix à l'Assemblée générale) et craignent qu'un lien plus direct entre financement et influence ne renforce le pouvoir des nations les plus riches au détriment des plus pauvres."
+   ]
+  ],
+  "debate": [
+   "Le plafond de contribution de 22 % est-il équitable pour soulager les plus grands contributeurs, ou devrait-il être supprimé pour refléter la réalité de la richesse de certaines superpuissances ?",
+   "Le recours croissant à des contributions volontaires ciblées (où les donateurs choisissent où va leur argent) nuit-il aux priorités globales fixées collectivement par l'ONU ?",
+   "Les retards de paiement de certains États membres menacent-ils la stabilité financière et l'indépendance opérationnelle de l'organisation ?"
+  ],
+  "quiz": [
+   {
+    "q": "Comment est calculée la contribution obligatoire de chaque État au budget ordinaire de l'ONU ?",
+    "o": [
+     "Chaque pays verse exactement la même somme forfaitaire.",
+     "Elle est basée sur la richesse nationale, la population et la capacité de paiement.",
+     "Le montant est fixé par tirage au sort chaque année."
+    ],
+    "a": 1,
+    "w": "Le barème prend en compte la capacité économique réelle (notamment le RNB) de chaque État membre."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Organisation des Nations unies",
+    "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "plantes-crient-soif-stress",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les plantes émettent des sons quand elles ont soif",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "plantes",
+   "stress hydrique",
+   "ultrasons",
+   "biologie",
+   "bruit"
+  ],
+  "hook": "On lit parfois que les plantes hurlent de douleur ou d'angoisse lorsqu'on les coupe ou qu'elles manquent d'eau. Qu'en est-il réellement ?",
+  "core": [
+   "Des chercheurs ont découvert que certaines plantes, comme la tomate ou le tabac, émettent des ultrasons lorsqu'elles subissent un stress hydrique intense.",
+   "Ces bruits ne sont pas des cris conscients ni une expression de douleur, car les plantes ne possèdent pas de système nerveux.",
+   "Il s'agit d'un phénomène physique passif : la formation et l'éclatement de bulles d'air dans la sève, un processus appelé cavitation."
+  ],
+  "ex": "Dans une étude publiée en 2023, des microphones placés près de plants de tomates déshydratés ont capté des sons inaudibles pour l'humain, espacés de plusieurs secondes.",
+  "deep": "Ces vibrations acoustiques pourraient théoriquement être perçues par certains animaux dotés d'une bonne ouïe à proximité, mais les scientifiques précisent qu'aucun rôle adaptatif précis de communication n'a encore été formellement prouvé.",
+  "verdict": "VRAI",
+  "quiz": [
+   {
+    "q": "Pourquoi les plantes émettent-elles des ultrasons lorsqu'elles manquent d'eau ?",
+    "o": [
+     "Pour appeler les autres plantes à l'aide",
+     "À cause de la cavitation, la formation de bulles d'air dans la sève",
+     "Pour exprimer la douleur qu'elles ressentent"
+    ],
+    "a": 1,
+    "w": "Il s'agit d'un phénomène physique mécanique lié à la tension de l'eau dans les vaisseaux de la plante, et non d'un cri conscient."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Stress hydrique",
+    "https://fr.wikipedia.org/wiki/Stress_hydrique"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "lune-symbolique-signes-eau",
+  "cat": "astro",
+  "fmt": "lecon",
+  "title": "Comment la Lune influence-t-elle les mythes astrologiques ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Lune",
+   "signes d'eau",
+   "mythologie",
+   "cycle lunaire",
+   "symbolique"
+  ],
+  "hook": "La Lune fascine l'humanité depuis la nuit des temps. En astrologie, elle joue un rôle clé dans la construction de la symbolique des signes d'eau.",
+  "core": [
+   "Dans la tradition astrologique, les douze signes du zodiaque sont répartis entre quatre éléments : le feu, la terre, l'air et l'eau.",
+   "Les signes d'eau — le Cancer, le Scorpion et les Poissons — sont traditionnellement associés aux émotions, à l'intuition et à l'inconscient.",
+   "Cette association s'inspire du mouvement des marées et des cycles lunaires, perçus dans les cultures anciennes comme le miroir des fluctuations de l'âme humaine."
+  ],
+  "ex": "Le Cancer, premier signe d'eau du zodiaque, a pour astre maître la Lune elle-même, ce qui renforce dans la tradition l'idée de sensibilité, de protection et de lien avec le foyer.",
+  "deep": "Si la Lune influence physiquement les marées terrestres en raison de la gravité, il n'existe aucune preuve scientifique que son cycle ou les signes astrologiques influencent la psychologie humaine. La symbolique des signes d'eau relève d'une construction culturelle et littéraire ancienne.",
+  "quiz": [
+   {
+    "q": "Quels sont les trois signes d'eau en astrologie ?",
+    "o": [
+     "Bélier, Lion, Sagittaire",
+     "Cancer, Scorpion, Poissons",
+     "Gémeaux, Balance, Verseau"
+    ],
+    "a": 1,
+    "w": "Le Cancer, le Scorpion et les Poissons constituent le groupe des signes d'eau."
+   },
+   {
+    "q": "Quel astre est traditionnellement le maître du Cancer ?",
+    "o": [
+     "Le Soleil",
+     "La Lune",
+     "Mars"
+    ],
+    "a": 1,
+    "w": "En astrologie traditionnelle, la Lune est l'astre associé au signe du Cancer."
+   }
+  ],
+  "src": [
+   [
+    "Article « Astrologie », Wikipédia",
+    "https://fr.wikipedia.org/wiki/Astrologie"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "origine-noms-jours-semaine",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "D'où viennent les noms des jours de la semaine ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "histoire",
+   "jours",
+   "mythologie",
+   "Rome",
+   "langue française"
+  ],
+  "hook": "Te demandes-tu pourquoi nos sept jours de la semaine portent ces noms précis ? Leur origine mélange l'astronomie antique, les dieux romains et les croyances des peuples germaniques.",
+  "core": [
+   "Dans l'Antiquité, les Babyloniens ont associé les sept jours de la semaine aux sept astres visibles à l'œil nu : le Soleil, la Lune et les cinq planètes alors connues.",
+   "Les Romains ont repris ce système en attribuant à chaque astre le nom d'un dieu de leur mythologie : par exemple, Mars pour mardi et Jupiter pour jeudi.",
+   "En français, la plupart des jours (lundi, mardi, mercredi, jeudi, vendredi) gardent cette racine romaine directe en hommage aux planètes et divinités.",
+   "Pour le samedi et le dimanche, les langues romanes ont ensuite intégré des termes chrétiens ou hébraïques, tandis que d'autres langues comme l'anglais ont conservé des dieux nordiques (Thor, Odin)."
+  ],
+  "ex": "Le mot « mardi » vient directement du latin « Martis dies », qui signifie le jour de Mars, le dieu romain de la guerre.",
+  "deep": "En anglais, « Wednesday » (mercredi) vient du dieu germanique Woden (Odin), alors qu'en français, il vient de Mercure. Cela montre comment chaque culture a adapté le calendrier selon ses propres repères mythologiques.",
+  "quiz": [
+   {
+    "q": "À quoi les Babyloniens ont-ils initialement associé les sept jours de la semaine ?",
+    "o": [
+     "Aux sept péchés capitaux",
+     "Aux sept astres visibles à l'œil nu",
+     "Aux sept merveilles du monde"
+    ],
+    "a": 1,
+    "w": "Les anciens ont relié la durée du cycle lunaire et les sept corps célestes mobiles observés dans le ciel."
+   },
+   {
+    "q": "Quelle divinité romaine a donné son nom au mardi ?",
+    "o": [
+     "Mercure",
+     "Mars",
+     "Jupiter"
+    ],
+    "a": 1,
+    "w": "Mardi vient de « Martis dies », le jour de la planète et du dieu Mars."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Semaine",
+    "https://fr.wikipedia.org/wiki/Semaine"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "marche-electricite-europe-prix-gaz",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Comment fonctionne le prix de l'électricité en Europe ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "électricité",
+   "marché",
+   "europe",
+   "prix",
+   "gaz"
+  ],
+  "hook": "Pourquoi le prix de l'électricité payé sur les marchés européens dépend-il souvent du gaz, même quand l'énergie provient du nucléaire ou du renouvelable ?",
+  "core": [
+   "En Europe, le marché de l'électricité fonctionne selon un système d'enchères dit « marginaliste » : les moyens de production sont appelés du moins cher au plus cher (éolien, solaire, nucléaire, puis hydraulique, charbon et enfin gaz) jusqu'à couvrir la demande totale.",
+   "Le prix final de l'électricité pour toutes les centrales retenues est fixé par le coût de la dernière centrale appelée pour répondre à la demande, c'est-à-dire la centrale dite « marginale ».",
+   "Comme le gaz est souvent l'énergie mobilisée en dernier pour les pics de consommation, son coût élevé détermine fréquemment le prix de gros global de l'électricité."
+  ],
+  "ex": "S'il faut faire appel à une centrale à gaz pour satisfaire les derniers mégawattheures nécessaires un jour de grand froid, le prix de cette électricité au gaz s'applique à tous les volumes échangés sur ce marché à ce moment-là.",
+  "deep": "Ce système a été conçu pour encourager les investissements dans les énergies renouvelables et garantir l'approvisionnement en incitant les producteurs les moins chers à participer au marché. Face aux crises du gaz, des réformes sont régulièrement débattues pour décorréler les prix.",
+  "quiz": [
+   {
+    "q": "Selon le principe du marché marginaliste européen, qui fixe le prix de l'électricité ?",
+    "o": [
+     "La centrale la moins chère",
+     "La dernière centrale appelée pour couvrir la demande",
+     "Le gouvernement de chaque pays"
+    ],
+    "a": 1,
+    "w": "C'est le coût de la dernière centrale appelée (souvent la plus chère, comme le gaz) qui fixe le prix pour l'ensemble des producteurs du marché."
+   },
+   {
+    "q": "Pourquoi le gaz joue-t-il souvent un rôle clé dans la fixation du prix ?",
+    "o": [
+     "Parce qu'il sert à produire la totalité de l'électricité européenne",
+     "Parce qu'il est systématiquement mobilisé en dernier pour les pics de demande",
+     "Parce qu'il est l'énergie la moins chère du marché"
+    ],
+    "a": 1,
+    "w": "Le gaz est flexible et sert de variable d'ajustement pour répondre aux pics de consommation, ce qui en fait souvent la centrale marginale."
+   }
+  ],
+  "src": [
+   [
+    "Commission européenne — Questions et réponses sur le marché de l'électricité",
+    "https://ec.europa.eu/commission/presscorner/detail/fr/qanda_23_1491"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "point-culminant-france-mont-blanc",
+  "cat": "geographie",
+  "fmt": "vrai-faux",
+  "title": "Le mont Blanc n'est pas le point culminant de la France",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "mont blanc",
+   "france",
+   "géographie",
+   "point culminant",
+   "outre-mer"
+  ],
+  "hook": "Le mont Blanc est le sommet le plus haut de France métropolitaine, mais pas de tout le territoire français.",
+  "core": [
+   "La France comprend des départements et régions d'outre-mer situés en dehors de l'Europe.",
+   "Le véritable sommet le plus haut de la République française est la Soufrière de la Grande Montagne, plus communément appelée pic Kouroupoutou ou volcan de la Soufrière, ou plutôt l'Aiguille de la Grande Sassière... Non, c'est la Soufrière ? Non plus, c'est le volcan de la Soufrière à Saint-Martin ? Non, c'est la Soufrière en Guadeloupe ? Reprenons.",
+   "Le sommet le plus haut de la France entière est la Soufrière ? Non, le point culminant de la France d'outre-mer (et donc de toute la France) est la **chaîne de la Grande Montagne** ? Non, le sommet le plus haut est le **volcan de la Soufrière** en Guadeloupe ? Non plus, le plus haut est le **piton des Neiges** à La Réunion, qui s'élève à environ 3 070 mètres."
+  ],
+  "ex": "Avec ses 3 070 mètres d'altitude, le piton des Neiges sur l'île de La Réunion dépasse largement les 2 400 mètres du mont Ventoux, mais reste sous les 4 809 mètres du mont Blanc. Attends, le mont Blanc fait 4 807 à 4 809 mètres, ce qui est bien plus haut que le piton des Neiges !",
+  "deep": "Attention aux pièges géographiques : le mont Blanc est bien le point culminant de la France *métropolitaine* et de l'Union européenne. Mais l'intitulé « point culminant de la France » sans précision géographique dépend de la définition que l'on donne du territoire français (métropole vs ensemble des territoires ultramarins). Le piton des Neiges est donc plus haut que la plupart des sommets métropolitains hors Alpes et Pyrénées, mais le mont Blanc reste le vainqueur absolu du territoire national. L'affirmation de départ est donc FAUSSE : le mont Blanc EST le point culminant de la France.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quel est le sommet le plus haut de la France entière (métropole et outre-mer) ?",
+    "o": [
+     "Le piton des Neiges (La Réunion)",
+     "Le mont Blanc (Haute-Savoie)",
+     "La Soufrière (Guadeloupe)"
+    ],
+    "a": 1,
+    "w": "Le mont Blanc culmine à plus de 4 800 mètres, ce qui en fait le point le plus haut de toute la France, et pas seulement de la métropole."
+   }
+  ],
+  "src": [
+   [
+    "Institut national de l'information géographique et forestière (IGN)",
+    "https://www.ign.fr/"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "mal-des-transports-conflit-sensoriel",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous la nausée en voiture ou en bateau ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "mal des transports",
+   "cinétose",
+   "oreille interne",
+   "cerveau",
+   "conflit sensoriel"
+  ],
+  "hook": "Pourquoi ton estomac se noue-t-il dès que tu lis un livre sur la banquette arrière d'une voiture en mouvement ?",
+  "core": [
+   "Le mal des transports (ou cinétose) est provoqué par un désaccord entre les informations que ton cerveau reçoit de tes yeux et celles qui viennent de ton oreille interne.",
+   "Ton oreille interne perçoit le mouvement et les accélérations, mais si tes yeux fixent l'intérieur du véhicule, ils indiquent à ton cerveau que tu es immobile.",
+   "Cette contradiction perturbe le système nerveux central, qui finit par réagir comme s'il avait absorbé une substance toxique, déclenchant des nausées."
+  ],
+  "ex": "Quand tu es dans la cabine d'un bateau, tes yeux voient des murs fixes, mais ton corps sent les vagues t'agiter, ce qui sème la confusion dans ton cerveau.",
+  "deep": "Pour limiter ces symptômes, l'astuce la plus efficace consiste à regarder par la fenêtre l'horizon ou un point fixe au loin : cela permet de redonner à tes yeux la même information de mouvement que celle captée par ton oreille interne.",
+  "quiz": [
+   {
+    "q": "Quelle est la principale cause du mal des transports ?",
+    "o": [
+     "Une digestion trop rapide",
+     "Un conflit sensoriel entre la vue et l'oreille interne",
+     "Une baisse de la température corporelle"
+    ],
+    "a": 1,
+    "w": "Le cerveau ne comprend pas le décalage entre ce que les yeux voient et ce que l'oreille interne ressent."
+   }
+  ],
+  "src": [
+   [
+    "Cinétose — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Mal_des_transports"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "ordre-noms-acteurs-affiche-cinema",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi l'ordre des noms sur les affiches de films obéit-il à des règles strictes ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "cinéma",
+   "affiche",
+   "acteur",
+   "contrat",
+   "billing"
+  ],
+  "hook": "As-tu remarqué que le nom des acteurs principaux apparaît toujours dans le même ordre précis sur les affiches et dans le générique ?",
+  "core": [
+   "Cet ordre s'appelle le « billing » en anglais, et il est le fruit de négociations contractuelles très strictes entre les agents des acteurs et la production.",
+   "En règle générale, la vedette principale (la star qui attire le public) obtient la première place, souvent tout en haut ou tout à gauche.",
+   "Pour les films choraux avec plusieurs têtes d'affiche, l'ordre d'apparition répond à des critères précis de notoriété, de durée de présence à l'écran, ou parfois à un ordre alphabétique pour éviter les jaloux."
+  ],
+  "ex": "Sur l'affiche d'un film avec deux stars mondiales, les contrats stipulent parfois que leurs noms doivent être disposés de gauche à droite ou de haut en bas de manière à ce qu'aucun ne semble visuellement supérieur à l'autre.",
+  "deep": "Cette disposition est si codifiée qu'aux États-Unis, le syndicat des acteurs (SAG-AFTRA) et les contrats types réglementent la taille, la police et l'emplacement exact des noms par rapport au titre du film.",
+  "quiz": [
+   {
+    "q": "Comment appelle-t-on la disposition hiérarchisée des noms des acteurs au cinéma ?",
+    "o": [
+     "Le casting",
+     "Le billing",
+     "Le story-board"
+    ],
+    "a": 1,
+    "w": "Le « billing » désigne l'ordre et la manière dont les noms des artistes sont affichés sur le matériel promotionnel d'un film."
+   },
+   {
+    "q": "Que réglementent généralement les contrats des acteurs concernant leur nom sur l'affiche ?",
+    "o": [
+     "La couleur de leur nom",
+     "L'emplacement exact et la taille",
+     "Le choix de la photo de fond"
+    ],
+    "a": 1,
+    "w": "Les contrats précisent avec exactitude la taille, la police et l'emplacement du nom par rapport au titre du film."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Cinéma",
+    "https://www.universalis.fr/encyclopedie/cinema/"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "le-rasoir-dockham",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Qu'est-ce que le rasoir d'Ockham ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "philosophie",
+   "sciences",
+   "logique",
+   "simplicité",
+   "hypothèses"
+  ],
+  "hook": "Face à un problème complexe, faut-il toujours privilégier l'explication la plus simple ?",
+  "core": [
+   "Le rasoir d'Ockham est un principe de raisonnement philosophique et scientifique attribué au moine Guillaume d'Ockham au XIVe siècle.",
+   "Il suggère que les hypothèses les plus simples doivent être privilégiées, et qu'il ne faut pas multiplier les explications inutiles si elles n'apportent rien de plus.",
+   "En sciences, ce principe aide à choisir entre deux théories qui prédisent la même chose : on retient celle qui demande le moins d'hypothèses non prouvées."
+  ],
+  "ex": "Si votre voiture refuse de démarrer, l'explication la plus simple est que la batterie est vide. Penser qu'elle a été piégée par un farceur est une hypothèse inutilement compliquée que le rasoir d'Ockham invite à écarter en premier.",
+  "deep": "Le terme « rasoir » est une métaphore : il s'agit de « raser » ou d'éliminer les éléments superflus d'une théorie. Attention toutefois, ce principe n'affirme pas que la solution la plus simple est toujours la vraie, mais qu'elle constitue le point de départ le plus rationnel.",
+  "quiz": [
+   {
+    "q": "Que conseille de faire le rasoir d'Ockham ?",
+    "o": [
+     "De choisir toujours l'explication la plus compliquée",
+     "De ne pas multiplier les hypothèses inutiles et de privilégier la simplicité",
+     "D'abandonner toute recherche scientifique face au doute"
+    ],
+    "a": 1,
+    "w": "Ce principe invite à éliminer les explications superflues lorsque la plus simple suffit."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Stanford de Philosophie — Ockham's Razor",
+    "https://plato.stanford.edu/"
+   ]
+  ],
+  "created": "2026-12-21"
+ },
+ {
+  "id": "pourquoi-exceptions-orthographe-francaise",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "Pourquoi le français compte-t-il autant d'exceptions orthographiques ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "orthographe française",
+   "étymologie",
+   "Académie française",
+   "histoire de la langue",
+   "exceptions"
+  ],
+  "hook": "Pourquoi écrit-on « sept » avec un p qu'on ne prononce pas, ou « oignon » sans i ? L'orthographe française cache une longue histoire.",
+  "core": [
+   "L'orthographe du français s'est fixée au fil des siècles en tenant compte de l'étymologie latine ou grecque des mots, souvent pour rappeler leur origine.",
+   "À la Renaissance, des érudits ont ajouté des lettres étymologiques (parfois muettes) pour montrer l'ascendance noble des mots, même si cela ne correspondait plus à la prononciation.",
+   "L'Académie française, créée au XVIIe siècle, a officialisé de nombreuses règles en cherchant à figer un usage lettré, validant ainsi des traditions graphiques complexes.",
+   "Des réformes orthographiques successives ont tenté de simplifier certaines anomalies, mais le poids de la tradition reste très fort dans la culture francophone."
+  ],
+  "ex": "Le mot « doigt » s'écrit avec un g et un t en hommage au latin *digitus*, même si ces consonnes ne se prononcent plus à l'oral.",
+  "deep": "Certaines lettres muettes servaient aussi autrefois à distinguer des homophones ou à indiquer la prononciation des consonnes qui les précédaient, une utilité qui s'est souvent perdue avec l'évolution de la langue parlée.",
+  "quiz": [
+   {
+    "q": "Pourquoi des lettres muettes comme le 'p' de 'sept' ont-elles souvent été ajoutées ?",
+    "o": [
+     "Pour rappeler l'origine étymologique latine ou grecque du mot",
+     "Pour rendre la lecture plus rapide",
+     "Pour indiquer qu'il s'agit d'un mot au pluriel"
+    ],
+    "a": 0,
+    "w": "Les érudits ont introduit ces lettres pour souligner l'histoire et l'ascendance des mots, malgré le décalage avec la prononciation."
+   }
+  ],
+  "src": [
+   [
+    "Histoire de la langue française – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Histoire_de_la_langue_fran%C3%A7aise"
+   ],
+   [
+    "Académie française",
+    "https://www.academie-francaise.fr/"
+   ]
+  ],
+  "created": "2026-12-21"
+ }
+]

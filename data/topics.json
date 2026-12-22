@@ -925,5 +925,149 @@
    "histoire de la langue",
    "exceptions"
   ]
+ },
+ {
+  "id": "pourquoi-leau-de-mer-est-salee",
+  "cat": "science",
+  "title": "Pourquoi l'eau de mer est-elle salée ?",
+  "keywords": [
+   "océan",
+   "sel",
+   "érosion",
+   "cycle de l'eau",
+   "minéraux"
+  ]
+ },
+ {
+  "id": "paradoxe-simpson-statistiques",
+  "cat": "maths",
+  "title": "Le paradoxe de Simpson : quand additionner des données ment",
+  "keywords": [
+   "maths",
+   "statistiques",
+   "paradoxe",
+   "données",
+   "biais"
+  ]
+ },
+ {
+  "id": "eaux-internationales-ouvertes-ou-appropriees",
+  "cat": "geo",
+  "title": "Les eaux internationales : à qui appartiennent les océans ?",
+  "keywords": [
+   "eaux internationales",
+   "haute mer",
+   "droit de la mer",
+   "biodiversité marine",
+   "ressources"
+  ]
+ },
+ {
+  "id": "pourquoi-flamants-roses",
+  "cat": "nature",
+  "title": "Pourquoi les flamants roses sont-ils roses ?",
+  "keywords": [
+   "flamants roses",
+   "plumage",
+   "caroténoïdes",
+   "alimentation",
+   "pigments"
+  ]
+ },
+ {
+  "id": "horoscope-magazine-marketing-ou-astres",
+  "cat": "astro",
+  "title": "L'horoscope de magazine est guidé par les astres",
+  "keywords": [
+   "horoscope",
+   "astrologie",
+   "effet Forer",
+   "marketing",
+   "presse"
+  ]
+ },
+ {
+  "id": "origine-prenoms-mois-annee",
+  "cat": "histoire",
+  "title": "D'où viennent les noms des mois de l'année ?",
+  "keywords": [
+   "histoire",
+   "calendrier",
+   "Rome antique",
+   "mois",
+   "étymologie"
+  ]
+ },
+ {
+  "id": "fonctionnement-soldes-prix-barres",
+  "cat": "economie",
+  "title": "Comment fonctionnent les soldes et les prix barrés en magasin ?",
+  "keywords": [
+   "soldes",
+   "prix barrés",
+   "consommation",
+   "réglementation",
+   "réduction"
+  ]
+ },
+ {
+  "id": "comment-france-trace-frontieres",
+  "cat": "geographie",
+  "title": "Comment la France trace-t-elle ses frontières terrestres ?",
+  "keywords": [
+   "frontières",
+   "géographie",
+   "traités",
+   "cours d'eau",
+   "France"
+  ]
+ },
+ {
+  "id": "nez-qui-coule-froid",
+  "cat": "sante",
+  "title": "Pourquoi a-t-on le nez qui coule quand il fait froid ?",
+  "keywords": [
+   "nez qui coule",
+   "froid",
+   "rhinorrhée",
+   "mucus",
+   "respiration"
+  ]
+ },
+ {
+  "id": "origine-expression-chapeau",
+  "cat": "arts",
+  "title": "D'où vient la coutume de dire « Chapeau ! » pour féliciter quelqu'un ?",
+  "keywords": [
+   "expression",
+   "chapeau",
+   "politesse",
+   "histoire",
+   "salut"
+  ]
+ },
+ {
+  "id": "allegorie-de-la-caverne-platon",
+  "cat": "philo",
+  "title": "Qu'est-ce que l'allégorie de la caverne de Platon ?",
+  "keywords": [
+   "Platon",
+   "philosophie",
+   "vérité",
+   "connaissance",
+   "mythe"
+  ]
+ },
+ {
+  "id": "pourquoi-avons-nous-un-accent-langue-etrangere",
+  "cat": "langues",
+  "title": "Pourquoi avons-nous un accent en parlant une langue étrangère ?",
+  "keywords": [
+   "accent étranger",
+   "phonétique",
+   "cerveau",
+   "langue maternelle",
+   "perception des sons"
+  ]
  }
 ]

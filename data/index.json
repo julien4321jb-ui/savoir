@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-21-78",
+ "rev": "2026-12-22-90",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -28,6 +28,10 @@
   {
    "f": "2026-12-21.json",
    "n": 13
+  },
+  {
+   "f": "2026-12-22.json",
+   "n": 12
   }
  ],
  "cards": [
@@ -654,6 +658,102 @@
    "title": "Pourquoi le français compte-t-il autant d'exceptions orthographiques ?",
    "created": "2026-12-21",
    "file": "2026-12-21.json"
+  },
+  {
+   "id": "pourquoi-leau-de-mer-est-salee",
+   "cat": "science",
+   "fmt": "lecon",
+   "title": "Pourquoi l'eau de mer est-elle salée ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "paradoxe-simpson-statistiques",
+   "cat": "maths",
+   "fmt": "lecon",
+   "title": "Le paradoxe de Simpson : quand additionner des données ment",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "eaux-internationales-ouvertes-ou-appropriees",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Les eaux internationales : à qui appartiennent les océans ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "pourquoi-flamants-roses",
+   "cat": "nature",
+   "fmt": "lecon",
+   "title": "Pourquoi les flamants roses sont-ils roses ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "horoscope-magazine-marketing-ou-astres",
+   "cat": "astro",
+   "fmt": "vrai-faux",
+   "title": "L'horoscope de magazine est guidé par les astres",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "origine-prenoms-mois-annee",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "D'où viennent les noms des mois de l'année ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "fonctionnement-soldes-prix-barres",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Comment fonctionnent les soldes et les prix barrés en magasin ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "comment-france-trace-frontieres",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Comment la France trace-t-elle ses frontières terrestres ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "nez-qui-coule-froid",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi a-t-on le nez qui coule quand il fait froid ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "origine-expression-chapeau",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "D'où vient la coutume de dire « Chapeau ! » pour féliciter quelqu'un ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "allegorie-de-la-caverne-platon",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Qu'est-ce que l'allégorie de la caverne de Platon ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
+  },
+  {
+   "id": "pourquoi-avons-nous-un-accent-langue-etrangere",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous un accent en parlant une langue étrangère ?",
+   "created": "2026-12-22",
+   "file": "2026-12-22.json"
   }
  ]
 }

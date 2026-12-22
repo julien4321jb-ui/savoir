@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-22",
+ "runs": [
+  {
+   "date": "2026-12-22",
+   "started": "2026-12-22T08:09:28.044Z",
+   "finished": "2026-12-22T08:23:45.277Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 12,
+   "rejected": 2,
+   "notes": [
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Pourquoi l'eau de mer est-elle salée ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Eau_de_mer",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-leau-de-mer-est-salee"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment fonctionne la reconnaissance faciale ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "format invalide : quiz : 1 à 3 questions.",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.cnil.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Reconnaissance_faciale",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le sujet de la reconnaissance faciale est controversé (questions de vie privée, biais algorithmiques, usage par les forces de l'ordre). La carte ne présente pas les positions des différents acteurs sous le format \"faits-positions-debats\" requis pour les sujets controversés.",
+       "La source CNIL pointe seulement vers la page d'accueil de l'institution et ne renvoie pas directement à une page traitant de la reconnaissance faciale."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "maths",
+     "title": "Le paradoxe de Simpson : quand additionner des données ment",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_Simpson",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "paradoxe-simpson-statistiques"
+    },
+    {
+     "cat": "geo",
+     "title": "Le financement de l'ONU : qui paie et qui décide ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Le financement de l'ONU : qui paie et qui décide ? »"
+    },
+    {
+     "cat": "geo",
+     "title": "Les eaux internationales : à qui appartiennent les océans ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_f.pdf",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Haute_mer",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "eaux-internationales-ouvertes-ou-appropriees"
+    },
+    {
+     "cat": "nature",
+     "title": "Pourquoi les flamants roses sont-ils roses ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Flamant_rose",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-flamants-roses"
+    },
+    {
+     "cat": "astro",
+     "title": "L'horoscope de magazine est guidé par les astres",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Effet_Forer",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "horoscope-magazine-marketing-ou-astres"
+    },
+    {
+     "cat": "histoire",
+     "title": "D'où viennent les noms des mois de l'année ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Calendrier_romain",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "origine-prenoms-mois-annee"
+    },
+    {
+     "cat": "economie",
+     "title": "Comment fonctionnent les soldes et les prix barrés en magasin ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.service-public.fr",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "fonctionnement-soldes-prix-barres"
+    },
+    {
+     "cat": "geographie",
+     "title": "Comment la France trace-t-elle ses frontières terrestres ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Fronti%C3%A8res_de_la_France",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "comment-france-trace-frontieres"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi a-t-on le nez qui coule quand il fait froid ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.msdmanuals.com/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "nez-qui-coule-froid"
+    },
+    {
+     "cat": "arts",
+     "title": "D'où vient la coutume de dire « Chapeau ! » pour féliciter quelqu'un ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.cnrtl.fr/definition/chapeau",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "origine-expression-chapeau"
+    },
+    {
+     "cat": "philo",
+     "title": "Qu'est-ce que l'allégorie de la caverne de Platon ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "allegorie-de-la-caverne-platon"
+    },
+    {
+     "cat": "langues",
+     "title": "Pourquoi avons-nous un accent en parlant une langue étrangère ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Speech_perception",
+       "ok": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Foreign_accent",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-avons-nous-un-accent-langue-etrangere"
+    }
+   ],
+   "calls": 63,
+   "failedCalls": 16
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+[
+ {
+  "id": "pourquoi-leau-de-mer-est-salee",
+  "cat": "science",
+  "fmt": "lecon",
+  "title": "Pourquoi l'eau de mer est-elle salée ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "océan",
+   "sel",
+   "érosion",
+   "cycle de l'eau",
+   "minéraux"
+  ],
+  "hook": "La pluie douce tombe sur les terres, mais les rivières transportent le sel jusqu'aux océans. D'où vient tout ce sel accumulé ?",
+  "core": [
+   "L'eau de pluie est légèrement acide car elle absorbe du dioxyde de carbone en traversant l'atmosphère.",
+   "En ruisselant sur les roches, cette eau acide dissout lentement des minéraux, libérant notamment des ions sodium et chlorure.",
+   "Les rivières transportent ces minéraux dissous jusqu'aux mers et aux océans du globe.",
+   "L'eau de mer s'évapore sous l'effet du Soleil pour former de la pluie, mais le sel reste sur place et s'accumule depuis des milliards d'années."
+  ],
+  "ex": "Quand une flaque d'eau de mer s'évapore sur la plage, elle laisse une fine pellicule de sel blanc : c'est le même principe à l'échelle des océans.",
+  "deep": "Une partie du sel marin est absorbée par les organismes vivants, les fonds marins ou les roches au fond des océans, ce qui permet à la salinité de rester globalement stable au fil du temps.",
+  "quiz": [
+   {
+    "q": "Comment le sel arrive-t-il dans les océans ?",
+    "o": [
+     "Par les volcans sous-marins uniquement",
+     "Par le ruissellement des rivières issu de l'érosion des roches",
+     "Par la fonte des glaces polaires"
+    ],
+    "a": 1,
+    "w": "L'eau de pluie dissout les minéraux des roches et les rivières les acheminent vers la mer."
+   },
+   {
+    "q": "Pourquoi la mer ne devient-elle pas de plus en plus salée à l'infini ?",
+    "o": [
+     "Le sel s'évapore avec l'eau",
+     "Une partie du sel est absorbée et piégée par les fonds marins et la vie",
+     "Le sel se dissout complètement et disparaît"
+    ],
+    "a": 1,
+    "w": "Il existe un équilibre : les apports des rivières sont compensés par des processus naturels qui retirent le sel de l'eau."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Eau de mer",
+    "https://fr.wikipedia.org/wiki/Eau_de_mer"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "paradoxe-simpson-statistiques",
+  "cat": "maths",
+  "fmt": "lecon",
+  "title": "Le paradoxe de Simpson : quand additionner des données ment",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "maths",
+   "statistiques",
+   "paradoxe",
+   "données",
+   "biais"
+  ],
+  "hook": "Une tendance observée dans plusieurs groupes peut-elle s'inverser totalement lorsqu'on réunit tous ces groupes ensemble ?",
+  "core": [
+   "C'est le paradoxe de Simpson, un phénomène mathématique contre-intuitif qui perturbe l'analyse des données.",
+   "Il survient lorsqu'une variable cachée, appelée facteur de confusion, influence les résultats de chaque sous-groupe de manière inégale.",
+   "Lorsque l'on fusionne les données sans tenir compte de ces sous-groupes, la proportion globale change et masque la réalité initiale."
+  ],
+  "ex": "Imaginons un traitement testé dans deux hôpitaux : il est plus efficace que l'autre dans l'hôpital A, et aussi plus efficace dans l'hôpital B. Pourtant, si on additionne tous les patients, l'autre traitement semble globalement meilleur, simplement parce que l'hôpital A a reçu beaucoup plus de cas graves.",
+  "deep": "Ce paradoxe montre qu'il ne suffit pas d'accumuler des masses de données pour obtenir la vérité. Il faut toujours vérifier comment les sous-groupes sont répartis avant de tirer des conclusions globales.",
+  "quiz": [
+   {
+    "q": "Qu'est-ce que le paradoxe de Simpson ?",
+    "o": [
+     "Une erreur de calcul dans une addition simple",
+     "Une tendance qui s'inverse lorsqu'on regroupe des données",
+     "Une impossibilité mathématique de diviser par zéro"
+    ],
+    "a": 1,
+    "w": "Le paradoxe se produit précisément lorsque la tendance visible dans des sous-groupes disparaît ou s'inverse dans le groupe global."
+   }
+  ],
+  "src": [
+   [
+    "Paradoxe de Simpson — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Paradoxe_de_Simpson"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "eaux-internationales-ouvertes-ou-appropriees",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Les eaux internationales : à qui appartiennent les océans ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "eaux internationales",
+   "haute mer",
+   "droit de la mer",
+   "biodiversité marine",
+   "ressources"
+  ],
+  "hook": "Au-delà des côtes, qui contrôle les vastes étendues des océans et leurs richesses cachées ?",
+  "facts": [
+   "La Convention des Nations unies sur le droit de la mer (1982) définit la haute mer comme l'ensemble des zones maritimes qui ne relèvent ni de la zone économique exclusive (ZEE), ni de la mer territoriale d'un État.",
+   "La haute mer couvre environ la moitié de la surface de la planète et est régie par le principe de la liberté de la mer (liberté de navigation, de survol, de pêche et de pose de câbles).",
+   "Un accord historique sur la protection de la haute mer (BBNJ) a été adopté par l'ONU en 2023 pour créer des aires marines protégées dans ces eaux."
+  ],
+  "who": [
+   [
+    "Les pays industrialisés et dotés de flottes puissantes",
+    "Ils défendent la liberté de navigation et l'accès ouvert pour le commerce mondial ainsi que pour la pêche hauturière."
+   ],
+   [
+    "Les États en développement et les petits États insulaires",
+    "Ils demandent un partage équitable des ressources génétiques marines et des retombées financières de l'exploitation minière des fonds marins."
+   ]
+  ],
+  "debate": [
+   "Comment réglementer l'exploitation minière des grands fonds marins sans détruire des écosystèmes encore largement méconnus ?",
+   "Le principe de la liberté de pêche en haute mer mène-t-il à une surpêche incontrôlée qu'aucun État ne peut seul réprimer ?",
+   "L'Autorité internationale des fonds marins doit-elle autoriser l'extraction de minerais essentiels à la transition énergétique au risque d'endommager irrémédiablement les fonds océaniques ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel principe fondamental s'applique traditionnellement à la haute mer ?",
+    "o": [
+     "La liberté de la mer pour tous les États",
+     "L'interdiction totale de toute navigation",
+     "L'appartenance exclusive du fond marin au pays le plus proche"
+    ],
+    "a": 0,
+    "w": "La haute mer est ouverte à tous les États, qu'ils soient côtiers ou sans littoral, pour la navigation, la pêche et le survol."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Haute mer",
+    "https://fr.wikipedia.org/wiki/Haute_mer"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "pourquoi-flamants-roses",
+  "cat": "nature",
+  "fmt": "lecon",
+  "title": "Pourquoi les flamants roses sont-ils roses ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "flamants roses",
+   "plumage",
+   "caroténoïdes",
+   "alimentation",
+   "pigments"
+  ],
+  "hook": "À la naissance, les flamants roses ne sont pas du tout roses. Sais-tu quelle est la surprenante origine de leur couleur ?",
+  "core": [
+   "Les petits flamants naissent avec un duvet gris ou blanc et un bec droit.",
+   "Leur couleur rose distinctive vient directement de ce qu'ils mangent, en particulier de minuscules crevettes et des algues riches en pigments appelés caroténoïdes.",
+   "Dans l'organisme des oiseaux, ces pigments sont digérés et transformés, puis se déposent dans les plumes au fur et à mesure de leur croissance et de leur renouvellement."
+  ],
+  "ex": "Si un zoo nourrit des flamants sans pigments caroténoïdes, leur plumage devient progressivement blanc à la mue suivante.",
+  "deep": "Les caroténoïdes sont les mêmes pigments qui donnent leur couleur aux carottes, aux tomates ou aux abricots, mais les flamants les métabolisent pour colorer leurs plumes et leur peau.",
+  "quiz": [
+   {
+    "q": "Quelle est l'origine principale de la couleur rose des flamants ?",
+    "o": [
+     "Un pigment produit par leur propre peau",
+     "Leur alimentation riche en caroténoïdes",
+     "Une réaction chimique au soleil"
+    ],
+    "a": 1,
+    "w": "Ce sont les pigments contenus dans leur nourriture (crevettes, algues) qui teintent leurs plumes en rose."
+   },
+   {
+    "q": "De quelle couleur sont les flamants à la naissance ?",
+    "o": [
+     "Rose vif",
+     "Gris ou blanc",
+     "Noir"
+    ],
+    "a": 1,
+    "w": "Les poussins naissent avec un duvet gris ou blanc et ne deviennent roses qu'en grandissant et en se nourrissant."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Flamant rose",
+    "https://www.universalis.fr"
+   ],
+   [
+    "Wikipédia — Flamant rose",
+    "https://fr.wikipedia.org/wiki/Flamant_rose"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "horoscope-magazine-marketing-ou-astres",
+  "cat": "astro",
+  "fmt": "vrai-faux",
+  "title": "L'horoscope de magazine est guidé par les astres",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "horoscope",
+   "astrologie",
+   "effet Forer",
+   "marketing",
+   "presse"
+  ],
+  "hook": "Comment un texte écrit pour des millions de personnes parvient-il à donner l'impression qu'il parle précisément de votre vie ?",
+  "core": [
+   "Les horoscopes généralistes de la presse sont rédigés à l'avance, souvent par des auteurs qui écrivent les douze signes en s'appuyant sur des thèmes universels.",
+   "Ils utilisent des tournures vagues et positives qui s'appliquent à un très grand nombre de lecteurs, un phénomène psychologique appelé l'effet Forer ou effet Barnum.",
+   "Sur le plan historique et culturel, l'astrologie est une tradition ancienne, mais les horoscopes grand public ont surtout été popularisés au XXe siècle par les médias de masse pour capter l'attention.",
+   "L'astrologie n'est pas validée scientifiquement et ces prévisions généralistes relèvent davantage du divertissement et du marketing que de l'observation rigoureuse des planètes."
+  ],
+  "ex": "Une phrase comme « Vous ferez bientôt une rencontre enrichissante, mais veillez à garder du temps pour vous » est assez large pour que chacun y trouve un écho personnel.",
+  "deep": "L'effet Barnum montre que l'être humain a tendance à accepter des descriptions de sa personnalité comme étant taillées sur mesure pour lui, pour peu qu'elles soient flatteuses et suffisamment générales.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Qu'est-ce que l'effet Forer (ou effet Barnum) dans le contexte des horoscopes ?",
+    "o": [
+     "Un calcul mathématique complexe basé sur la position exacte des planètes",
+     "La tendance à se reconnaître dans des descriptions de personnalité vagues et générales",
+     "Une méthode scientifique utilisée par les astronomes pour dater les astres"
+    ],
+    "a": 1,
+    "w": "L'effet Forer explique pourquoi des prédictions très générales semblent si personnelles et exactes à chaque lecteur."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Effet Forer",
+    "https://fr.wikipedia.org/wiki/Effet_Forer"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "origine-prenoms-mois-annee",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "D'où viennent les noms des mois de l'année ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "histoire",
+   "calendrier",
+   "Rome antique",
+   "mois",
+   "étymologie"
+  ],
+  "hook": "Te demandes-tu pourquoi septembre porte un nom qui ressemble au chiffre sept alors qu'il est le neuvième mois ? Tout vient du calendrier des Romains de l'Antiquité.",
+  "core": [
+   "À l'origine, le calendrier romain comptait dix mois et commençait en mars : les mois de septembre, octobre, novembre et décembre étaient donc respectivement les 7e, 8e, 9e et 10e mois de l'année.",
+   "Les Romains ont ensuite ajouté janvier (dédié à Janus, le dieu des commencements) et février pour couvrir toute l'année, décalant ainsi la numérotation sans changer les noms.",
+   "Plusieurs mois doivent leur nom à des dieux ou des mythologies, comme mars (le dieu de la guerre) ou mai (la déesse Maia).",
+   "Enfin, les mois de juillet et d'août ont été renommés en l'honneur des empereurs romains Jules César et Auguste."
+  ],
+  "ex": "Le mois de janvier vient de *Janus*, le dieu romain représenté avec deux visages : l'un tourné vers l'année passée, l'autre vers l'année qui commence.",
+  "deep": "Avant la réforme de Jules César en 45 avant notre ère, l'année romaine commençait en mars, ce qui explique aussi pourquoi les noms des mois comme septembre étaient exacts à cette époque.",
+  "quiz": [
+   {
+    "q": "Pourquoi septembre s'appelle-t-il ainsi alors qu'il est le neuvième mois ?",
+    "o": [
+     "C'était le septième mois du premier calendrier romain",
+     "Cela vient d'un mot latin signifiant \"moisson\"",
+     "C'est une erreur de traduction du Moyen Âge"
+    ],
+    "a": 0,
+    "w": "À l'origine, le calendrier romain commençait en mars et ne comptait que dix mois, plaçant septembre en septième position."
+   },
+   {
+    "q": "En l'honneur de quel empereur le mois d'août a-t-il été renommé ?",
+    "o": [
+     "Néron",
+     "Auguste",
+     "Augustin"
+    ],
+    "a": 1,
+    "w": "Le mois d'août doit son nom à l'empereur Auguste, tout comme juillet a été nommé d'après Jules César."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Calendrier romain",
+    "https://fr.wikipedia.org/wiki/Calendrier_romain"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "fonctionnement-soldes-prix-barres",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Comment fonctionnent les soldes et les prix barrés en magasin ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "soldes",
+   "prix barrés",
+   "consommation",
+   "réglementation",
+   "réduction"
+  ],
+  "hook": "En période de soldes ou de promotions, tu vois souvent des étiquettes avec un prix barré. Mais sur quelle base légale ce prix initial est-il calculé ?",
+  "core": [
+   "Pour afficher une réduction de prix en Europe, la loi impose au commerçant de se baser sur le prix le plus bas qu'il a pratiqué au cours des trente derniers jours.",
+   "Cette règle empêche les enseignes d'augmenter artificiellement les prix juste avant une période de soldes pour faire croire à une promotion spectaculaire.",
+   "Les soldes obéissent à un cadre strict : elles ont lieu lors de périodes de l'année bien définies (comme l'hiver et l'été) et autorisent la vente à perte pour écouler les stocks."
+  ],
+  "ex": "Si un manteau a coûté 100 €, puis a été brièvement affiché à 80 €, le commerçant ne peut pas barrer 150 € pour faire croire à une super-affaire : sa référence doit être au maximum de 80 €.",
+  "deep": "Cette obligation d'affichage est issue d'une directive européenne visant à renforcer la protection des consommateurs contre les fausses annonces de réduction, souvent constatées lors d'événements commerciaux comme le Black Friday.",
+  "quiz": [
+   {
+    "q": "Sur quelle référence un commerçant doit-il se baser pour afficher une réduction ?",
+    "o": [
+     "Le prix le plus haut affiché au cours de l'année",
+     "Le prix le plus bas pratiqué au cours des trente derniers jours",
+     "Le prix conseillé par le fabricant du produit"
+    ],
+    "a": 1,
+    "w": "La réglementation impose de se référer au prix le plus bas affiché durant le mois précédant la promotion."
+   },
+   {
+    "q": "Quelle est l'une des particularités des périodes de soldes officielles ?",
+    "o": [
+     "Elles permettent aux commerçants de vendre à perte",
+     "Elles durent obligatoirement six mois",
+     "Elles fixent un prix unique pour tous les magasins"
+    ],
+    "a": 0,
+    "w": "Contrairement aux promotions classiques, les soldes autorisent la revente de marchandises à un prix inférieur à leur coût d'achat pour vider les stocks."
+   }
+  ],
+  "src": [
+   [
+    "Service-Public.fr — Le site officiel de l'administration française",
+    "https://www.service-public.fr"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "comment-france-trace-frontieres",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Comment la France trace-t-elle ses frontières terrestres ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "frontières",
+   "géographie",
+   "traités",
+   "cours d'eau",
+   "France"
+  ],
+  "hook": "Les frontières de la France ne se sont pas dessinées par hasard. Entre traités historiques, sommets des montagnes et rivières, comment ces limites ont-elles été fixées avec nos voisins ?",
+  "core": [
+   "Les frontières terrestres de la France résultent de siècles de négociations, de traités internationaux et de guerres. Elles ont été stabilisées au fil du temps pour séparer clairement les souverainetés.",
+   "Dans les zones montagneuses, comme les Pyrénées ou les Alpes, la frontière suit souvent la ligne de partage des eaux, c'est-à-dire la ligne qui sépare deux bassins versants.",
+   "Pour les cours d'eau, comme le Rhin avec l'Allemagne, la frontière emprunte le plus souvent le milieu du chenal navigable ou le thalweg."
+  ],
+  "ex": "Dans les Pyrénées, la frontière franco-espagnole suit généralement la crête des montagnes, répartissant les eaux qui coulent vers la France d'un côté et vers l'Espagne de l'autre.",
+  "deep": "Certaines frontières réservent des curiosités géographiques, comme des enclaves et des exclaves, ou des conventions très anciennes encore en vigueur, à l'image du statut particulier de l'île des Faisans gérée conjointement par l'Espagne et la France.",
+  "quiz": [
+   {
+    "q": "Que suit souvent la frontière dans les zones de montagnes ?",
+    "o": [
+     "La route principale la plus haute",
+     "La ligne de partage des eaux",
+     "Le tracé des chemins de fer"
+    ],
+    "a": 1,
+    "w": "Dans les montagnes, la frontière suit le plus souvent la ligne de partage des eaux entre les différents versants."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Frontières de la France",
+    "https://fr.wikipedia.org/wiki/Fronti%C3%A8res_de_la_France"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "nez-qui-coule-froid",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi a-t-on le nez qui coule quand il fait froid ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "nez qui coule",
+   "froid",
+   "rhinorrhée",
+   "mucus",
+   "respiration"
+  ],
+  "hook": "Dès que les températures chutent, une gouttelette s'invite au bout de ton nez. Est-ce un signe de maladie ?",
+  "core": [
+   "Le nez a pour rôle principal de réchauffer et d'humidifier l'air que tu inspires avant qu'il n'arrive dans tes poumons.",
+   "Lorsque l'air froid et sec entre, les muqueuses nasales réagissent en produisant davantage de sécrétions pour humidifier cet air glacial.",
+   "Ce surplus de liquide s'accumule et finit par s'écouler, un phénomène totalement bénin appelé rhinorrhée réflexe."
+  ],
+  "ex": "Quand tu sors marcher en hiver sans écharpe, tu remarques rapidement que tu dois te moucher, alors même que tu n'as aucun autre symptôme de rhume.",
+  "deep": "En plus de produire plus de mucus, les vaisseaux sanguins à l'intérieur du nez se dilatent pour réchauffer l'air entrant, ce qui stimule encore davantage l'humidité locale.",
+  "quiz": [
+   {
+    "q": "Pourquoi le nez coule-t-il lorsqu'on respire de l'air très froid ?",
+    "o": [
+     "C'est obligatoirement le début d'une infection virale grave",
+     "Pour réchauffer et humidifier l'air glacial avant qu'il n'entre dans les poumons",
+     "Parce que le froid gèle directement les sinus"
+    ],
+    "a": 1,
+    "w": "Le nez produit un excès de mucus pour protéger les voies respiratoires en humidifiant et réchauffant l'air froid."
+   }
+  ],
+  "src": [
+   [
+    "Manuel MSD — The Trusted Provider of Medical Information since 1899",
+    "https://www.msdmanuals.com/"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "origine-expression-chapeau",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "D'où vient la coutume de dire « Chapeau ! » pour féliciter quelqu'un ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "expression",
+   "chapeau",
+   "politesse",
+   "histoire",
+   "salut"
+  ],
+  "hook": "Sais-tu pourquoi s'exclamer « Chapeau ! » signifie que l'on adresse ses félicitations à quelqu'un ?",
+  "core": [
+   "Cette expression trouve son origine dans l'ancienne étiquette vestimentaire où l'on saluait une personne en soulevant ou en retirant son chapeau.",
+   "Soulever son couvre-chef était une marque de respect, de déférence ou d'admiration envers autrui.",
+   "Au fil du temps, le geste physique a disparu du langage courant, mais le mot est resté pour saluer une belle action ou une réussite."
+  ],
+  "ex": "Lorsqu'un artiste réalisait une performance remarquable dans la rue, les spectateurs ôtaient respectueusement leur chapeau pour exprimer leur admiration.",
+  "deep": "Dans le milieu du spectacle et du cirque au XIXe siècle, le geste s'est codifié. Saluer le public ou un pair en inclinant ou en soulevant son chapeau marquait la reconnaissance du talent d'autrui, ancrant définitivement le terme dans le vocabulaire de la louange.",
+  "quiz": [
+   {
+    "q": "À quoi faisait référence à l'origine le geste de toucher ou d'enlever son chapeau ?",
+    "o": [
+     "À un signe de protestation",
+     "À une marque de respect et de salut",
+     "À une obligation religieuse stricte"
+    ],
+    "a": 1,
+    "w": "Soulever son chapeau était une marque de politesse et de respect envers quelqu'un."
+   },
+   {
+    "q": "Comment le geste s'est-il transformé dans notre langue ?",
+    "o": [
+     "Le mot est devenu une insulte",
+     "Le geste a disparu mais l'exclamation est restée pour féliciter",
+     "On jette désormais son chapeau en l'air obligatoirement"
+    ],
+    "a": 1,
+    "w": "Le geste physique s'est raréfié, mais l'interjection « Chapeau ! » a perduré pour saluer une réussite."
+   }
+  ],
+  "src": [
+   [
+    "Trésor de la Langue Française informatisé — Chapeau",
+    "https://www.cnrtl.fr/definition/chapeau"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "allegorie-de-la-caverne-platon",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Qu'est-ce que l'allégorie de la caverne de Platon ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Platon",
+   "philosophie",
+   "vérité",
+   "connaissance",
+   "mythe"
+  ],
+  "hook": "Et si ce que nous croyions être la réalité n'était que le reflet trompeur d'un monde bien plus vaste ?",
+  "core": [
+   "Dans cette célèbre métaphore de la République, Platon imagine des prisonniers enchaînés au fond d'une caverne sombre, le dos tourné à l'entrée.",
+   "Derrière eux, un feu projette des ombres sur le mur qu'ils regardent, ombres qu'ils prennent pour la seule et unique réalité.",
+   "Si l'un d'eux parvient à s'échapper et à sortir à la lumière du soleil, il découvre peu à peu le monde véritable, bien que cette transition soit douloureuse pour ses yeux habitués à l'obscurité."
+  ],
+  "ex": "Regarder une vidéo sur un écran ou lire des rumeurs sur Internet sans chercher à vérifier les faits s'apparente, selon la métaphore, à contempler les ombres au fond de la caverne.",
+  "deep": "Pour Platon, cette allégorie illustre le parcours de l'esprit : passer de l'ignorance et des illusions (les ombres) à la connaissance philosophique et à la vérité (le soleil). Le philosophe a le devoir de redescendre dans la caverne pour guider ses semblables, même si ces derniers se moquent de lui ou le croient fou.",
+  "quiz": [
+   {
+    "q": "Que représentent les ombres dans l'allégorie de la caverne ?",
+    "o": [
+     "La vérité absolue",
+     "Les illusions et la réalité trompeuse perçue par nos sens",
+     "Le savoir scientifique validé"
+    ],
+    "a": 1,
+    "w": "Pour Platon, les ombres symbolisent les apparences trompeuses et l'ignorance dans lesquelles vivent les hommes."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Stanford de Philosophie — Platon",
+    "https://plato.stanford.edu/"
+   ]
+  ],
+  "created": "2026-12-22"
+ },
+ {
+  "id": "pourquoi-avons-nous-un-accent-langue-etrangere",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous un accent en parlant une langue étrangère ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "accent étranger",
+   "phonétique",
+   "cerveau",
+   "langue maternelle",
+   "perception des sons"
+  ],
+  "hook": "Tu as beau maîtriser le vocabulaire et la grammaire d'une nouvelle langue, pourquoi ton accent natal persiste-t-il ?",
+  "core": [
+   "Dès les premiers mois de sa vie, le cerveau d'un nourrisson s'habitue spécifiquement aux sons de sa langue maternelle et filtre les autres.",
+   "Ce phénomène d'adaptation rend progressivement le cerveau sourd aux nuances phonétiques qui n'existent pas dans la langue d'origine.",
+   "Lorsque nous apprenons une langue étrangère à l'âge adulte, nous avons tendance à remplacer les nouveaux sons par les sons les plus proches que nous connaissons déjà.",
+   "Les muscles de notre bouche et de notre larynx prennent aussi de l'habitude et se positionnent machinalement selon les réflexes de notre langue principale."
+  ],
+  "ex": "Un francophone aura souvent du mal à prononcer le « th » anglais et le remplacera par un « z » ou un « s », car ces sons n'existent pas en français.",
+  "deep": "Si perdre complètement son accent à l'âge adulte est rare, la plasticité cérébrale permet tout de même d'améliorer grandement sa prononciation grâce à un entraînement régulier de l'oreille et des muscles buccaux.",
+  "quiz": [
+   {
+    "q": "À quel moment le cerveau commence-t-il à s'adapter spécifiquement aux sons de sa langue maternelle ?",
+    "o": [
+     "Dès les premiers mois de la vie",
+     "À l'entrée à l'école primaire",
+     "Uniquement à l'âge adulte"
+    ],
+    "a": 0,
+    "w": "Dès le plus jeune âge, les nourrissons filtrent les sons pour se spécialiser dans leur langue maternelle."
+   },
+   {
+    "q": "Pourquoi avons-nous tendance à mal prononcer certains sons étrangers ?",
+    "o": [
+     "Parce que notre cerveau les remplace par les sons proches de notre langue maternelle",
+     "Parce que nos oreilles perdent définitivement toute audition",
+     "Parce que les langues étrangères n'ont pas de règles phonétiques"
+    ],
+    "a": 0,
+    "w": "Le cerveau utilise ses repères familiers pour interpréter et reproduire les nouveaux sons qu'il entend."
+   }
+  ],
+  "src": [
+   [
+    "Speech perception – Wikipedia",
+    "https://en.wikipedia.org/wiki/Speech_perception"
+   ],
+   [
+    "Foreign accent – Wikipedia",
+    "https://en.wikipedia.org/wiki/Foreign_accent"
+   ]
+  ],
+  "created": "2026-12-22"
+ }
+]

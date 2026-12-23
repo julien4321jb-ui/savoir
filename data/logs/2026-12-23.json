@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-23",
+ "runs": [
+  {
+   "date": "2026-12-23",
+   "started": "2026-12-23T07:59:49.653Z",
+   "finished": "2026-12-23T08:12:30.741Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 13,
+   "rejected": 3,
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : Expected double-quoted property name in JSON at position 273 (line 7 column 7) — nouvel essai.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Chlorophylle",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Feuilles_d%27automne",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "pourquoi-feuilles-automne"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment fonctionne la reconnaissance faciale de ton smartphone ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://support.apple.com/fr-fr/HT208108",
+       "ok": true
+      },
+      {
+       "url": "https://www.cnil.fr/fr/la-biometrie",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "reconnaissance-faciale-smartphone"
+    },
+    {
+     "cat": "maths",
+     "title": "Comment envoyer un secret sans partager de mot de passe",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "cryptographie-asymetrique-nombres-premiers"
+    },
+    {
+     "cat": "geo",
+     "title": "Le financement de l'ONU : qui paie et qui décide ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Le financement de l'ONU : qui paie et qui décide ? »"
+    },
+    {
+     "cat": "geo",
+     "title": "Les eaux internationales : à qui appartiennent les océans ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Les eaux internationales : à qui appartiennent les océans ? »"
+    },
+    {
+     "cat": "geo",
+     "title": "L'espace : le nouveau Far West géopolitique ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.unoosa.org/oosa/fr/ourwork/spacelaw/treaties/outerspacetreaty.html",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_l%27espace",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "espace-extra-atmospherique-geopolitique"
+    },
+    {
+     "cat": "nature",
+     "title": "Les animaux perçoivent-ils le temps qui passe ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.nationalgeographic.fr",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Rythme_circadien",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le fait que les geais bleus ou les rats possèdent une \"mémoire épisodique\" est encore débattu dans la communauté scientifique ; il faut le présenter comme une mémoire \"épisodique‑like\" ou indiquer le débat.",
+       "Aucune source précise ne soutient l'affirmation sur la mémoire épisodique des animaux ; la référence à la page d'accueil de National Geographic n'est pas suffisante.",
+       "Le texte ne signale pas le caractère controversé du concept de mémoire épisodique chez les animaux, ce qui contrevient à la règle d'objectivité."
+      ]
+     },
+     "corrected": true,
+     "id": "animaux-perception-temps",
+     "minorLeft": true
+    },
+    {
+     "cat": "astro",
+     "title": "L'astrologie est une science exacte",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Astrologie",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "lastrologie-est-elle-une-science"
+    },
+    {
+     "cat": "histoire",
+     "title": "Comment les Romains mesuraient-ils le temps sans montre ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Heure",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "comment-les-romains-mesuraient-ils-le-temps"
+    },
+    {
+     "cat": "economie",
+     "title": "Comment fixe-t-on le prix d'un médicament en France ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://sante.gouv.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "prix-medicament-france-remboursement"
+    },
+    {
+     "cat": "geographie",
+     "title": "Pourquoi le Chili a-t-il cette forme de ruban ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/chili/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-le-chili-est-un-ruban"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi les oignons nous font-ils pleurer ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Pourquoi couper des oignons fait-il pleurer ? »"
+    },
+    {
+     "cat": "sante",
+     "title": "Il faut vraiment dormir 8 heures par nuit",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.sleepfoundation.org/how-sleep-works/how-much-sleep-do-we-really-need",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "sommeil-8-heures-par-nuit"
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi l'ordre des noms sur les affiches de cinéma est-il parfois inversé par rapport aux visages ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.cnc.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "ordre-noms-affiches-cinema"
+    },
+    {
+     "cat": "philo",
+     "title": "Le bonheur dépend-il uniquement de nous ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "le-bonheur-depend-il-uniquement-de-nous"
+    },
+    {
+     "cat": "langues",
+     "title": "Pain au chocolat ou chocolatine : d'où vient ce débat ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.cnrtl.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le texte affirme que le terme « chocolatine » est utilisé au Québec, ce qui n’est pas confirmé par les sources lexicales ; le Québec utilise généralement « pain au chocolat ».",
+       "L’explication de l’origine du mot « chocolatine » présente une seule hypothèse (« chocolate in ») sans indiquer qu’il s’agit d’un débat entre plusieurs hypothèses linguistiques. Le format « faits‑positions‑débat » devrait être utilisé pour un sujet où l’origine est contestée."
+      ]
+     },
+     "corrected": true,
+     "id": "pain-au-chocolat-ou-chocolatine",
+     "minorLeft": true
+    }
+   ],
+   "calls": 66,
+   "failedCalls": 14
+  }
+ ]
+}

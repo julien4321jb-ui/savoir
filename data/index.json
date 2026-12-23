@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-22-90",
+ "rev": "2026-12-23-103",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -32,6 +32,10 @@
   {
    "f": "2026-12-22.json",
    "n": 12
+  },
+  {
+   "f": "2026-12-23.json",
+   "n": 13
   }
  ],
  "cards": [
@@ -754,6 +758,110 @@
    "title": "Pourquoi avons-nous un accent en parlant une langue étrangère ?",
    "created": "2026-12-22",
    "file": "2026-12-22.json"
+  },
+  {
+   "id": "pourquoi-feuilles-automne",
+   "cat": "science",
+   "fmt": "lecon",
+   "title": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "reconnaissance-faciale-smartphone",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment fonctionne la reconnaissance faciale de ton smartphone ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "cryptographie-asymetrique-nombres-premiers",
+   "cat": "maths",
+   "fmt": "lecon",
+   "title": "Comment envoyer un secret sans partager de mot de passe",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "espace-extra-atmospherique-geopolitique",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "L'espace : le nouveau Far West géopolitique ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "animaux-perception-temps",
+   "cat": "nature",
+   "fmt": "lecon",
+   "title": "Les animaux perçoivent-ils le temps qui passe ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "lastrologie-est-elle-une-science",
+   "cat": "astro",
+   "fmt": "vrai-faux",
+   "title": "L'astrologie est une science exacte",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "comment-les-romains-mesuraient-ils-le-temps",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "Comment les Romains mesuraient-ils le temps sans montre ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "prix-medicament-france-remboursement",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Comment fixe-t-on le prix d'un médicament en France ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "pourquoi-le-chili-est-un-ruban",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Pourquoi le Chili a-t-il cette forme de ruban ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "sommeil-8-heures-par-nuit",
+   "cat": "sante",
+   "fmt": "vrai-faux",
+   "title": "Il faut vraiment dormir 8 heures par nuit",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "ordre-noms-affiches-cinema",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi l'ordre des noms sur les affiches de cinéma est-il parfois inversé par rapport aux visages ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "le-bonheur-depend-il-uniquement-de-nous",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Le bonheur dépend-il uniquement de nous ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
+  },
+  {
+   "id": "pain-au-chocolat-ou-chocolatine",
+   "cat": "langues",
+   "fmt": "comparaison",
+   "title": "Pain au chocolat ou chocolatine : d'où vient ce débat ?",
+   "created": "2026-12-23",
+   "file": "2026-12-23.json"
   }
  ]
 }

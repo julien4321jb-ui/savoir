@@ -1,0 +1,640 @@
+[
+ {
+  "id": "pourquoi-feuilles-automne",
+  "cat": "science",
+  "fmt": "lecon",
+  "title": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "automne",
+   "feuilles",
+   "chlorophylle",
+   "caroténoïdes",
+   "pigments"
+  ],
+  "hook": "Le vert éclatant de l'été cède la place à des teintes flamboyantes de jaune et de rouge. Mais que se cache-t-il vraiment dans les arbres ?",
+  "core": [
+   "Pendant le printemps et l'été, les feuilles produisent de la chlorophylle en grande quantité pour capturer la lumière du Soleil, ce qui masque les autres pigments.",
+   "À l'approche de l'automne, les jours raccourcissent et les températures baissent. L'arbre arrête de produire de la chlorophylle et commence à la dégrader.",
+   "La disparition du pigment vert révèle enfin les autres pigments déjà présents dans la feuille mais invisibles jusque-là : les caroténoïdes (jaune, orange) et les xanthophylles.",
+   "Certains arbres synthétisent en plus de nouveaux pigments, les anthocyanes, qui donnent les teintes rouges et pourpres."
+  ],
+  "ex": "Un érable rouge ou un bouleau jaune affichent ces couleurs d'automne car leurs feuilles cessent progressivement de produire de la chlorophylle, ce qui laisse apparaître les pigments déjà présents.",
+  "deep": "Ce mécanisme est une stratégie de survie. Avant de faire tomber ses feuilles pour l'hiver, l'arbre récupère un maximum de nutriments précieux comme l'azote et le magnésium.",
+  "quiz": [
+   {
+    "q": "Pourquoi les feuilles sont-elles vertes en été ?",
+    "o": [
+     "À cause de la chlorophylle qui masque les autres pigments",
+     "Parce qu'elles absorbent uniquement la lumière verte",
+     "En raison de la baisse des températures"
+    ],
+    "a": 0,
+    "w": "La chlorophylle est tellement abondante qu'elle cache les autres couleurs."
+   },
+   {
+    "q": "Que fait l'arbre des nutriments avant de perdre ses feuilles ?",
+    "o": [
+     "Il les rejette dans le sol",
+     "Il les récupère pour l'hiver",
+     "Il les transforme en eau"
+    ],
+    "a": 1,
+    "w": "L'arbre recycle ses nutriments essentiels avant de laisser tomber le feuillage."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Chlorophylle",
+    "https://fr.wikipedia.org/wiki/Chlorophylle"
+   ],
+   [
+    "Wikipédia — Feuilles d'automne",
+    "https://fr.wikipedia.org/wiki/Feuilles_d%27automne"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "reconnaissance-faciale-smartphone",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment fonctionne la reconnaissance faciale de ton smartphone ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "reconnaissance faciale",
+   "capteur infrarouge",
+   "biométrie",
+   "sécurité"
+  ],
+  "hook": "Il suffit d'un regard pour déverrouiller ton téléphone, mais comment une simple caméra parvient-elle à reconnaître ton visage à coup sûr ?",
+  "core": [
+   "Un projecteur projette environ 30 000 points invisibles en infrarouge sur ton visage pour cartographier ses moindres reliefs.",
+   "Une caméra infrarouge lit cette grille déformée et crée un modèle 3D du visage, appelé carte de profondeur, unique à chaque personne.",
+   "Un processeur sécurisé convertit cette carte en une suite de chiffres, appelée empreinte numérique, et la compare à celle enregistrée lors de ta configuration."
+  ],
+  "ex": "Même dans le noir complet, le projecteur infrarouge éclaire ton visage avec une lumière invisible à l'œil nu, ce qui permet au système de fonctionner la nuit.",
+  "deep": "Contrairement aux photos en 2D des réseaux sociaux qui peuvent parfois être trompées par une image, la technologie 3D infrarouge mesure la profondeur et nécessite de vrais volumes, ce qui rend le système beaucoup plus difficile à duper avec une simple photo de toi.",
+  "quiz": [
+   {
+    "q": "Comment le projecteur éclaire-t-il ton visage pour analyser ses reliefs ?",
+    "o": [
+     "Avec un flash lumineux très puissant",
+     "Avec une lumière infrarouge invisible",
+     "Il utilise l'écran comme une lampe torche"
+    ],
+    "a": 1,
+    "w": "Le capteur infrarouge émet une lumière non visible par l'œil humain pour analyser les reliefs du visage même dans le noir."
+   }
+  ],
+  "src": [
+   [
+    "Apple — À propos de la technologie avancée Face ID - Assistance Apple (FR)",
+    "https://support.apple.com/fr-fr/HT208108"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "cryptographie-asymetrique-nombres-premiers",
+  "cat": "maths",
+  "fmt": "lecon",
+  "title": "Comment envoyer un secret sans partager de mot de passe",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "maths",
+   "cryptographie",
+   "chiffrement",
+   "nombres premiers",
+   "securite"
+  ],
+  "hook": "Comment deux inconnus peuvent-ils s'échanger des messages ultra-secrets sur Internet sans jamais s'être transmis de mot de passe au préalable ?",
+  "core": [
+   "La cryptographie asymétrique utilise une paire de clés mathématiques : une clé publique pour verrouiller le message, et une clé privée pour le déverrouiller.",
+   "Tout le monde peut utiliser ta clé publique pour t'écrire, mais toi seul possèdes la clé privée capable de lire le message.",
+   "Ce système repose sur des opérations mathématiques faciles dans un sens, mais quasi impossibles à inverser, comme multiplier deux immenses nombres premiers entre eux."
+  ],
+  "ex": "C'est comme un cadenas ouvert que tu laisses à disposition de tous : n'importe qui peut y glisser un message et refermer l'anse, mais une fois fermé, seule ta clé personnelle permet de l'ouvrir.",
+  "deep": "Retrouver les deux nombres premiers originaux à partir du grand nombre obtenu par leur multiplication demande un temps de calcul astronomique, même pour les ordinateurs les plus puissants actuels.",
+  "quiz": [
+   {
+    "q": "À quoi sert la clé publique en cryptographie asymétrique ?",
+    "o": [
+     "À déchiffrer le message reçu",
+     "À chiffrer le message à envoyer",
+     "À signer l'identité du serveur"
+    ],
+    "a": 1,
+    "w": "La clé publique sert à verrouiller (chiffrer) le message, tandis que la clé privée sert à le lire (déchiffrer)."
+   }
+  ],
+  "src": [
+   [
+    "Cryptographie asymétrique — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "espace-extra-atmospherique-geopolitique",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "L'espace : le nouveau Far West géopolitique ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "espace",
+   "traité de l'espace",
+   "orbites",
+   "lune",
+   "ressources spatiales"
+  ],
+  "hook": "Alors que la présence humaine et industrielle s'accélère en orbite et sur la Lune, les règles qui régissent l'espace sont-elles adaptées à cette nouvelle ruée ?",
+  "facts": [
+   "Le Traité de l'espace de 1967 (fondement du droit international spatial) interdit aux nations de s'approprier des corps célestes et stipule que l'espace est la province de l'humanité tout entière.",
+   "Le même traité interdit l'installation d'armes de destruction massive en orbite ou sur la Lune, mais reste flou sur les armes conventionnelles.",
+   "La multiplication des satellites de télécommunication et des débris spatiaux pose un problème aigu d'engorgement des orbites basses."
+  ],
+  "who": [
+   [
+    "Les puissances spatiales traditionnelles (États-Unis, Russie)",
+    "Elles cherchent à sécuriser des zones stratégiques (notamment le pôle Sud de la Lune pour l'eau glacée) et développent des partenariats (comme les Accords Artemis menés par Washington)."
+   ],
+   [
+    "Les puissances émergentes (Chine, Inde)",
+    "Elles affirment leur autonomie technologique et scientifique avec leurs propres stations spatiales et programmes d'exploration lunaire, contestant le monopole normatif occidental."
+   ],
+   [
+    "Les acteurs privés (entreprises spatiales)",
+    "Ils poussent à la création de cadres juridiques nationaux permettant l'exploitation commerciale des ressources spatiales (astéroïdes, régolithe lunaire)."
+   ]
+  ],
+  "debate": [
+   "L'interdiction d'appropriation nationale s'applique-t-elle à l'exploitation commerciale et à l'extraction de ressources par des entreprises privées ?",
+   "Comment prévenir les risques de collision et la prolifération des débris spatiaux sans un organisme mondial doté de pouvoirs contraignants ?",
+   "La militarisation croissante de l'espace (guerre électronique, anti-satellites) rend-elle obsolète le traité de démilitarisation de 1967 ?"
+  ],
+  "quiz": [
+   {
+    "q": "Que dit le Traité de l'espace de 1967 concernant l'appropriation des corps célestes ?",
+    "o": [
+     "Il permet au premier pays qui s'y pose de s'approprier le territoire.",
+     "Il interdit à toute nation de revendiquer la souveraineté sur la Lune ou les astéroïdes.",
+     "Il donne le monopole exclusif des planètes aux entreprises privées."
+    ],
+    "a": 1,
+    "w": "Le traité stipule que l'espace et les corps célestes ne peuvent faire l'objet d'une appropriation nationale."
+   }
+  ],
+  "src": [
+   [
+    "Bureau des affaires spatiales des Nations unies (UNOOSA)",
+    "https://www.unoosa.org/oosa/fr/ourwork/spacelaw/treaties/outerspacetreaty.html"
+   ],
+   [
+    "Wikipédia - Traité de l'espace",
+    "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_l%27espace"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "animaux-perception-temps",
+  "cat": "nature",
+  "fmt": "lecon",
+  "title": "Les animaux perçoivent-ils le temps qui passe ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "temps",
+   "animaux",
+   "perception",
+   "rythme",
+   "instinct"
+  ],
+  "hook": "Ton chat semble savoir exactement quand arrive l'heure de sa pâtée. Les animaux ont-ils la même horloge que nous ?",
+  "core": [
+   "Les animaux ne lisent pas l'heure sur une montre, mais ils possèdent des rythmes biologiques internes très précis, appelés rythmes circadiens.",
+   "Leur corps réagit aux variations de lumière, à la température et à des signaux internes pour s'adapter au cycle du jour et de la nuit.",
+   "Certaines espèces, comme les geais bleus ou les rats, ont démontré une mémoire dite épisodique, leur permettant de se souvenir d'événements passés pour anticiper l'avenir."
+  ],
+  "ex": "Les chiens sont capables de mesurer l'absence de leur propriétaire : des études montrent qu'ils réagissent différemment selon qu'ils sont seuls depuis une heure ou depuis cinq heures.",
+  "deep": "La perception du temps varie beaucoup selon la taille et le métabolisme : les petites espèces, comme les mouches, ont une résolution temporelle très élevée ; elles perçoivent les changements visuels plus rapidement, ce qui leur donne l'impression de « voir le monde au ralenti » et facilite l'évitement d'une tapette à mouches.",
+  "quiz": [
+   {
+    "q": "Comment les animaux se repèrent-ils principalement au fil des heures ?",
+    "o": [
+     "Grâce à des rythmes biologiques internes",
+     "En écoutant les clochers des villages",
+     "En regardant la position des étoiles en plein jour"
+    ],
+    "a": 0,
+    "w": "Leurs rythmes internes et les signaux lumineux les aident à se repérer dans le cycle de la journée."
+   },
+   {
+    "q": "Est-ce que tous les animaux perçoivent le temps à la même vitesse ?",
+    "o": [
+     "Oui, le temps s'écoule de façon identique pour tous",
+     "Non, la taille et le métabolisme influencent la perception du temps",
+     "Seuls les mammifères ont une notion du temps"
+    ],
+    "a": 1,
+    "w": "Le métabolisme et la taille jouent un grand rôle : un petit animal aux mouvements rapides traite les informations visuelles plus vite qu'un grand animal."
+   }
+  ],
+  "src": [
+   [
+    "National Geographic — Les animaux et la perception du temps",
+    "https://www.nationalgeographic.fr"
+   ],
+   [
+    "Wikipédia — Rythme circadien",
+    "https://fr.wikipedia.org/wiki/Rythme_circadien"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "lastrologie-est-elle-une-science",
+  "cat": "astro",
+  "fmt": "vrai-faux",
+  "title": "L'astrologie est une science exacte",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "astrologie",
+   "science",
+   "pseudo-science",
+   "astronomie",
+   "histoire"
+  ],
+  "hook": "Puisque l'astrologie utilise les mouvements des planètes et des étoiles pour établir ses cartes, mérite-t-elle le titre de science ?",
+  "core": [
+   "Historiquement, l'observation du ciel et des astres a longtemps mélangé ce que nous appelons aujourd'hui l'astronomie (la science) et l'astrologie (la croyance).",
+   "La communauté scientifique qualifie l'astrologie de pseudo-science car ses affirmations ne reposent pas sur la méthode scientifique, qui exige des tests, des preuves et la possibilité d'être réfutée.",
+   "Aucune étude rigoureuse n'a jamais pu démontrer statistiquement que la position des planètes à la naissance influence la personnalité ou l'avenir d'un individu.",
+   "L'astrologie relève donc d'une tradition culturelle, philosophique et symbolique, et non d'une démarche scientifique."
+  ],
+  "ex": "Deux personnes nées au même endroit et à la même minute peuvent avoir des destins radicalement différents, ce qui contredit l'idée d'une influence prévisible et systématique des astres.",
+  "deep": "La méthode scientifique repose sur la falsifiabilité, c'est-à-dire la capacité à tester une hypothèse et à prouver qu'elle est fausse. Les prédictions astrologiques sont souvent formulées de manière si générale qu'elles ne peuvent jamais être invalidées.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi l'astrologie n'est-elle pas considérée comme une science ?",
+    "o": [
+     "Parce qu'elle utilise des télescopes trop anciens",
+     "Parce que ses prédictions ne sont pas testables et validées par la méthode scientifique",
+     "Parce que les astronomes ont interdit d'observer les planètes"
+    ],
+    "a": 1,
+    "w": "L'astrologie est une tradition culturelle, mais elle ne respecte pas les critères de la démarche scientifique."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Épistémologie de l'astrologie",
+    "https://fr.wikipedia.org/wiki/Astrologie"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "comment-les-romains-mesuraient-ils-le-temps",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "Comment les Romains mesuraient-ils le temps sans montre ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Rome antique",
+   "temps",
+   "cadran solaire",
+   "clepsydre",
+   "histoire"
+  ],
+  "hook": "Pas de smartwatches ni de réveils à l'époque de la Rome antique ! Comment les Romains savaient-ils quelle heure il était au quotidien ?",
+  "core": [
+   "Les Romains utilisaient principalement le cadran solaire pour suivre la course du soleil pendant la journée.",
+   "Pour mesurer le temps la nuit ou à l'intérieur, ils se tournaient vers la clepsydre, une horloge à eau dont le principe reposait sur un écoulement régulier.",
+   "Tout comme les Égyptiens, ils divisaient le jour et la nuit en 12 heures chacun, ce qui signifiait que la durée d'une heure variait selon les saisons.",
+   "La vie publique était rythmée par ces mesures rudimentaires, signalées par les magistrats ou les cloches des bains publics."
+  ],
+  "ex": "En plein hiver, une heure romaine mesurait moins de 60 minutes actuelles, alors qu'elle pouvait en dépasser 70 en été, car la durée totale de clarté changeait.",
+  "deep": "Le premier cadran solaire public connu à Rome fut offert vers 150 av. J.-C. par le roi d'Attale de Pergame et installé dans le Forum. Conçu pour la latitude de la Grèce, il nécessita ensuite un ajustement pour la latitude romaine afin d'afficher l'heure avec plus de précision.",
+  "quiz": [
+   {
+    "q": "Quel instrument les Romains utilisaient-ils pour mesurer le temps la nuit ?",
+    "o": [
+     "Un cadran solaire",
+     "Une clepsydre",
+     "Un sablier géant"
+    ],
+    "a": 1,
+    "w": "La clepsydre, ou horloge à eau, fonctionnait sans soleil et permettait de mesurer le temps la nuit."
+   },
+   {
+    "q": "Quelle était la particularité des heures romaines par rapport aux nôtres ?",
+    "o": [
+     "Elles duraient toujours exactement 60 minutes",
+     "Elles changeaient de durée selon les saisons",
+     "Elles commençaient toutes à minuit"
+    ],
+    "a": 1,
+    "w": "Le jour et la nuit étaient chacun divisés en 12 parts égales, ce qui faisait varier la longueur d'une heure selon l'époque de l'année."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Heure",
+    "https://fr.wikipedia.org/wiki/Heure"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "prix-medicament-france-remboursement",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Comment fixe-t-on le prix d'un médicament en France ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "médicament",
+   "santé",
+   "prix",
+   "remboursement",
+   "sécurité sociale"
+  ],
+  "hook": "Quand tu achètes un médicament sur ordonnance, son prix n'est pas fixé librement par le laboratoire qui l'a fabriqué. Alors, comment est-il déterminé ?",
+  "core": [
+   "En France, le prix des médicaments remboursables est le fruit d'une négociation officielle entre le laboratoire pharmaceutique et le Comité économique des produits de santé (CEPS).",
+   "Cette discussion prend en compte l'amélioration du service médical rendu (ASMR) apportée par le nouveau produit par rapport aux traitements existants.",
+   "La Commission de la transparence évalue d'abord l'efficacité du médicament, ce qui sert de base pour définir son taux et son prix de remboursement."
+  ],
+  "ex": "Si un laboratoire invente un traitement révolutionnaire qui guérit une maladie rare sans alternative, son prix sera négocié à un niveau élevé en raison de son fort apport thérapeutique.",
+  "deep": "Le CEPS veille aussi à la maîtrise des dépenses de l'Assurance maladie et peut comparer les prix pratiqués dans d'autres grands pays européens avant de valider le tarif final.",
+  "quiz": [
+   {
+    "q": "Quel organisme négocie le prix des médicaments remboursables en France ?",
+    "o": [
+     "Le Comité économique des produits de santé (CEPS)",
+     "Le ministère de l'Intérieur",
+     "L'Ordre des pharmaciens directement"
+    ],
+    "a": 0,
+    "w": "C'est le CEPS qui discute et fixe les tarifs avec les laboratoires pharmaceutiques."
+   },
+   {
+    "q": "Sur quoi se base principalement la négociation du prix ?",
+    "o": [
+     "Le coût de fabrication uniquement",
+     "L'apport thérapeutique du médicament pour les patients",
+     "La popularité de la marque du laboratoire"
+    ],
+    "a": 1,
+    "w": "L'évaluation de l'efficacité et du progrès apporté par rapport aux traitements existants est centrale."
+   }
+  ],
+  "src": [
+   [
+    "Ministère des Solidarités et de la Santé — Fixation du prix des médicaments",
+    "https://sante.gouv.fr/"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "pourquoi-le-chili-est-un-ruban",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Pourquoi le Chili a-t-il cette forme de ruban ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Chili",
+   "Andes",
+   "Pacifique",
+   "géographie",
+   "Amérique du Sud"
+  ],
+  "hook": "Sur une carte d'Amérique du Sud, le Chili ressemble à une longue bande étroite, étirée sur plus de 4 000 kilomètres du nord au sud, mais large d'à peine 180 kilomètres en moyenne.",
+  "core": [
+   "Cette forme si particulière s'explique d'abord par la nature : le pays est coincé entre la puissante chaîne de montagnes des Andes à l'est et l'océan Pacifique à l'ouest.",
+   "Historiquement, le territoire s'est étendu le long de cet axe naturel, limité par ces deux frontières infranchissables ou maritimes.",
+   "Au XIXe siècle, à la suite de guerres et de traités avec ses voisins (notamment la guerre du Pacifique contre le Pérou et la Bolivie), le Chili a conquis des terres supplémentaires au nord et au sud, accentuant encore cet étirement."
+  ],
+  "ex": "Si le Chili était superposé à l'Europe, il s'étendrait de la Norvège jusqu'au milieu du Sahara, tout en restant très étroit d'est en ouest.",
+  "deep": "Cette configuration crée des climats extrêmement variés du nord au sud, allant du désert le plus aride du monde (l'Atacama) jusqu'aux fjords glacés et aux glaciers de la Patagonie.",
+  "quiz": [
+   {
+    "q": "Quels sont les deux grands obstacles naturels qui encadrent le Chili ?",
+    "o": [
+     "L'océan Atlantique et la forêt amazonienne",
+     "La cordillère des Andes et l'océan Pacifique",
+     "Le désert du Sahara et la mer Méditerranée"
+    ],
+    "a": 1,
+    "w": "Le Chili est pris en étau entre la haute barrière des Andes à l'est et les immensités du Pacifique à l'ouest."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Chili",
+    "https://www.universalis.fr/encyclopedie/chili/"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "sommeil-8-heures-par-nuit",
+  "cat": "sante",
+  "fmt": "vrai-faux",
+  "title": "Il faut vraiment dormir 8 heures par nuit",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "sommeil",
+   "durée",
+   "santé",
+   "besoins",
+   "fatigue"
+  ],
+  "hook": "La règle des 8 heures est ancrée dans les esprits, mais est-elle valable pour tout le monde ?",
+  "core": [
+   "Les besoins en sommeil varient fortement d'une personne à l'autre selon la génétique, l'âge et le mode de vie.",
+   "Si la moyenne se situe souvent entre 7 et 9 heures pour un adulte, certains ont besoin de moins de 6 heures tandis que d'autres nécessitent 10 heures pour être en forme."
+  ],
+  "ex": "Un adolescent a physiologiquement besoin d'environ 9 à 10 heures de sommeil par nuit, alors qu'un adulte âgé s'en sort souvent très bien avec 7 heures.",
+  "deep": "Le chiffre de 8 heures est une moyenne statistique indicative, et non une obligation biologique universelle. Le meilleur indicateur reste la sensation de repos au réveil et l'absence de somnolence dans la journée.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Le besoin de 8 heures de sommeil par nuit est-il une obligation universelle ?",
+    "o": [
+     "Oui, pour tous les adultes",
+     "Non, c'est une moyenne et les besoins varient selon chacun",
+     "Non, il faut toujours dormir plus de 10 heures"
+    ],
+    "a": 1,
+    "w": "Les besoins en sommeil sont individuels et dépendent de nombreux facteurs comme l'âge et la génétique."
+   }
+  ],
+  "src": [
+   [
+    "National Sleep Foundation — How Much Sleep Do We Really Need?",
+    "https://www.sleepfoundation.org/how-sleep-works/how-much-sleep-do-we-really-need"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "ordre-noms-affiches-cinema",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi l'ordre des noms sur les affiches de cinéma est-il parfois inversé par rapport aux visages ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "cinéma",
+   "affiche",
+   "contrat",
+   "casting",
+   "marketing"
+  ],
+  "hook": "As-tu déjà remarqué que le nom d'un acteur célèbre au sommet d'une affiche ne correspond parfois pas du tout au visage situé juste en dessous ?",
+  "core": [
+   "L'ordre des noms et la disposition des visages sur une affiche de cinéma ne relèvent pas du hasard artistique.",
+   "Ils sont le fruit de négociations strictes menées par les agents des acteurs, inscrites dans leurs contrats de travail.",
+   "Les clauses contractuelles dictent souvent le 'biling' (le crédit de la vedette), imposant que le nom le plus important apparaisse en premier ou dans une position précise, quitte à créer un décalage visuel."
+  ],
+  "ex": "Si l'acteur A obtient la première place du générique (le premier 'billing'), son nom figurera à gauche ou en haut, même si c'est le visage de l'acteur B qui est placé au centre de l'image.",
+  "deep": "Ce décalage s'explique aussi par des impératifs marketing : placer l'acteur le plus vendeur ou le plus reconnaissable au milieu de l'affiche attire l'œil du public, tandis que respecter le contrat garantit la satisfaction des stars du film.",
+  "quiz": [
+   {
+    "q": "Qu'est-ce qui détermine principalement l'ordre des noms sur une affiche de film ?",
+    "o": [
+     "Le choix esthétique du graphiste",
+     "Les clauses des contrats signés par les agents des acteurs",
+     "La durée de présence des acteurs à l'écran"
+    ],
+    "a": 1,
+    "w": "L'emplacement et l'ordre des noms sont strictement négociés dans les contrats des vedettes (ce qu'on appelle le 'billing')."
+   },
+   {
+    "q": "Pourquoi le visage le plus visible sur l'image ne correspond-il pas toujours au premier nom écrit ?",
+    "o": [
+     "C'est une erreur d'impression",
+     "Pour respecter les exigences contractuelles tout en misant sur le visage le plus vendeur",
+     "Pour cacher l'intrigue du film"
+    ],
+    "a": 1,
+    "w": "Les studios concilient le respect des contrats des stars et l'efficacité visuelle de la composition publicitaire."
+   }
+  ],
+  "src": [
+   [
+    "CNC — Centre national du cinéma et de l'image animée",
+    "https://www.cnc.fr/"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "le-bonheur-depend-il-uniquement-de-nous",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Le bonheur dépend-il uniquement de nous ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "bonheur",
+   "stoïcisme",
+   "philosophie",
+   "sérénité",
+   "contrôle"
+  ],
+  "hook": "Et si le secret du bonheur ne résidait pas dans ce qui nous arrive, mais dans la façon dont nous réagissons ?",
+  "core": [
+   "Pour les philosophes stoïciens de l'Antiquité, le bonheur repose sur une distinction fondamentale entre ce qui dépend de nous et ce qui n'en dépend pas.",
+   "Ce qui dépend de nous inclut nos pensées, nos désirs, nos choix et nos actions. C'est le seul domaine où nous avons un pouvoir absolu.",
+   "Tout le reste — la météo, la santé, l'avis des autres ou les événements extérieurs — échappe à notre contrôle et ne doit pas perturber notre paix intérieure."
+  ],
+  "ex": "Si tu rates ton train, tu ne peux pas changer l'horaire (ce qui n'appartient pas à ton contrôle), mais tu peux décider de ne pas te mettre en colère et d'utiliser ce temps pour lire (ce qui dépend de toi).",
+  "deep": "Épictète, ancien esclave et philosophe stoïcien, résumait cette idée dans son « Manuel » : « Ce qui trouble les hommes, ce ne sont pas les choses, mais les opinions qu'ils en ont. »",
+  "quiz": [
+   {
+    "q": "Selon les stoïciens, sur quoi devons-nous concentrer nos efforts pour être heureux ?",
+    "o": [
+     "Sur ce qui dépend de notre volonté et de nos choix",
+     "Sur le contrôle des événements extérieurs",
+     "Sur l'accumulation de richesses matérielles"
+    ],
+    "a": 0,
+    "w": "Le stoïcisme enseigne qu'il faut lâcher prise sur ce qu'on ne contrôle pas pour se concentrer uniquement sur nos propres jugements et actions."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Stanford de Philosophie — Stoicism",
+    "https://plato.stanford.edu/"
+   ]
+  ],
+  "created": "2026-12-23"
+ },
+ {
+  "id": "pain-au-chocolat-ou-chocolatine",
+  "cat": "langues",
+  "fmt": "comparaison",
+  "title": "Pain au chocolat ou chocolatine : d'où vient ce débat ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "langue française",
+   "régionalismes",
+   "pain au chocolat",
+   "chocolatine",
+   "viennoiserie"
+  ],
+  "hook": "Derrière la simple commande d'une viennoiserie se cache l'un des clivages lexicaux les plus célèbres de France. Comment s'explique cette division ?",
+  "core": [
+   "Ces deux appellations désignent la même viennoiserie faite de pâte feuilletée et de carrés de chocolat.",
+   "L'usage de l'un ou de l'autre dépend principalement de la région géographique où l'on grandit.",
+   "L'histoire linguistique montre que les mots se transmettent de génération en génération, créant des traditions locales bien ancrées."
+  ],
+  "ex": "Commander un 'pain au chocolat' à Paris correspond à l'usage le plus répandu dans la région parisienne, tandis qu'à Bordeaux, l'usage local est de commander une 'chocolatine'.",
+  "deep": "L'origine du mot chocolatine pourrait venir de l'anglais 'chocolate in' ou d'une contraction avec le suffixe occitan '-ine', bien que l'histoire exacte de sa diffusion reste débattue par les linguistes.",
+  "cmp": [
+   [
+    "Pain au chocolat",
+    "Terme le plus répandu en France, majoritaire dans le nord, l'est et la région parisienne."
+   ],
+   [
+    "Chocolatine",
+    "Terme principalement utilisé dans le sud-ouest de la France et au Québec, issu d'une tradition historique."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Quelle région utilise traditionnellement le terme 'chocolatine' ?",
+    "o": [
+     "Le nord de la France",
+     "Le sud-ouest de la France",
+     "L'est de la France"
+    ],
+    "a": 1,
+    "w": "Le terme chocolatine est principalement ancré dans le sud-ouest de la France et au Québec."
+   }
+  ],
+  "src": [
+   [
+    "Centre National de Ressources Textuelles et Lexicales (CNRTL)",
+    "https://www.cnrtl.fr/"
+   ]
+  ],
+  "created": "2026-12-23"
+ }
+]

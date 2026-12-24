@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-23-103",
+ "rev": "2026-12-24-116",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -35,6 +35,10 @@
   },
   {
    "f": "2026-12-23.json",
+   "n": 13
+  },
+  {
+   "f": "2026-12-24.json",
    "n": 13
   }
  ],
@@ -862,6 +866,110 @@
    "title": "Pain au chocolat ou chocolatine : d'où vient ce débat ?",
    "created": "2026-12-23",
    "file": "2026-12-23.json"
+  },
+  {
+   "id": "combien-pese-un-nuage",
+   "cat": "science",
+   "fmt": "chiffre",
+   "title": "Combien pèse un nuage ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "comment-fonctionne-le-bluetooth",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment fonctionne le Bluetooth ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "ruban-mobius-une-seule-face",
+   "cat": "maths",
+   "fmt": "lecon",
+   "title": "Le ruban de Möbius : la surface à une seule face",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "reforme-onu-blocages",
+   "cat": "geo",
+   "fmt": "serie",
+   "title": "La réforme de l'ONU : pourquoi est-ce si difficile ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "corail-vegetal-animal",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Le corail est un végétal",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "zodiaque-occidental-astrologie-chinoise",
+   "cat": "astro",
+   "fmt": "comparaison",
+   "title": "Zodiaque occidental et astrologie chinoise : deux façons de lire le ciel",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "napoleon-petite-taille",
+   "cat": "histoire",
+   "fmt": "vrai-faux",
+   "title": "Napoléon Bonaparte était-il particulièrement petit ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "prix-psychologiques-99-centimes",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Pourquoi les prix s'arrêtent-ils si souvent à 99 centimes ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "pourquoi-le-groenland-parait-si-grand",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Pourquoi le Groenland est-il si gigantesque sur nos cartes ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "pourquoi-avons-nous-le-hoquet",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous le hoquet et comment s'en débarrasser ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "fauteuils-theatre-rouges",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi les fauteuils de théâtre et d'opéra sont-ils traditionnellement rouges ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "effet-papillon-chaos-determinisme",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Qu'est-ce que l'effet papillon ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
+  },
+  {
+   "id": "pourquoi-dit-on-il-pleut",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "Pourquoi dit-on « il pleut » alors que « il » ne désigne personne ?",
+   "created": "2026-12-24",
+   "file": "2026-12-24.json"
   }
  ]
 }

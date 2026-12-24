@@ -1,0 +1,637 @@
+[
+ {
+  "id": "combien-pese-un-nuage",
+  "cat": "science",
+  "fmt": "chiffre",
+  "title": "Combien pèse un nuage ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "nuage",
+   "cumulus",
+   "poids",
+   "atmosphère",
+   "physique"
+  ],
+  "hook": "C'est la masse estimée d'un cumulus de beau temps de taille moyenne, d'après les données publiées par l'USGS (Institut d'études géologiques des États-Unis).",
+  "core": [
+   "Un cumulus classique mesure environ un kilomètre de côté sur un kilomètre de hauteur.",
+   "L'eau liquide y est dispersée sous forme de gouttelettes, avec une densité moyenne d'environ 0,5 gramme par mètre cube.",
+   "En multipliant cette densité par le volume estimé du nuage, on obtient un poids d'environ 500 000 kilogrammes (estimation), soit 500 tonnes d'eau."
+  ],
+  "ex": "Une masse de 500 tonnes d'eau équivaut (selon une estimation comparative) au poids d'environ 100 éléphants d'Afrique flottant dans le ciel.",
+  "deep": "Si cette masse ne s'effondre pas, c'est parce que l'eau y est fractionnée en milliards de gouttelettes microscopiques. Leur très faible vitesse de chute et les courants d'air chaud ascendants montant du sol suffisent à les maintenir en suspension.",
+  "big": "≈ 500 tonnes (estimation)",
+  "quiz": [
+   {
+    "q": "Comment un nuage aussi lourd parvient-il à flotter dans le ciel ?",
+    "o": [
+     "Il est composé de gaz plus légers que l'air comme l'hélium",
+     "L'eau y est sous forme de gouttelettes microscopiques portées par l'air chaud ascendant",
+     "La gravité terrestre ne s'applique pas au-dessus de 1 000 mètres d'altitude"
+    ],
+    "a": 1,
+    "w": "La petite taille des gouttelettes offre une grande résistance à l'air, ce qui permet aux courants chauds venant du sol de les maintenir en suspension."
+   }
+  ],
+  "src": [
+   [
+    "USGS – How much does a cloud weigh?",
+    "https://www.usgs.gov/special-topics/water-science-school/science/how-much-does-a-cloud-weigh"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "comment-fonctionne-le-bluetooth",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment fonctionne le Bluetooth ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Bluetooth",
+   "ondes radio",
+   "appairage",
+   "fréquence",
+   "sans fil"
+  ],
+  "hook": "Écouter de la musique sans aucun fil entre ton téléphone et tes écouteurs semble magique, mais il s'agit en réalité d'un dialogue radio permanent et ultra-rapide.",
+  "core": [
+   "Le Bluetooth utilise des ondes radio à courte portée (généralement moins de 10 mètres) sur la bande de fréquence de 2,4 GHz.",
+   "Pour éviter de brouiller les autres appareils ou le Wi-Fi, les équipements Bluetooth sautent constamment d'une sous-fréquence à l'autre, jusqu'à 1 600 fois par seconde.",
+   "Avant de communiquer, deux appareils doivent s'appairer : ils vérifient leur identité et s'échangent une clé de sécurité secrète pour se reconnaître automatiquement les fois suivantes.",
+   "Une fois connectés, ils forment un mini-réseau sans fil privé où les données (audio, fichiers, commandes) sont découpées et transmises sous forme de signaux numériques."
+  ],
+  "ex": "Quand tu écoutes un morceau de musique, ton téléphone découpe le fichier audio en milliers de paquets de données et les envoie par ondes radio à tes écouteurs, qui les réassemblent instantanément en son.",
+  "deep": "Le nom « Bluetooth » vient du roi danois Harald « à la dent bleue » (Harald Blåtand) qui a unifié les tribus scandinaves au Xᵉ siècle, tout comme cette technologie unifie les équipements électroniques. Le logo Bluetooth est d'ailleurs la fusion de deux runes scandinaves correspondant à ses initiales (H et B).",
+  "quiz": [
+   {
+    "q": "Comment le Bluetooth évite-t-il d'interférer avec d'autres réseaux sans fil ?",
+    "o": [
+     "En bloquant les autres ondes autour de lui",
+     "En changeant de sous-fréquence très rapidement",
+     "En émettant uniquement dans le vide"
+    ],
+    "a": 1,
+    "w": "Grâce au saut de fréquence (frequency-hopping), les appareils Bluetooth alternent de sous-canal de transmission jusqu'à 1 600 fois par seconde."
+   },
+   {
+    "q": "À quoi sert l'étape d'appairage entre deux appareils ?",
+    "o": [
+     "À recharger la batterie des deux appareils",
+     "À télécharger la mise à jour de l'application",
+     "À échanger une clé de sécurité pour qu'ils se reconnaissent"
+    ],
+    "a": 2,
+    "w": "L'appairage permet aux appareils de s'identifier en toute sécurité et de se reconnecter automatiquement plus tard."
+   }
+  ],
+  "src": [
+   [
+    "Bluetooth SIG — Official Website",
+    "https://www.bluetooth.com/"
+   ],
+   [
+    "Wikipédia — Bluetooth",
+    "https://fr.wikipedia.org/wiki/Bluetooth"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "ruban-mobius-une-seule-face",
+  "cat": "maths",
+  "fmt": "lecon",
+  "title": "Le ruban de Möbius : la surface à une seule face",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "maths",
+   "géométrie",
+   "topologie",
+   "ruban de möbius",
+   "curiosité"
+  ],
+  "hook": "Que se passe-t-il si tu prends une bande de papier, que tu lui donnes un demi-tour, puis que tu colles ses deux extrémités ?",
+  "core": [
+   "Tu obtiens un ruban de Möbius, un objet mathématique fascinant qui n'a qu'une seule face et un seul bord.",
+   "Si tu traces un trait de crayon au milieu du ruban sans jamais lever la mine, tu repasseras par ton point de départ après avoir recouvert l'intégralité de la bande.",
+   "En topologie, la branche des mathématiques qui étudie les déformations de l'espace, cet objet est l'exemple le plus simple d'une surface dite « non orientable ».",
+   "Cette forme casse l'intuition habituelle selon laquelle toute surface possède un endroit et un envers distincts."
+  ],
+  "ex": "Dans l'industrie, certains tapis roulants et courroies sont montés en ruban de Möbius. Comme la bande s'use de façon plus uniforme, cela peut prolonger sa durée de vie par rapport à une boucle classique.",
+  "deep": "Ce concept a également inspiré le symbole du recyclage, fondé sur le principe de continuité et parfois comparé à la forme du ruban de Möbius, ainsi que de nombreuses œuvres de l'artiste M. C. Escher illustrant la notion d'infini.",
+  "quiz": [
+   {
+    "q": "Combien de faces possède un ruban de Möbius ?",
+    "o": [
+     "Une seule",
+     "Deux",
+     "Trois"
+    ],
+    "a": 0,
+    "w": "En effectuant un demi-tour avant le collage, les deux faces d'origine se rejoignent pour n'en former plus qu'une seule."
+   },
+   {
+    "q": "Quel est l'intérêt d'utiliser cette forme pour une courroie industrielle ?",
+    "o": [
+     "Elle permet d'aller deux fois plus vite",
+     "Elle s'use de façon plus uniforme",
+     "Elle demande moins de matière à fabriquer"
+    ],
+    "a": 1,
+    "w": "Le frottement s'effectue sur la totalité de la surface continue, ce qui permet de répartir l'usure."
+   }
+  ],
+  "src": [
+   [
+    "Ruban de Möbius — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Ruban_de_M%C3%B6bius"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "reforme-onu-blocages",
+  "cat": "geo",
+  "fmt": "serie",
+  "title": "La réforme de l'ONU : pourquoi est-ce si difficile ?",
+  "min": 3,
+  "level": "debutant",
+  "keywords": [
+   "ONU",
+   "Conseil de sécurité",
+   "réforme",
+   "droit de veto",
+   "G4"
+  ],
+  "hook": "La composition du Conseil de sécurité reflète l'équilibre des forces de 1945, mais aucune tentative de la moderniser n'a abouti à ce jour.",
+  "core": [
+   "Depuis 1945, le nombre d'États membres de l'ONU a presque quadruplé, mais la structure des 5 membres permanents avec droit de veto n'a pas changé.",
+   "Des pays comme l'Inde, le Brésil, l'Allemagne et le Japon (le Groupe des 4) ainsi que l'Union africaine demandent des sièges permanents pour mieux refléter le monde actuel.",
+   "Ces candidatures se heurtent à des rivalités régionales : par exemple, le Pakistan s'oppose à l'Inde et l'Italie s'oppose à l'Allemagne.",
+   "Juridiquement, toute modification de la Charte exige la ratification par les deux tiers des États membres, incluant obligatoirement l'accord des 5 membres permanents actuels."
+  ],
+  "ex": "L'Italie anime le groupe « Uniting for Consensus » pour empêcher l'Allemagne d'obtenir un siège permanent, préférant proposer une augmentation des sièges temporaires.",
+  "deep": "La question du droit de veto bloque aussi les négociations : les membres permanents ne souhaitent pas partager ce privilège, tandis que les pays candidats refusent des sièges permanents sans droit de veto.",
+  "series": {
+   "id": "onu",
+   "name": "Comprendre l'ONU",
+   "ep": 5,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Quel groupe de pays réclame ensemble un siège permanent au Conseil de sécurité ?",
+    "o": [
+     "Le G4 (Allemagne, Brésil, Inde, Japon)",
+     "Le G7",
+     "L'Alliance des petits États insulaires"
+    ],
+    "a": 0,
+    "w": "Le G4 rassemble quatre nations émergentes ou économiques majeures qui soutiennent mutuellement leurs candidatures."
+   },
+   {
+    "q": "Quelle contrainte juridique rend une réforme institutionnelle très difficile ?",
+    "o": [
+     "Chacun des 5 membres permanents peut bloquer la révision de la Charte",
+     "Il faut l'accord unanime des 193 États membres",
+     "L'Assemblée générale ne peut voter qu'une fois tous les dix ans"
+    ],
+    "a": 0,
+    "w": "L'article 108 de la Charte impose que les 5 membres permanents ratifient tout amendement, leur donnant un droit de veto sur les réformes."
+   }
+  ],
+  "src": [
+   [
+    "Article Wikipédia - Réforme du Conseil de sécurité des Nations unies",
+    "https://fr.wikipedia.org/wiki/R%C3%A9forme_du_Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "corail-vegetal-animal",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Le corail est un végétal",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "corail",
+   "récif",
+   "cnidaire",
+   "symbiose",
+   "zooxanthelles",
+   "biodiversité"
+  ],
+  "hook": "Avec ses formes arborescentes et son immobilité au fond de l'eau, le corail ressemble à une plante. Pourtant, il appartient bien au règne animal.",
+  "core": [
+   "Le corail est constitué de milliers de petits animaux marins appelés « polypes », proches cousins des méduses et des anémones de mer.",
+   "Ces polypes sécrètent un squelette rigide en calcaire pour se protéger, ce qui crée au fil du temps les imposants récifs coralliens.",
+   "Pour subvenir à leurs besoins, la plupart des coraux vivent en symbiose avec de microscopiques algues appelées zooxanthelles.",
+   "Ces micro-algues vivent directement dans les tissus des polypes : elles réalisent la photosynthèse et leur fournissent des nutriments en échange d'un abri."
+  ],
+  "ex": "La nuit, les polypes étendent de petits tentacules garnis de cellules urticantes pour capturer le zooplancton qui passe à leur portée, ce qui confirme leur nature de prédateurs.",
+  "deep": "Pendant des siècles, les naturalistes ont classé le corail parmi les plantes. C'est le médecin français Jean-André Peyssonnel qui a démontré en 1727 qu'il s'agissait d'animaux. Aujourd'hui, sous l'effet du réchauffement des océans, le corail stressé expulse ses algues symbiotiques : c'est le phénomène de blanchissement, qui peut entraîner la mort de l'animal.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Qu'est-ce que le corail dans sa réalité biologique ?",
+    "o": [
+     "Une plante marine fossilisée",
+     "Une colonie de petits animaux appelés polypes",
+     "Un champignon aquatique"
+    ],
+    "a": 1,
+    "w": "Le corail est formé d'une colonie d'animaux (polypes) qui fabriquent un squelette calcaire et vivent avec des micro-algues."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Corail",
+    "https://fr.wikipedia.org/wiki/Corail"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "zodiaque-occidental-astrologie-chinoise",
+  "cat": "astro",
+  "fmt": "comparaison",
+  "title": "Zodiaque occidental et astrologie chinoise : deux façons de lire le ciel",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "zodiaque",
+   "astrologie chinoise",
+   "calendrier lunisolaire",
+   "soleil",
+   "lune",
+   "culture"
+  ],
+  "hook": "Comment deux grandes civilisations ont-elles construit des systèmes astrologiques totalement différents en observant la même voûte céleste ?",
+  "core": [
+   "Le zodiaque occidental repose sur le cycle annuel du Soleil et découpe l'année en 12 signes mensuels calés sur les saisons.",
+   "L'astrologie chinoise s'appuie sur le calendrier traditionnel lunisolaire et attribue un signe animal à chaque année sur un cycle de 12 ans.",
+   "Le système occidental s'appuie sur quatre éléments (Feu, Terre, Air, Eau), tandis que le système chinois en compte cinq (Bois, Feu, Terre, Métal, Eau).",
+   "Ces deux approches constituent des traditions culturelles et symboliques historiques, non validées par la méthode scientifique."
+  ],
+  "ex": "Une personne née en mars 1995 est Bélier dans le zodiaque occidental (selon son mois de naissance) et Cochon dans l'astrologie chinoise (selon son année).",
+  "deep": "Le départ de l'année astrologique chinoise varie chaque année entre fin janvier et mi-février car il dépend de la deuxième nouvelle lune après le solstice d'hiver, contrairement aux dates fixes du zodiaque occidental.",
+  "cmp": [
+   [
+    "Zodiaque occidental",
+    "Fondé sur le cycle solaire et les saisons, il divise l'année en 12 signes mensuels associés à 4 éléments."
+   ],
+   [
+    "Astrologie chinoise",
+    "Fondée sur le calendrier lunisolaire, elle associe 12 animaux à des cycles d'un an, combinés à 5 éléments."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Sur quel rythme principal repose l'attribution des 12 signes de l'astrologie chinoise ?",
+    "o": [
+     "Un changement de signe chaque mois",
+     "Un changement de signe chaque année (cycle de 12 ans)",
+     "Un changement de signe chaque décennie"
+    ],
+    "a": 1,
+    "w": "Dans l'astrologie chinoise traditionnelle, le signe animal principal change chaque année au moment du Nouvel An lunisolaire."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis - Astrologie",
+    "https://www.universalis.fr/"
+   ],
+   [
+    "Wikipédia - Astrologie chinoise",
+    "https://fr.wikipedia.org/wiki/Astrologie_chinoise"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "napoleon-petite-taille",
+  "cat": "histoire",
+  "fmt": "vrai-faux",
+  "title": "Napoléon Bonaparte était-il particulièrement petit ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Napoléon",
+   "histoire",
+   "idées reçues",
+   "France",
+   "propagande"
+  ],
+  "hook": "L'imagerie populaire dépeint souvent Napoléon comme un homme très petit. En réalité, il mesurait dans la moyenne des hommes de son époque.",
+  "core": [
+   "À sa mort en 1821, son autopsie indique une taille de 5 pieds, 2 pouces et 4 lignes dans l'ancien système de mesure français.",
+   "En convertissant cette mesure en système métrique, Napoléon mesurait environ 1,68 m, soit la taille moyenne d'un Français au début du XIXe siècle.",
+   "La confusion s'explique en partie par le fait que le pied français (32,5 cm) était plus grand que le pied britannique (30,5 cm), ce qui laissait penser aux Britanniques qu'il ne mesurait que 1,57 m."
+  ],
+  "ex": "Les caricaturistes britanniques de l'époque, notamment James Gillray, ont largement diffusé le dessin d'un « Petit Boney » haut comme trois pommes pour ridiculiser l'Empereur.",
+  "deep": "Sa présence constante aux côtés des soldats de sa Garde impériale, recrutés spécialement pour leur grande taille, accentuait aussi visuellement l'impression qu'il était petit.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle était la taille approximative de Napoléon Bonaparte ?",
+    "o": [
+     "Environ 1,57 m",
+     "Environ 1,68 m",
+     "Environ 1,80 m"
+    ],
+    "a": 1,
+    "w": "Napoléon mesurait environ 1,68 m, ce qui était tout à fait dans la moyenne des hommes de son époque."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Napoléon Bonaparte",
+    "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Bonaparte"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "prix-psychologiques-99-centimes",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Pourquoi les prix s'arrêtent-ils si souvent à 99 centimes ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "prix psychologique",
+   "marketing",
+   "consommation",
+   "comportement",
+   "économie"
+  ],
+  "hook": "Pourquoi un article coûte-t-il si souvent 9,99 € au lieu de 10 € ronds ? Ce choix marketing repose sur des mécanismes de perception des prix étudiés en économie comportementale.",
+  "core": [
+   "En économie et en psychologie cognitive, cette pratique est connue sous le nom de « prix rompu » ou « prix charmant ».",
+   "L'effet repose sur la manière dont notre cerveau traite l'information visuelle : lors d'une lecture rapide, le premier chiffre rencontré à gauche influence de manière disproportionnée l'estimation globale de la valeur.",
+   "Ainsi, un prix de 9,99 € est souvent perçu par le consommateur comme appartenant davantage à la tranche des 9 euros qu'à celle des 10 euros."
+  ],
+  "ex": "Entre un article affiché à 20,00 € et un autre à 19,99 €, la différence objective n'est que d'un centime, mais la perception du coût peut paraître plus avantageuse pour le second.",
+  "deep": "Les travaux en économie comportementale, notamment ceux inspirés par des chercheurs comme Richard Thaler (prix Nobel d'économie), montrent que les décisions d'achat ne suivent pas toujours un modèle strictement rationnel et accordent une importance particulière aux repères visuels.",
+  "quiz": [
+   {
+    "q": "Quel mécanisme explique principalement l'efficacité perçue des prix rompus comme 9,99 € ?",
+    "o": [
+     "L'influence du premier chiffre lu à gauche sur l'estimation globale",
+     "Une obligation légale imposée par les banques centrales",
+     "La suppression automatique des taxes sur ces montants"
+    ],
+    "a": 0,
+    "w": "Notre perception est influencée par le chiffre le plus à gauche lors de la lecture rapide d'un montant."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Prix psychologique",
+    "https://fr.wikipedia.org/wiki/Prix_psychologique"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "pourquoi-le-groenland-parait-si-grand",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Pourquoi le Groenland est-il si gigantesque sur nos cartes ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Groenland",
+   "Mercator",
+   "projection",
+   "cartographie",
+   "géographie"
+  ],
+  "hook": "Sur une carte du monde classique, le Groenland a l'air aussi grand que l'Afrique. Pourtant, en réalité, l'Afrique est quatorze fois plus vaste ! Comment est-ce possible ?",
+  "core": [
+   "La Terre est une sphère, mais nos cartes sont plates : il faut donc trouver un moyen de la représenter sans tout casser.",
+   "La projection de Mercator, inventée au XVIe siècle pour les navigateurs, étire les distances à mesure qu'on s'éloigne de l'équateur.",
+   "Résultat : plus un pays est proche des pôles, plus sa surface apparente est exagérée sur la carte."
+  ],
+  "ex": "Le Groenland possède une superficie d'environ deux millions de kilomètres carrés, tandis que l'Afrique dépasse les trente millions de kilomètres carrés. Pourtant, la projection de Mercator les met visuellement à égalité.",
+  "deep": "Cette déformation concerne aussi l'Antarctique et l'Islande, qui paraissent bien plus grands qu'ils ne le sont vraiment par rapport aux pays situés près de l'équateur comme le Brésil ou la République démocratique du Congo.",
+  "quiz": [
+   {
+    "q": "Quel phénomène cartographique explique la taille gigantesque du Groenland sur nos cartes plates ?",
+    "o": [
+     "La courbure naturelle des méridiens",
+     "L'étirement de la projection de Mercator près des pôles",
+     "Une erreur de mesure des explorateurs vikings"
+    ],
+    "a": 1,
+    "w": "La projection de Mercator conserve les angles pour les navigateurs, mais déforme les superficies en élargissant les terres situées près des pôles."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Projection de Mercator",
+    "https://fr.wikipedia.org/wiki/Projection_de_Mercator"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "pourquoi-avons-nous-le-hoquet",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous le hoquet et comment s'en débarrasser ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "hoquet",
+   "diaphragme",
+   "spasme",
+   "santé",
+   "corps humain"
+  ],
+  "hook": "Ce bruit bizarre et soudain nous surprend tous, mais à quoi correspond vraiment ce saut de l'organisme ?",
+  "core": [
+   "Le hoquet est une contraction involontaire et soudaine du diaphragme, le muscle situé sous les poumons qui gère la respiration.",
+   "Cette contraction est immédiatement suivie d'une fermeture brutale des cordes vocales, ce qui produit le son caractéristique.",
+   "Il est souvent déclenché par une irritation des nerfs qui contrôlent le diaphragme, parfois provoquée par un repas trop copieux ou une boisson gazeuse."
+  ],
+  "ex": "Quand tu manges trop vite, ton estomac se dilate et vient irriter le diaphragme, ce qui peut déclencher une série de hoquets.",
+  "deep": "De nombreux remèdes traditionnels existent (boire un verre d'eau glacée, retenir sa respiration), mais leur efficacité scientifique varie selon les individus. Dans la grande majorité des cas, le hoquet disparaît tout seul au bout de quelques minutes.",
+  "quiz": [
+   {
+    "q": "Quel muscle est directement responsable du hoquet ?",
+    "o": [
+     "Le cœur",
+     "Le diaphragme",
+     "Le grand pectoral"
+    ],
+    "a": 1,
+    "w": "Le hoquet est provoqué par la contraction involontaire du diaphragme."
+   }
+  ],
+  "src": [
+   [
+    "Hoquet - Wikipédia",
+    "https://fr.wikipedia.org/wiki/Hoquet"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "fauteuils-theatre-rouges",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi les fauteuils de théâtre et d'opéra sont-ils traditionnellement rouges ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "théâtre",
+   "opéra",
+   "décoration",
+   "histoire",
+   "couleur"
+  ],
+  "hook": "As-tu remarqué que, dans la grande majorité des théâtres et des opéras, les sièges sont presque toujours rouges ?",
+  "core": [
+   "Le choix du rouge dans les salles de spectacle provient d'une longue tradition historique liée au faste et à la royauté.",
+   "Cette couleur chaude et théâtrale était historiquement associée au pouvoir, à la noblesse et au luxe dans les cours européennes.",
+   "Sur le plan technique, le velours rouge offre un contraste élégant avec les dorures et le rideau de scène."
+  ],
+  "ex": "Dans de nombreux opéras du XIXe siècle, comme le Palais Garnier à Paris, le velours rouge domine pour créer une atmosphère feutrée et prestigieuse.",
+  "deep": "Certains architectes modernes optent aujourd'hui pour d'autres teintes, comme le bleu ou le gris, pour s'adapter à une esthétique contemporaine, mais le rouge reste la référence historique incontournable.",
+  "quiz": [
+   {
+    "q": "Quelle est l'une des raisons principales du choix historique du rouge pour les fauteuils de théâtre ?",
+    "o": [
+     "C'est la couleur la moins chère à fabriquer",
+     "Elle est associée traditionnellement au luxe et au pouvoir",
+     "C'est la seule couleur qui n'attire pas la poussière"
+    ],
+    "a": 1,
+    "w": "Le rouge évoquait le faste et la noblesse, ce qui convenait parfaitement à l'ambiance des salles de spectacle."
+   },
+   {
+    "q": "Tous les théâtres modernes utilisent-ils obligatoirement du rouge pour leurs sièges ?",
+    "o": [
+     "Oui, c'est une règle internationale obligatoire",
+     "Non, certains choisissent d'autres couleurs pour des raisons esthétiques ou modernes",
+     "Non, la loi impose du bleu dans toutes les salles neuves"
+    ],
+    "a": 1,
+    "w": "Si le rouge reste une tradition forte, de nombreux théâtres modernes choisissent d'autres teintes."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Fauteuil de théâtre",
+    "https://fr.wikipedia.org/wiki/Théâtre"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "effet-papillon-chaos-determinisme",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Qu'est-ce que l'effet papillon ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "effet papillon",
+   "chaos",
+   "déterminisme",
+   "sciences",
+   "philosophie"
+  ],
+  "hook": "Le battement d'ailes d'un papillon au Brésil peut-il vraiment déclencher une tornade au Texas ?",
+  "core": [
+   "L'effet papillon est une métaphore popularisée par le météorologue Edward Lorenz pour illustrer la « sensibilité aux conditions initiales ».",
+   "En physique, dans la théorie du chaos, cela signifie qu'un tout petit changement au départ peut provoquer des résultats immenses et imprévisibles à long terme.",
+   "En philosophie, ce concept interroge le déterminisme : si chaque événement est strictement la cause du suivant, notre incapacité à tout mesurer rend l'avenir totalement imprévisible."
+  ],
+  "ex": "Dans un jeu de billard, une infime variation dans la frappe de la première boule modifie complètement la trajectoire de toutes les autres après quelques rebonds.",
+  "deep": "Le déterminisme strict suppose que l'univers est une immense horloge où tout est écrit. Le chaos montre que même sans hasard fondamental, la complexité du monde nous interdit de prédire l'avenir avec certitude.",
+  "quiz": [
+   {
+    "q": "Que désigne principalement l'effet papillon ?",
+    "o": [
+     "La capacité d'un animal à modifier le climat",
+     "L'impact majeur qu'une toute petite modification initiale peut avoir à long terme",
+     "Une loi universelle qui prouve que le hasard n'existe pas"
+    ],
+    "a": 1,
+    "w": "Il illustre la sensibilité aux conditions initiales, où de minuscules variations entraînent de grandes divergences."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Universalis — Théorie du chaos",
+    "https://www.universalis.fr/"
+   ]
+  ],
+  "created": "2026-12-24"
+ },
+ {
+  "id": "pourquoi-dit-on-il-pleut",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "Pourquoi dit-on « il pleut » alors que « il » ne désigne personne ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "sujet impersonnel",
+   "grammaire",
+   "syntaxe",
+   "pronoms",
+   "linguistique"
+  ],
+  "hook": "Tu as sûrement remarqué qu'on dit « il pleut » sans qu'aucun personnage masculin ne se cache derrière la météo. À quoi sert ce « il » mystérieux ?",
+  "core": [
+   "En grammaire, ce pronom est appelé « sujet impersonnel » ou « sujet apparent » car il ne renvoie à aucune personne ni à aucun objet réel.",
+   "Dans de nombreuses langues indo-européennes, la structure syntaxique exige obligatoirement qu'un verbe soit précédé d'un sujet, même lorsqu'il n'y a pas d'agent pour accomplir l'action.",
+   "Historiquement, ce pronom vide permet de combler une case obligatoire dans la phrase, garantissant ainsi le respect de l'ordre des mots (sujet-verbe).",
+   "Toutes les langues ne fonctionnent pas ainsi : certaines, comme l'espagnol ou le italien, sont des langues à sujet nul et peuvent dire simplement « llueve » ou « piove » sans pronom."
+  ],
+  "ex": "En français, on dit « il neige » ou « il faut », où le « il » n'a pas de référent réel. En italien, on dira simplement « nevica » (il neige).",
+  "deep": "Certains linguistes estiment que ces pronoms impersonnels proviennent d'anciens sujets concrets qui se sont affaiblis au fil des siècles pour devenir de simples marques grammaticales obligatoires, un processus appelé grammaticalisation.",
+  "quiz": [
+   {
+    "q": "Comment appelle-t-on le « il » dans la phrase « il pleut » ?",
+    "o": [
+     "Un sujet impersonnel",
+     "Un pronom démonstratif",
+     "Un complément d'objet"
+    ],
+    "a": 0,
+    "w": "Il s'agit d'un sujet impersonnel ou apparent, car il ne désigne aucune personne réelle."
+   },
+   {
+    "q": "Toutes les langues ont-elles obligatoirement besoin d'un sujet comme le français pour les verbes météo ?",
+    "o": [
+     "Oui, c'est une règle universelle absolue",
+     "Non, certaines langues peuvent s'en passer comme l'italien",
+     "Non, uniquement les langues construites"
+    ],
+    "a": 1,
+    "w": "Des langues comme l'italien ou l'espagnol permettent de dire « il pleut » sans pronom sujet (« piove », « llueve »)."
+   }
+  ],
+  "src": [
+   [
+    "Grammaire du français – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Grammaire_du_fran%C3%A7ais"
+   ],
+   [
+    "Pro-drop language – Wikipedia",
+    "https://en.wikipedia.org/wiki/Pro-drop_language"
+   ]
+  ],
+  "created": "2026-12-24"
+ }
+]

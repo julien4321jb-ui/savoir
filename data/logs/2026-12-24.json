@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-24",
+ "runs": [
+  {
+   "date": "2026-12-24",
+   "started": "2026-12-24T08:00:02.358Z",
+   "finished": "2026-12-24T08:18:00.287Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 13,
+   "rejected": 0,
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : quota épuisé, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Combien pèse un nuage ?",
+     "fmt": "chiffre",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-does-a-cloud-weigh",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "combien-pese-un-nuage"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment fonctionne le Bluetooth ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.bluetooth.com/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Bluetooth",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "comment-fonctionne-le-bluetooth"
+    },
+    {
+     "cat": "maths",
+     "title": "Le ruban de Möbius : la surface à une seule face",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Ruban_de_M%C3%B6bius",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le texte contient un jugement de valeur (« fascinant ») qui viole la règle de neutralité."
+      ]
+     },
+     "corrected": true,
+     "id": "ruban-mobius-une-seule-face",
+     "minorLeft": true
+    },
+    {
+     "cat": "geo",
+     "title": "La réforme de l'ONU : pourquoi est-ce si difficile ?",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_du_Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies",
+       "ok": true
+      },
+      {
+       "url": "https://www.un.org/fr/about-us/un-charter/chapter-18",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Sujet controversé (réforme du Conseil de sécurité) : la carte ne suit pas le format obligatoire \"faits-positions-debats\". Les faits sont mélangés avec les positions sans séparation claire.",
+       "Absence d’une source supplémentaire pour l’article 108 de la Charte des Nations Unies (par exemple la page officielle de l’ONU). Bien que la source Wikipédia couvre le sujet, ajouter la source officielle renforcerait la fiabilité."
+      ]
+     },
+     "corrected": true,
+     "id": "reforme-onu-blocages",
+     "minorLeft": true
+    },
+    {
+     "cat": "nature",
+     "title": "Le corail est un végétal",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Corail",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "corail-vegetal-animal"
+    },
+    {
+     "cat": "astro",
+     "title": "Zodiaque occidental et astrologie chinoise : deux façons de lire le ciel",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Astrologie_chinoise",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "zodiaque-occidental-astrologie-chinoise"
+    },
+    {
+     "cat": "histoire",
+     "title": "Napoléon Bonaparte était-il particulièrement petit ?",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_Bonaparte",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "napoleon-petite-taille"
+    },
+    {
+     "cat": "economie",
+     "title": "Pourquoi les prix s'arrêtent-ils si souvent à 99 centimes ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Prix_psychologique",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le titre de la source ne correspond pas au titre réel de la page Wikipédia (le titre réel est « Prix d'acceptabilité », pas « Prix psychologique »)."
+      ]
+     },
+     "corrected": true,
+     "id": "prix-psychologiques-99-centimes",
+     "minorLeft": true
+    },
+    {
+     "cat": "geographie",
+     "title": "Pourquoi le Groenland est-il si gigantesque sur nos cartes ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Projection_de_Mercator",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-le-groenland-parait-si-grand"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi avons-nous le hoquet et comment s'en débarrasser ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Hoquet",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-avons-nous-le-hoquet"
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi les fauteuils de théâtre et d'opéra sont-ils traditionnellement rouges ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Théâtre",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "fauteuils-theatre-rouges"
+    },
+    {
+     "cat": "philo",
+     "title": "Qu'est-ce que l'effet papillon ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "effet-papillon-chaos-determinisme"
+    },
+    {
+     "cat": "langues",
+     "title": "Pourquoi dit-on « il pleut » alors que « il » ne désigne personne ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Grammaire_du_fran%C3%A7ais",
+       "ok": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Pro-drop_language",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-dit-on-il-pleut"
+    }
+   ],
+   "calls": 59,
+   "failedCalls": 8
+  }
+ ]
+}

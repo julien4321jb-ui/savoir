@@ -1,0 +1,599 @@
+[
+ {
+  "id": "chewing-gum-7-ans-digestion",
+  "cat": "science",
+  "fmt": "vrai-faux",
+  "title": "Avaler un chewing-gum met 7 ans à être digéré",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "chewing-gum",
+   "digestion",
+   "estomac",
+   "mythe",
+   "corps humain"
+  ],
+  "hook": "On t'a sûrement déjà averti dans ton enfance : si tu avales ta gomme à mâcher, elle s'accrochera à ton estomac pendant des années.",
+  "core": [
+   "En réalité, le corps humain élimine un chewing-gum avalé en quelques jours seulement, généralement entre 24 et 72 heures.",
+   "Même si la gomme synthétique résiste à l'acide gastrique et aux enzymes, le système digestif ne la laisse pas stagner.",
+   "Les contractions musculaires naturelles des intestins, appelées péristaltisme, la poussent continuellement vers la sortie comme n'importe quel déchet."
+  ],
+  "ex": "C'est le même principe que pour les fibres très dures ou les pépins de fruits : le corps ne les digère pas, mais il les évacue naturellement dans les selles.",
+  "deep": "Si l'évacuation est rapide pour une gomme isolée, en avaler de très grandes quantités d'un coup peut former un bouchon intestinal (un bézoard), nécessitant parfois une prise en charge médicale.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Combien de temps faut-il réellement au système digestif pour évacuer un chewing-gum ?",
+    "o": [
+     "7 ans",
+     "Quelques mois",
+     "24 à 72 heures"
+    ],
+    "a": 2,
+    "w": "Bien qu'il ne soit pas digéré par les enzymes, le chewing-gum est expulsé par le transit intestinal en 1 à 3 jours."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Chewing-gum",
+    "https://fr.wikipedia.org/wiki/Chewing-gum"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "ecrans-tactiles-capacitifs-doigts",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Pourquoi les gants ne fonctionnent pas sur nos écrans ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "écran tactile",
+   "capacitif",
+   "conductivité",
+   "électricité",
+   "smartphone"
+  ],
+  "hook": "En hiver, impossible d'envoyer un message sans enlever tes gants. Ce n'est pas une question de chaleur ou d'empreinte, mais d'électricité.",
+  "core": [
+   "La plupart des smartphones utilisent une technologie appelée écran capacitif, recouverte d'une fine couche transparente traversée par un champ électrique léger.",
+   "Le corps humain est naturellement conducteur d'électricité, car il contient une grande quantité d'eau et de sels minéraux.",
+   "Lorsque la peau nue touche la vitre, elle absorbe une minuscule quantité de charge électrique, ce qui crée une variation locale du champ.",
+   "Des capteurs situés sous la vitre mesurent instantanément ce changement et calculent les coordonnées exactes du point de contact."
+  ],
+  "ex": "Le tissu d'un gant classique est un isolant électrique qui empêche le transfert de charge. À l'inverse, les gants dits « tactiles » intègrent des fils métalliques conducteurs au bout des doigts.",
+  "deep": "Les anciens appareils (comme les premiers GPS ou la Nintendo DS) utilisaient des écrans « résistifs ». Ils réagissaient à la pression physique en écrasant deux couches souples l'une contre l'autre, ce qui fonctionnait avec n'importe quel objet ou gant.",
+  "quiz": [
+   {
+    "q": "Pourquoi ton doigt interagit-il avec l'écran de ton smartphone ?",
+    "o": [
+     "Grâce à la chaleur émise par ta peau",
+     "Parce que ton corps est conducteur d'électricité",
+     "Grâce au relief unique de tes empreintes digitales"
+    ],
+    "a": 1,
+    "w": "Le corps humain conduit l'électricité et capte une petite charge de l'écran, ce qui permet à l'appareil de détecter le point de contact."
+   },
+   {
+    "q": "Comment fonctionnent les gants compatibles avec les écrans tactiles ?",
+    "o": [
+     "Ils sont plus fins pour transmettre la chaleur du doigt",
+     "Ils sont imbibés d'un liquide spécial",
+     "Ils contiennent des fibres métalliques conductrices"
+    ],
+    "a": 2,
+    "w": "Ces gants utilisent des fils conducteurs (souvent en argent ou cuivre) qui laissent passer le courant entre ta peau et la vitre."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Écran tactile",
+    "https://fr.wikipedia.org/wiki/%C3%89cran_tactile"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "salaire-moyen-vs-median",
+  "cat": "maths",
+  "fmt": "comparaison",
+  "title": "Salaire moyen ou salaire médian : quelle différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "salaire moyen",
+   "salaire médian",
+   "statistiques",
+   "INSEE",
+   "inégalités"
+  ],
+  "hook": "« Le salaire moyen dépasse 2 600 € net, mais la majorité des gens gagnent moins ! » Pourquoi ce décalage ?",
+  "core": [
+   "La moyenne calcule une masse globale distribuée équitablement, mais elle ne reflète pas toujours la réalité.",
+   "Si quelques très haut revenus entrent dans le calcul, ils font grimper artificiellement le salaire moyen.",
+   "Le salaire médian permet d'éliminer l'impact de ces valeurs extrêmes pour mieux représenter le quotidien de la population."
+  ],
+  "ex": "Imaginons quatre ouvriers payés 1 500 € et un patron payé 10 000 €. Le salaire moyen de ce groupe est de 3 200 €, alors que 80 % des employés touchent moins de la moitié. Le salaire médian, lui, reste fixé à 1 500 €.",
+  "deep": "En France, le salaire médian du secteur privé est toujours inférieur d'environ 15 % au salaire moyen. Cet écart mesure directement la concentration des très hauts salaires vers le haut du tableau.",
+  "cmp": [
+   [
+    "Salaire moyen",
+    "La somme de tous les salaires divisée par le nombre total de salariés. Il est très sensible aux valeurs extrêmes."
+   ],
+   [
+    "Salaire médian",
+    "Le montant qui divise la population salariale en deux groupes égaux : 50 % gagnent moins, 50 % gagnent plus."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Si 50 % des salariés gagnent moins de 2 100 € et 50 % gagnent plus, que représente ce chiffre ?",
+    "o": [
+     "Le salaire moyen",
+     "Le salaire médian",
+     "Le salaire minimum"
+    ],
+    "a": 1,
+    "w": "Le salaire médian est précisément la valeur centrale qui coupe la population en deux parts égales."
+   }
+  ],
+  "src": [
+   [
+    "INSEE (Institut national de la statistique et des études économiques)",
+    "https://www.insee.fr"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "sanctions-economiques-efficacite-impact",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Sanctions économiques : outil de paix ou punition collective ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "sanctions économiques",
+   "embargo",
+   "droit international",
+   "ONU",
+   "diplomatie"
+  ],
+  "hook": "Comment contraindre un État sans lui déclarer la guerre ? Les sanctions économiques sont devenues l'un des leviers les plus utilisés de la diplomatie moderne, mais leurs conséquences font débat.",
+  "facts": [
+   "Les sanctions économiques englobent divers moyens de pression : gels d'avoirs, restrictions bancaires, embargos commerciaux ou interdictions de voyager.",
+   "L'article 41 de la Charte des Nations unies prévoit l'usage de mesures économiques n'impliquant pas la force armée pour maintenir la paix.",
+   "Les sanctions peuvent être multilatérales (décidées par le Conseil de sécurité de l'ONU) ou unilatérales (décidées par un État ou une organisation régionale comme l'Union européenne)."
+  ],
+  "who": [
+   [
+    "Partisans des sanctions (ex. États-Unis, UE, ONU)",
+    "Ils les présentent comme un outil indispensable entre la diplomatie verbale et l'intervention militaire, permettant d'isoler un régime agresseur et d'élever le coût de ses actions."
+   ],
+   [
+    "Critiques et ONG humanitaires",
+    "Ils soulignent que les sanctions frappent souvent les populations civiles en provoquant inflation, pénuries alimentaires ou médicales, tandis que les dirigeants ciblés parviennent fréquemment à contourner les restrictions."
+   ]
+  ],
+  "debate": [
+   "Les sanctions « ciblées » (visant des individus ou entreprises précises) parviennent-elles à épargner les populations locales par rapport aux embargos généraux ?",
+   "L'efficacité des sanctions est contestée par plusieurs recherches empiriques qui montrent qu'elles modifient rarement le comportement des régimes autoritaires à court terme.",
+   "La légitimité des sanctions unilatérales et de leur application extraterritoriale fait l'objet de contestations juridiques et politiques à l'échelle internationale."
+  ],
+  "quiz": [
+   {
+    "q": "Quel est l'objectif initial des sanctions économiques ciblées dites « intelligentes » ?",
+    "o": [
+     "Affamer la population pour provoquer une révolte.",
+     "Toucher directement les responsables politiques et économiques sans pénaliser toute la population.",
+     "Remplacer définitivement toutes les institutions financières internationales."
+    ],
+    "a": 1,
+    "w": "Les sanctions ciblées (gels d'avoirs, interdictions de voyager) ont été conçues pour réduire l'impact humanitaire sur la population civile."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Sanction économique",
+    "https://fr.wikipedia.org/wiki/Sanction_%C3%A9conomique"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "tournesols-suivent-soleil",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les tournesols suivent le Soleil toute leur vie",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "tournesol",
+   "héliotropisme",
+   "botanique",
+   "soleil",
+   "plante"
+  ],
+  "hook": "On imagine souvent les grands champs de tournesols mûrs pivotant au fil de la journée pour ne jamais quitter le Soleil des yeux. En réalité, ce mouvement s'arrête à l'âge adulte.",
+  "core": [
+   "Pendant leur croissance, les jeunes bourgeons de tournesol suivent effectivement le trajet du Soleil de l'est vers l'ouest : ce phénomène s'appelle l'héliotropisme.",
+   "Cette rotation quotidienne est provoquée par une croissance inégale de la tige, stimulée par des hormones végétales sensibles à la lumière.",
+   "Cependant, dès que la fleur s'épanouit complètement et atteint sa maturité, la tige se rigidifie et le mouvement s'arrête.",
+   "Les tournesols adultes s'immobilisent alors définitivement, la tête tournée vers l'est."
+  ],
+  "ex": "Rester immobile vers l'est offre un avantage thermique : au lever du jour, la fleur se réchauffe plus vite, ce qui attire davantage d'insectes pollinisateurs comme les abeilles.",
+  "deep": "Des chercheurs de l'Université de Californie à Davis ont montré en 2016 que l'héliotropisme des jeunes tournesols s'appuie sur une horloge circadienne interne. Même placés sous une lumière artificielle continue, les jeunes plants conservent leur rythme d'aller-retour quotidien pendant quelques jours.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Vers quelle direction les tournesols adultes restent-ils fixés ?",
+    "o": [
+     "Vers l'est",
+     "Vers l'ouest",
+     "Vers le nord"
+    ],
+    "a": 0,
+    "w": "À l'âge adulte, le tournesol arrête de suivre le Soleil et reste figé vers l'est pour capter les premiers rayons du matin."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Tournesol",
+    "https://fr.wikipedia.org/wiki/Tournesol"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "mercure-retrograde-explication",
+  "cat": "astro",
+  "fmt": "lecon",
+  "title": "Pourquoi accuse-t-on Mercure rétrograde ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Mercure rétrograde",
+   "illusion d'optique",
+   "astronomie",
+   "astrologie",
+   "mouvement rétrograde"
+  ],
+  "hook": "Un bug informatique, un train en retard ou un SMS envoyé au mauvais destinataire ? Beaucoup accusent Mercure de « rétrograder ».",
+  "core": [
+   "En astronomie, le mouvement rétrograde de Mercure n'est qu'une illusion d'optique observée depuis la Terre.",
+   "Mercure tourne autour du Soleil en 88 jours seulement, contre 365 pour la Terre, ce qui lui fait boucler son orbite plus vite.",
+   "Au moment où la Terre, plus lente, dépasse Mercure sur son orbite intérieure, Mercure semble ralentir, s'arrêter et repartir en arrière dans le ciel nocturne."
+  ],
+  "ex": "C'est le même effet que lorsque tu es dans un train rapide et que tu doubles un train plus lent : pendant le dépassement, le train plus lent donne l'impression visuelle de reculer.",
+  "deep": "En astrologie, Mercure symbolise les échanges, la logique et les déplacements. La tradition populaire lui attribue donc des ratés de communication 3 à 4 fois par an, lors de ces phases de dépassement. Cependant, aucune étude scientifique n'a établi de corrélation entre la position de Mercure et les imprévus du quotidien.",
+  "quiz": [
+   {
+    "q": "Qu'est-ce que le phénomène de Mercure rétrograde sur le plan astronomique ?",
+    "o": [
+     "Un changement réel du sens de rotation de la planète",
+     "Une illusion d'optique due à la vitesse respective des planètes",
+     "Un alignement exceptionnel qui n'arrive qu'une fois par siècle"
+    ],
+    "a": 1,
+    "w": "Mercure continue toujours sa trajectoire normale ; c'est un effet de perspective depuis la Terre."
+   },
+   {
+    "q": "Combien de fois par an Mercure donne-t-elle l'impression de rétrograder ?",
+    "o": [
+     "1 fois par an",
+     "3 à 4 fois par an",
+     "Tous les mois"
+    ],
+    "a": 1,
+    "w": "En raison de la différence de période orbitale entre la Terre et Mercure, ce phénomène d'optique survient 3 à 4 fois par an."
+   }
+  ],
+  "src": [
+   [
+    "Article « Mouvement rétrograde », Wikipédia",
+    "https://fr.wikipedia.org/wiki/Mouvement_r%C3%A9trograde"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "marie-antoinette-brioche",
+  "cat": "histoire",
+  "fmt": "vrai-faux",
+  "title": "Marie-Antoinette a-t-elle dit « Qu'ils mangent de la brioche » ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Marie-Antoinette",
+   "Révolution française",
+   "idées reçues",
+   "histoire",
+   "Rousseau"
+  ],
+  "hook": "Cette phrase est souvent attribuée à la reine de France pour illustrer la perception d'un décalage entre la cour et la misère du peuple. Pourtant, aucun document historique ne confirme qu'elle l'a prononcée.",
+  "core": [
+   "La formule apparaît pour la première fois dans les « Confessions » de Jean-Jacques Rousseau, rédigées entre 1765 et 1767.",
+   "Rousseau y attribue cette réflexion à une « grande princesse » anonyme qui suggérait de donner de la brioche aux paysans manquant de pain.",
+   "Lorsque Rousseau rédige ce passage, Marie-Antoinette est encore enfant et vit à Vienne. Elle n'arrive en France qu'en 1770."
+  ],
+  "ex": "La citation n'est associée explicitement à Marie-Antoinette qu'au XIXe siècle, notamment sous la plume du journaliste Alphonse Karr dans la revue « Les Guêpes » en 1843.",
+  "deep": "Selon plusieurs historiens, lors de la crise des subsistances de 1775, les lettres de Marie-Antoinette à sa famille témoignaient au contraire d'une attention portée aux difficultés de ravitaillement du peuple.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Où cette célèbre citation apparaît-elle pour la première fois ?",
+    "o": [
+     "Dans un discours à l'Assemblée nationale en 1789",
+     "Dans « Les Confessions » de Jean-Jacques Rousseau",
+     "Dans les mémoires d'un courtisan de Versailles"
+    ],
+    "a": 1,
+    "w": "Elle est rédigée par Jean-Jacques Rousseau alors que Marie-Antoinette était encore enfant et résidait en Autriche."
+   }
+  ],
+  "src": [
+   [
+    "Château de Versailles — Marie-Antoinette",
+    "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/marie-antoinette"
+   ],
+   [
+    "Wikipédia — Qu'ils mangent de la brioche !",
+    "https://fr.wikipedia.org/wiki/Qu%27ils_mangent_de_la_brioche_%21"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "pourquoi-prix-billet-train-varie",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Pourquoi le prix d'un billet de train varie-t-il d'une heure à l'autre ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "yield management",
+   "tarification dynamique",
+   "billet de train",
+   "offre et demande",
+   "transport"
+  ],
+  "hook": "Tu as sûrement déjà remarqué qu'un même trajet en TGV peut coûter 25 € le matin et 90 € le soir. Pourquoi une telle variation ?",
+  "core": [
+   "Ce système d'ajustement s'appelle la tarification dynamique, ou yield management.",
+   "Son principe consiste à modifier les prix en temps réel selon la demande estimée et le nombre de sièges encore disponibles dans la rame.",
+   "L'objectif des compagnies ferroviaires est de maximiser le remplissage des trains et le chiffre d'affaires global en adaptant le prix à la disposition à payer de chaque voyageur."
+  ],
+  "ex": "Un trajet un mardi après-midi peu demandé coûtera très peu cher pour inciter des voyageurs à remplir le train, tandis qu'un départ un vendredi à 18h verra ses tarifs s'envoler car la demande y est naturellement très forte.",
+  "deep": "Inventée par les compagnies aériennes américaines dans les années 1970 après la déréglementation du secteur, la tarification dynamique a été adoptée par la SNCF à la fin des années 1980 et s'étend aujourd'hui aux hôtels, aux VTC et même à certains événements culturels.",
+  "quiz": [
+   {
+    "q": "Quel est l'objectif principal du yield management pour un transporteur ?",
+    "o": [
+     "Garantir un prix identique pour tous les passagers",
+     "Maximiser les recettes et le taux d'occupation des trains",
+     "Sanctionner les voyageurs qui s'y prennent à la dernière minute"
+    ],
+    "a": 1,
+    "w": "La tarification dynamique adapte le prix à l'offre et la demande pour optimiser les revenus et éviter que les trains ne circulent à vide."
+   },
+   {
+    "q": "Dans quel secteur ce système de tarification a-t-il été utilisé pour la première fois ?",
+    "o": [
+     "Le secteur aérien",
+     "Le secteur ferroviaire",
+     "L'hôtellerie de luxe"
+    ],
+    "a": 0,
+    "w": "Le yield management est né dans les compagnies aériennes américaines au cours des années 1970 avant de s'étendre aux autres modes de transport."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Yield management",
+    "https://fr.wikipedia.org/wiki/Yield_management"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "ocean-pacifique-retrecissement",
+  "cat": "geographie",
+  "fmt": "vrai-faux",
+  "title": "L'océan Pacifique est en train de rétrécir",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "océan pacifique",
+   "tectonique des plaques",
+   "subduction",
+   "océan atlantique",
+   "géologie"
+  ],
+  "hook": "Bien qu'il soit le plus grand océan de la Terre, le Pacifique perd de la superficie chaque année.",
+  "core": [
+   "La croûte terrestre est divisée en plaques tectoniques qui bougent en permanence.",
+   "Au bord du Pacifique, le fond océanique s'enfonce sous les plaques continentales voisines : c'est le phénomène de subduction, qui forme la « Ceinture de feu ».",
+   "À l'inverse, l'océan Atlantique s'élargit grâce à sa dorsale médiane qui produit continuellement de la nouvelle croûte terrestre.",
+   "Ce processus grignote lentement le Pacifique, dont la superficie diminue au profit des océans Atlantique et Indien."
+  ],
+  "ex": "Le Pacifique rétrécit d'environ 2 à 3 centimètres par an (estimation), ce qui équivaut à peu près à la vitesse de pousse de nos ongles.",
+  "deep": "Selon certaines modélisations, le Pacifique pourrait fortement se réduire, voire disparaître, dans 200 à 300 millions d'années (estimation), ce qui ferait partie d'une hypothèse de formation d'un futur supercontinent (parfois appelé Amasia).",
+  "verdict": "VRAI",
+  "quiz": [
+   {
+    "q": "Quel phénomène géologique explique le rétrécissement du Pacifique ?",
+    "o": [
+     "L'évaporation excessive de l'eau",
+     "La subduction des plaques tectoniques",
+     "La fonte des glaces polaires"
+    ],
+    "a": 1,
+    "w": "Le fond du Pacifique glisse sous les continents voisins lors du phénomène de subduction, ce qui réduit sa surface."
+   }
+  ],
+  "src": [
+   [
+    "USGS — Understanding plate motions",
+    "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+   ],
+   [
+    "NOAA National Ocean Service",
+    "https://oceanservice.noaa.gov/"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "baguette-chef-orchestre",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi les chefs d'orchestre utilisent-ils une baguette ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "musique",
+   "orchestre",
+   "chef d'orchestre",
+   "baguette",
+   "direction"
+  ],
+  "hook": "As-tu déjà remarqué ce fin bâton que tient le chef d'orchestre entre ses doigts pour guider les musiciens ?",
+  "core": [
+   "La baguette du chef d'orchestre sert avant tout à amplifier et à rendre visible le mouvement des mains pour l'ensemble des musiciens.",
+   "Elle permet de battre la mesure avec précision et d'indiquer les départs, les nuances et le tempo à des ensembles parfois très grands.",
+   "Historiquement, la direction musicale s'est d'abord faite avec des rouleaux de papier, des cannes ou même en frappant le sol avec un bâton lourd."
+  ],
+  "ex": "Au XVIIe siècle, le compositeur Jean-Baptiste Lully dirigeait ses musiciens en frappant une lourde canne en bois sur le sol, ce qui finit par lui causer une blessure mortelle au pied.",
+  "deep": "L'usage de la baguette légère et fine telle qu'on la connaît s'est généralisé au XIXe siècle, à mesure que les orchestres grandissaient et que les salles de concert devenaient plus vastes. Certains chefs préfèrent aujourd'hui s'en passer et diriger uniquement à mains nues pour plus de souplesse.",
+  "quiz": [
+   {
+    "q": "Quel est le principal rôle pratique de la baguette du chef d'orchestre ?",
+    "o": [
+     "Faire du bruit pour couvrir les instruments",
+     "Rendre les mouvements des mains plus visibles pour les musiciens",
+     "Donner le ton exact en vibrant comme un diapason"
+    ],
+    "a": 1,
+    "w": "La baguette prolonge la main du chef pour que tous les musiciens, même au fond de l'orchestre, voient bien les mouvements."
+   },
+   {
+    "q": "Tous les chefs d'orchestre modernes utilisent-ils obligatoirement une baguette ?",
+    "o": [
+     "Oui, c'est une règle stricte imposée aux conservatoires",
+     "Non, certains choisissent de diriger uniquement avec leurs mains",
+     "Non, ils utilisent uniquement des gants lumineux"
+    ],
+    "a": 1,
+    "w": "Certains chefs réputés dirigent à mains nues pour privilégier la fluidité et l'expressivité de leurs gestes."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Chef d'orchestre",
+    "https://www.universalis.fr/encyclopedie/chef-d-orchestre/"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "le-dilemme-du-tramway",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Le dilemme du tramway : que choisiriez-vous ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "dilemme du tramway",
+   "éthique",
+   "morale",
+   "philosophie",
+   "utilitarisme"
+  ],
+  "hook": "Un tramway fou fonce vers cinq personnes attachées sur la voie. Si vous tirez un levier, il change de direction mais tue une personne seule sur l'autre voie. Que faites-vous ?",
+  "core": [
+   "Imaginée par la philosophe Philippa Foot en 1967, cette expérience de pensée interroge nos choix face à des situations morales impossibles.",
+   "L'approche utilitariste (ou conséquentialiste) choisit de tirer le levier pour minimiser les pertes : sauver cinq vies au prix d'une seule.",
+   "L'approche déontologique refuse de tuer intentionnellement un innocent, estimant que certaines règles morales ne doivent jamais être transgressées."
+  ],
+  "ex": "Dans la version classique, tirer le levier semble évident pour beaucoup. Mais dans une variante où il faut pousser une personne du haut d'un pont pour bloquer le tramway, l'action répugne beaucoup plus, alors que le résultat arithmétique est le même.",
+  "deep": "Ce dilemme est devenu un outil précieux en neurosciences et en intelligence artificielle, notamment pour programmer les choix éthiques des futurs véhicules autonomes.",
+  "quiz": [
+   {
+    "q": "Que cherche à illustrer le dilemme du tramway en philosophie ?",
+    "o": [
+     "Le fonctionnement technique des transports ferroviaires",
+     "Nos contradictions et nos choix face à des conflits moraux",
+     "La supériorité absolue de la science sur la morale"
+    ],
+    "a": 1,
+    "w": "Cette expérience de pensée met en lumière les tensions entre différentes théories éthiques, comme l'utilitarisme et la déontologie."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Stanford de Philosophie — Philippa Foot",
+    "https://plato.stanford.edu/"
+   ]
+  ],
+  "created": "2026-12-25"
+ },
+ {
+  "id": "origine-et-role-des-gestes-dans-la-parole",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "D'où viennent les gestes que nous faisons tous en parlant ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "communication non verbale",
+   "gestes co-verbaux",
+   "linguistique",
+   "cognition",
+   "universalité"
+  ],
+  "hook": "As-tu remarqué que tu continues souvent à faire des gestes avec tes mains, même quand tu es au téléphone et que personne ne te voit ?",
+  "core": [
+   "Les gestes co-verbaux sont les mouvements des mains et du corps qui accompagnent naturellement notre discours parlé.",
+   "Contrairement à la langue des signes, ces gestes ne constituent pas une langue autonome, mais forment un système indissociable avec la parole.",
+   "Les recherches en psycholinguistique montrent que ces mouvements aident à la conceptualisation des idées avant même qu'elles ne soient formulées en mots.",
+   "Même les personnes aveugles de naissance utilisent des gestes lorsqu'elles parlent à d'autres personnes, ce qui suggère un lien profond entre pensée et mouvement."
+  ],
+  "ex": "Quand tu expliques à quelqu'un qu'un objet est grand, tes mains s'écartent machinalement pour illustrer cette dimension en même temps que tu prononces le mot.",
+  "deep": "Certains linguistes soutiennent que la parole et le geste proviennent d'un même système de production du sens, et suggèrent que la synchronisation entre geste et rythme de la voix pourrait être universelle, même si les formes varient selon les cultures.",
+  "quiz": [
+   {
+    "q": "Que sont les gestes co-verbaux ?",
+    "o": [
+     "Des mouvements qui accompagnent naturellement notre discours parlé",
+     "Une langue des signes complète utilisée par les entendants",
+     "Des mouvements volontaires uniquement réservés au théâtre"
+    ],
+    "a": 0,
+    "w": "Ces gestes naissent en même temps que la parole pour aider à exprimer et structurer notre pensée."
+   },
+   {
+    "q": "Est-ce que les personnes aveugles de naissance font des gestes en parlant ?",
+    "o": [
+     "Oui, elles utilisent des gestes similaires aux voyants",
+     "Non, aucun geste n'est observé",
+     "Uniquement si elles ont déjà vu des gestes dans leur vie"
+    ],
+    "a": 0,
+    "w": "Les recherches montrent qu'elles gesticulent en parlant, ce qui appuie l'idée d'un lien profond entre la pensée et le mouvement corporel."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis",
+    "https://www.universalis.fr/"
+   ],
+   [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Main_Page"
+   ]
+  ],
+  "created": "2026-12-25"
+ }
+]

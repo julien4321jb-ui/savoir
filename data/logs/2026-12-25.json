@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-25",
+ "runs": [
+  {
+   "date": "2026-12-25",
+   "started": "2026-12-25T08:18:11.804Z",
+   "finished": "2026-12-25T08:35:54.327Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 12,
+   "rejected": 1,
+   "notes": [
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : quota épuisé, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Avaler un chewing-gum met 7 ans à être digéré",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Chewing-gum",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "chewing-gum-7-ans-digestion"
+    },
+    {
+     "cat": "tech",
+     "title": "Pourquoi les gants ne fonctionnent pas sur nos écrans ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/%C3%89cran_tactile",
+       "ok": true
+      },
+      {
+       "url": "https://www.britannica.com/technology/touch-screen",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "ecrans-tactiles-capacitifs-doigts"
+    },
+    {
+     "cat": "maths",
+     "title": "Salaire moyen ou salaire médian : quelle différence ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.insee.fr",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "salaire-moyen-vs-median"
+    },
+    {
+     "cat": "geo",
+     "title": "Sanctions économiques : outil de paix ou punition collective ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.un.org/securitycouncil/fr/sanctions/information",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Sanction_%C3%A9conomique",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "sanctions-economiques-efficacite-impact"
+    },
+    {
+     "cat": "nature",
+     "title": "Les tournesols suivent le Soleil toute leur vie",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Tournesol",
+       "ok": true
+      },
+      {
+       "url": "https://www.science.org/doi/10.1126/science.aaf9705",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "tournesols-suivent-soleil"
+    },
+    {
+     "cat": "astro",
+     "title": "Pourquoi accuse-t-on Mercure rétrograde ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Mouvement_r%C3%A9trograde",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "mercure-retrograde-explication"
+    },
+    {
+     "cat": "histoire",
+     "title": "Marie-Antoinette a-t-elle dit « Qu'ils mangent de la brioche » ?",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/marie-antoinette",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Qu%27ils_mangent_de_la_brioche_%21",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "marie-antoinette-brioche"
+    },
+    {
+     "cat": "economie",
+     "title": "Pourquoi le prix d'un billet de train varie-t-il d'une heure à l'autre ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Yield_management",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-prix-billet-train-varie"
+    },
+    {
+     "cat": "geographie",
+     "title": "L'océan Pacifique est en train de rétrécir",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+       "ok": true
+      },
+      {
+       "url": "https://oceanservice.noaa.gov/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "ocean-pacifique-retrecissement"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi ressent-on un « cerveau congelé » en mangeant de la glace ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/C%C3%A9phal%C3%A9e_de_glace",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "La source citée est la page d'accueil de Wikipédia, qui ne pointe pas directement vers l'article traitant du phénomène de « cerveau congelé » (ex. article \"Céphalée de glace\" ou \"Brain freeze\")."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi les chefs d'orchestre utilisent-ils une baguette ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/chef-d-orchestre/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "baguette-chef-orchestre"
+    },
+    {
+     "cat": "philo",
+     "title": "Le dilemme du tramway : que choisiriez-vous ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "le-dilemme-du-tramway"
+    },
+    {
+     "cat": "langues",
+     "title": "D'où viennent les gestes que nous faisons tous en parlant ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Main_Page",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Les sources indiquées (page d'accueil d'Encyclopædia Universalis et Wikipedia Main Page) sont trop générales et ne couvrent pas le sujet des gestes co‑verbaux.",
+       "La phrase sur la possible universalité du synchronisme geste‑voix est présentée comme une hypothèse sans préciser qu’il s’agit d’un débat scientifique."
+      ]
+     },
+     "corrected": true,
+     "id": "origine-et-role-des-gestes-dans-la-parole",
+     "minorLeft": true
+    }
+   ],
+   "calls": 56,
+   "failedCalls": 5
+  }
+ ]
+}

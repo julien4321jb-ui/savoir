@@ -1382,5 +1382,149 @@
    "pronoms",
    "linguistique"
   ]
+ },
+ {
+  "id": "chewing-gum-7-ans-digestion",
+  "cat": "science",
+  "title": "Avaler un chewing-gum met 7 ans à être digéré",
+  "keywords": [
+   "chewing-gum",
+   "digestion",
+   "estomac",
+   "mythe",
+   "corps humain"
+  ]
+ },
+ {
+  "id": "ecrans-tactiles-capacitifs-doigts",
+  "cat": "tech",
+  "title": "Pourquoi les gants ne fonctionnent pas sur nos écrans ?",
+  "keywords": [
+   "écran tactile",
+   "capacitif",
+   "conductivité",
+   "électricité",
+   "smartphone"
+  ]
+ },
+ {
+  "id": "salaire-moyen-vs-median",
+  "cat": "maths",
+  "title": "Salaire moyen ou salaire médian : quelle différence ?",
+  "keywords": [
+   "salaire moyen",
+   "salaire médian",
+   "statistiques",
+   "INSEE",
+   "inégalités"
+  ]
+ },
+ {
+  "id": "sanctions-economiques-efficacite-impact",
+  "cat": "geo",
+  "title": "Sanctions économiques : outil de paix ou punition collective ?",
+  "keywords": [
+   "sanctions économiques",
+   "embargo",
+   "droit international",
+   "ONU",
+   "diplomatie"
+  ]
+ },
+ {
+  "id": "tournesols-suivent-soleil",
+  "cat": "nature",
+  "title": "Les tournesols suivent le Soleil toute leur vie",
+  "keywords": [
+   "tournesol",
+   "héliotropisme",
+   "botanique",
+   "soleil",
+   "plante"
+  ]
+ },
+ {
+  "id": "mercure-retrograde-explication",
+  "cat": "astro",
+  "title": "Pourquoi accuse-t-on Mercure rétrograde ?",
+  "keywords": [
+   "Mercure rétrograde",
+   "illusion d'optique",
+   "astronomie",
+   "astrologie",
+   "mouvement rétrograde"
+  ]
+ },
+ {
+  "id": "marie-antoinette-brioche",
+  "cat": "histoire",
+  "title": "Marie-Antoinette a-t-elle dit « Qu'ils mangent de la brioche » ?",
+  "keywords": [
+   "Marie-Antoinette",
+   "Révolution française",
+   "idées reçues",
+   "histoire",
+   "Rousseau"
+  ]
+ },
+ {
+  "id": "pourquoi-prix-billet-train-varie",
+  "cat": "economie",
+  "title": "Pourquoi le prix d'un billet de train varie-t-il d'une heure à l'autre ?",
+  "keywords": [
+   "yield management",
+   "tarification dynamique",
+   "billet de train",
+   "offre et demande",
+   "transport"
+  ]
+ },
+ {
+  "id": "ocean-pacifique-retrecissement",
+  "cat": "geographie",
+  "title": "L'océan Pacifique est en train de rétrécir",
+  "keywords": [
+   "océan pacifique",
+   "tectonique des plaques",
+   "subduction",
+   "océan atlantique",
+   "géologie"
+  ]
+ },
+ {
+  "id": "baguette-chef-orchestre",
+  "cat": "arts",
+  "title": "Pourquoi les chefs d'orchestre utilisent-ils une baguette ?",
+  "keywords": [
+   "musique",
+   "orchestre",
+   "chef d'orchestre",
+   "baguette",
+   "direction"
+  ]
+ },
+ {
+  "id": "le-dilemme-du-tramway",
+  "cat": "philo",
+  "title": "Le dilemme du tramway : que choisiriez-vous ?",
+  "keywords": [
+   "dilemme du tramway",
+   "éthique",
+   "morale",
+   "philosophie",
+   "utilitarisme"
+  ]
+ },
+ {
+  "id": "origine-et-role-des-gestes-dans-la-parole",
+  "cat": "langues",
+  "title": "D'où viennent les gestes que nous faisons tous en parlant ?",
+  "keywords": [
+   "communication non verbale",
+   "gestes co-verbaux",
+   "linguistique",
+   "cognition",
+   "universalité"
+  ]
  }
 ]

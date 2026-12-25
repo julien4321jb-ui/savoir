@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-24-116",
+ "rev": "2026-12-25-128",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -40,6 +40,10 @@
   {
    "f": "2026-12-24.json",
    "n": 13
+  },
+  {
+   "f": "2026-12-25.json",
+   "n": 12
   }
  ],
  "cards": [
@@ -970,6 +974,102 @@
    "title": "Pourquoi dit-on « il pleut » alors que « il » ne désigne personne ?",
    "created": "2026-12-24",
    "file": "2026-12-24.json"
+  },
+  {
+   "id": "chewing-gum-7-ans-digestion",
+   "cat": "science",
+   "fmt": "vrai-faux",
+   "title": "Avaler un chewing-gum met 7 ans à être digéré",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "ecrans-tactiles-capacitifs-doigts",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Pourquoi les gants ne fonctionnent pas sur nos écrans ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "salaire-moyen-vs-median",
+   "cat": "maths",
+   "fmt": "comparaison",
+   "title": "Salaire moyen ou salaire médian : quelle différence ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "sanctions-economiques-efficacite-impact",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Sanctions économiques : outil de paix ou punition collective ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "tournesols-suivent-soleil",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les tournesols suivent le Soleil toute leur vie",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "mercure-retrograde-explication",
+   "cat": "astro",
+   "fmt": "lecon",
+   "title": "Pourquoi accuse-t-on Mercure rétrograde ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "marie-antoinette-brioche",
+   "cat": "histoire",
+   "fmt": "vrai-faux",
+   "title": "Marie-Antoinette a-t-elle dit « Qu'ils mangent de la brioche » ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "pourquoi-prix-billet-train-varie",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Pourquoi le prix d'un billet de train varie-t-il d'une heure à l'autre ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "ocean-pacifique-retrecissement",
+   "cat": "geographie",
+   "fmt": "vrai-faux",
+   "title": "L'océan Pacifique est en train de rétrécir",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "baguette-chef-orchestre",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi les chefs d'orchestre utilisent-ils une baguette ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "le-dilemme-du-tramway",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Le dilemme du tramway : que choisiriez-vous ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
+  },
+  {
+   "id": "origine-et-role-des-gestes-dans-la-parole",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "D'où viennent les gestes que nous faisons tous en parlant ?",
+   "created": "2026-12-25",
+   "file": "2026-12-25.json"
   }
  ]
 }

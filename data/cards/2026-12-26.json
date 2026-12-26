@@ -1,0 +1,627 @@
+[
+ {
+  "id": "comment-cafe-bloque-fatigue",
+  "cat": "science",
+  "fmt": "lecon",
+  "title": "Comment le café bloque-t-il la fatigue ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "caféine",
+   "adénosine",
+   "cerveau",
+   "fatigue",
+   "sommeil"
+  ],
+  "hook": "Tu te sens plus réveillé après une tasse de café, mais sais-tu que la caféine ne te donne aucune énergie réelle ? Elle se contente de masquer le signal de l'épuisement.",
+  "core": [
+   "Tout au long de la journée, ton cerveau accumule une molécule appelée adénosine.",
+   "En se fixant sur des récepteurs spécifiques, l'adénosine ralentit l'activité nerveuse et t'informe qu'il est temps de dormir.",
+   "La caféine a une structure chimique très proche de celle de l'adénosine.",
+   "En buvant du café, la caféine vient se fixer sur ces récepteurs et prend la place de l'adénosine, sans déclencher le signal de fatigue.",
+   "Privé du message de somnolence, ton cerveau reste en état d'éveil artificiel."
+  ],
+  "ex": "C'est comme le jeu des chaises musicales : la caféine prend le siège de l'adénosine. Tant que la caféine reste assise, l'adénosine attend debout sans pouvoir transmettre son signal.",
+  "deep": "Pendant que la caféine bloque les récepteurs, l'adénosine continue de s'accumuler en arrière-plan. Dès que la caféine est éliminée par ton organisme, toute cette adénosine se fixe d'un coup, provoquant un soudain « coup de pompe ».",
+  "quiz": [
+   {
+    "q": "Quelle molécule est directement masquée par la caféine dans le cerveau ?",
+    "o": [
+     "La dopamine",
+     "L'adénosine",
+     "La mélatonine"
+    ],
+    "a": 1,
+    "w": "La caféine prend la place de l'adénosine sur ses récepteurs pour bloquer le signal de fatigue."
+   },
+   {
+    "q": "Pourquoi ressent-on parfois un fort « coup de pompe » après l'effet du café ?",
+    "o": [
+     "L'adénosine accumulée pendant ce temps se fixe brutalement sur les récepteurs libres",
+     "La caféine détruit les réserves de sucre dans le sang",
+     "Le cerveau manque soudainement d'oxygène"
+    ],
+    "a": 0,
+    "w": "Pendant que la caféine bloquait les récepteurs, l'adénosine a continué de se stocker et arrive en masse une fois la caféine éliminée."
+   }
+  ],
+  "src": [
+   [
+    "Inserm — Sommeil",
+    "https://www.inserm.fr/dossier/sommeil/"
+   ],
+   [
+    "Wikipédia — Caféine",
+    "https://fr.wikipedia.org/wiki/Caf%C3%A9ine"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "fonctionnement-qr-code",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment un QR code stocke des informations ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "QR code",
+   "binaire",
+   "code-barres",
+   "technologie",
+   "pixel"
+  ],
+  "hook": "Un simple dessin géométrique noir et blanc peut t'ouvrir un site web en un clin d'œil. Mais comment des données s'y cachent-elles ?",
+  "core": [
+   "Le QR code (« Quick Response ») est une évolution du code-barres classique, mais structuré en deux dimensions : en hauteur et en largeur.",
+   "Chaque carré noir ou blanc est appelé un « module » et représente du langage informatique binaire : le noir vaut 1 et le blanc vaut 0.",
+   "Trois grands carrés identiques situés dans les coins permettent à ton smartphone de repérer instantanément l'orientation du code, quel que soit l'angle.",
+   "L'information (texte, lien web, Wi-Fi) est convertie en une longue suite de 0 et de 1, puis dessinée sous forme de grille selon un schéma standardisé."
+  ],
+  "ex": "Une simple adresse web comme « wikipedia.org » est traduite en une séquence binaire, puis représentée visuellement dans une grille carrée de modules noirs et blancs.",
+  "deep": "Les QR codes intègrent la correction d'erreur (algorithme Reed-Solomon). Grâce à cette technologie, le code reste parfaitement lisible par ton smartphone même s'il est endommagé, déchiré ou taché jusqu'à 30 % de sa surface.",
+  "quiz": [
+   {
+    "q": "Que représentent visuellement les carrés noirs et blancs d'un QR code ?",
+    "o": [
+     "Des couleurs compressées",
+     "Du langage binaire (des 0 et des 1)",
+     "Des lettres de l'alphabet miniature"
+    ],
+    "a": 1,
+    "w": "Chaque carré est un module informatique : le noir vaut 1 et le blanc vaut 0, la base du code binaire."
+   },
+   {
+    "q": "À quoi servent les trois grands carrés situés dans les coins d'un QR code ?",
+    "o": [
+     "À stocker le nom du créateur du code",
+     "À indiquer l'orientation du code pour le scanner dans n'importe quel sens",
+     "À mesurer la vitesse de ta connexion Internet"
+    ],
+    "a": 1,
+    "w": "Ces trois repères visuels permettent à la caméra de savoir où est le haut et le bas du code, même s'il est tenu de travers."
+   }
+  ],
+  "src": [
+   [
+    "DENSO WAVE — History of QR Code",
+    "https://www.qrcode.com/en/history/"
+   ],
+   [
+    "Wikipédia — Code QR",
+    "https://fr.wikipedia.org/wiki/Code_QR"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "paradoxe-cote-bretonne-fractales",
+  "cat": "maths",
+  "fmt": "lecon",
+  "title": "Pourquoi il est impossible de mesurer la côte bretonne",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "maths",
+   "fractales",
+   "geometrie",
+   "bretagne",
+   "mandelbrot"
+  ],
+  "hook": "Savais-tu que la longueur de la côte bretonne dépend uniquement de la taille de ton mètre ruban ?",
+  "core": [
+   "Quand on mesure une côte avec une grande règle de 100 kilomètres, on saute beaucoup de petites baies, de criques et de rochers.",
+   "Si tu prends une règle plus petite, de 1 kilomètre, tu suis tous ces détours, ce qui rallonge la distance totale.",
+   "En réduisant encore l'outil de mesure jusqu'au niveau des grains de sable, le périmètre calculé augmente sans cesse.",
+   "Ce phénomène s'appelle le paradoxe du littoral : plus ton outil est précis, plus la longueur mesurée tend vers l'infini."
+  ],
+  "ex": "Sur une carte générale à petite échelle, le littoral breton est évalué à environ 1 100 km (estimation). En intégrant toutes les découpures rocheuses sur des tracés plus détaillés, la longueur mesurée dépasse 2 700 km (estimation).",
+  "deep": "Ce paradoxe a inspiré le mathématicien Benoît Mandelbrot en 1967 pour développer la géométrie fractale, qui étudie les formes complexes se répétant à différentes échelles.",
+  "quiz": [
+   {
+    "q": "Que se passe-t-il quand on utilise un outil de mesure de plus en plus petit sur une côte rocheuse ?",
+    "o": [
+     "La longueur mesurée diminue",
+     "La longueur mesurée augmente",
+     "La longueur ne change pas"
+    ],
+    "a": 1,
+    "w": "Un outil plus petit prend en compte les moindres détours et virages de la côte, ce qui rallonge le résultat final."
+   },
+   {
+    "q": "Quel domaine des mathématiques s'est développé grâce à l'étude de ce paradoxe ?",
+    "o": [
+     "La géométrie fractale",
+     "L'algèbre linéaire",
+     "Les statistiques"
+    ],
+    "a": 0,
+    "w": "Benoît Mandelbrot s'est appuyé sur le paradoxe du littoral pour formaliser les objets fractals."
+   }
+  ],
+  "src": [
+   [
+    "Paradoxe du littoral — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Paradoxe_du_littoral"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "detroit-de-malacca-geopolitique",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Détroit de Malacca : le goulot d'étranglement du commerce mondial",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "Détroit de Malacca",
+   "Chine",
+   "États-Unis",
+   "commerce maritime",
+   "géopolitique"
+  ],
+  "hook": "Long d'environ 800 kilomètres entre la péninsule malaise et l'île de Sumatra, le détroit de Malacca voit passer près du quart du commerce maritime mondial.",
+  "facts": [
+   "Situé entre l'Indonésie, la Malaisie et Singapour, le détroit de Malacca relie l'océan Indien à la mer de Chine méridionale.",
+   "Plus de 80 000 navires y transitent chaque année, transportant environ 25 % des marchandises échangées dans le monde et une part majeure du pétrole à destination de l'Asie de l'Est.",
+   "Selon la Convention des Nations unies sur il droit de la mer (UNCLOS), le détroit bénéficie du régime du passage en transit, garantissant la libre circulation des navires marchands et militaires."
+  ],
+  "who": [
+   [
+    "États riverains (Indonésie, Malaisie, Singapour)",
+    "Ils revendiquent la souveraineté sur leurs eaux territoriales et soutiennent que la sécurité du détroit relève de leur responsabilité propre, refusant une présence militaire permanente de puissances extérieures."
+   ],
+   [
+    "Chine",
+    "Fortement dépendante de ce passage pour plus de 70 % de ses approvisionnements en pétrole (concept du « dilemme de Malacca »), elle craint un blocus en cas de conflit et cherche à sécuriser la zone tout en créant des routes alternatives."
+   ],
+   [
+    "États-Unis",
+    "Ils défendent une interprétation stricte de la liberté de navigation pour maintenir la présence de la marine américaine dans l'espace indo-pacifique et rassurer leurs alliés régionaux."
+   ]
+  ],
+  "debate": [
+   "Jusqu'où les puissances globales peuvent-elles intervenir pour lutter contre la piraterie ou sécuriser le trafic sans violer la souveraineté des pays riverains ?",
+   "Le risque d'un blocus militaire du détroit lors d'une crise régionale justifie-t-il la présence navale accrue de pays tiers ?",
+   "Les voies de contournement terrestres ou maritimes (comme les pipelines en Birmanie ou le projet de canal en Thaïlande) sont-elles crédibles pour réduire cette dépendance stratégique ?"
+  ],
+  "quiz": [
+   {
+    "q": "Qu'appelle-t-on le « dilemme de Malacca » pour la Chine ?",
+    "o": [
+     "Sa dépendance énergétique envers une voie maritime vulnérable qu'elle ne contrôle pas.",
+     "Un différend frontalier territorial qui l'oppose à la Malaisie.",
+     "Le coût élevé des péages maritimes imposés par Singapour."
+    ],
+    "a": 0,
+    "w": "La Chine dépend du détroit pour l'essentiel de ses importations de pétrole et redoute qu'une puissance rivale puisse fermer ce passage en cas de crise."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Détroit de Malacca",
+    "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Malacca"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "hibernation-vs-hivernation",
+  "cat": "nature",
+  "fmt": "comparaison",
+  "title": "Hibernation et hivernation : quelle différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "hibernation",
+   "hivernation",
+   "ours",
+   "marmotte",
+   "métabolisme",
+   "vocabulaire"
+  ],
+  "hook": "L'ours hiberne-t-il vraiment ? On entend souvent dire qu'il « hiverne », mais que dit réellement la biologie ?",
+  "core": [
+   "Pour la communauté scientifique, le seul terme physiologique officiel est l'hibernation.",
+   "Le mot « hivernation » est un usage du langage courant apparu pour marquer la différence entre la léthargie profonde de la marmotte et le sommeil plus réactif de l'ours.",
+   "La biologie ne classe pas ces états dans deux catégories distinctes, mais considère l'hibernation comme un continuum d'adaptations métaboliques au froid."
+  ],
+  "ex": "Pendant son hibernation, la marmotte voit sa température chuter jusqu'à 5 °C et son cœur ralentir très fortement. L'ours hiberne aussi d'un point de vue biologique, mais conserve une température proche de la normale, ce qui lui permet de se réveiller très vite.",
+  "deep": "Chez l'ours, les scientifiques parlent parfois de « léthargie hivernale ». Bien qu'il hiberne physiologiquement (en arrêtant de s'alimenter et d'uriner), il conserve assez d'énergie pour allaiter ses petits dans la tanière.",
+  "cmp": [
+   [
+    "Hibernation",
+    "Terme scientifique officiel désignant le ralentissement métabolique des animaux en hiver (marmotte, chauve-souris, et scientifiquement l'ours)."
+   ],
+   [
+    "« Hivernation »",
+    "Usage populaire (non reconnu comme état physiologique distinct par les biologistes) employé pour décrire le sommeil plus léger de certains grands mammifères."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Pourquoi dit-on dans le langage courant que l'ours « hiverne » plutôt qu'il n'hiberne ?",
+    "o": [
+     "Il ne dort jamais pendant l'hiver",
+     "Sa température corporelle reste proche de son niveau normal",
+     "Son cœur s'arrête complètement de battre"
+    ],
+    "a": 1,
+    "w": "Sa température ne baisse que de quelques degrés, ce qui lui permet de se réveiller rapidement en cas de besoin."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Hibernation",
+    "https://fr.wikipedia.org/wiki/Hibernation"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "signe-solaire-vs-ascendant",
+  "cat": "astro",
+  "fmt": "comparaison",
+  "title": "Signe solaire et ascendant : quelle différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "astrologie",
+   "signe solaire",
+   "ascendant",
+   "thème astral",
+   "tradition"
+  ],
+  "hook": "Connais-tu ton « vrai » signe ? En astrologie, la date de naissance ne suffit pas : l'heure exacte de ta venue au monde modifie tout ton thème astral.",
+  "core": [
+   "Dans la tradition astrologique occidentale, le signe solaire dépend de la position du Soleil dans le zodiaque au moment de la naissance.",
+   "C'est le signe populaire du quotidien, déterminé uniquement par le jour et le mois de naissance.",
+   "L'ascendant désigne la constellation du zodiaque qui se levait à l'horizon est au moment et à l'endroit précis de la naissance.",
+   "Comme toute l'astrologie, ces concepts n'ont pas de validité scientifique et relèvent de la tradition symbolique."
+  ],
+  "ex": "Une personne née le 10 avril à 8h du matin a son signe solaire en Bélier, mais son ascendant peut être Taureau ou Gémeaux selon la minute exacte et la ville de naissance.",
+  "deep": "En raison de la rotation de la Terre sur son axe en 24 heures, l'ascendant change de signe environ toutes les deux heures. C'est pour cela que deux personnes nées le même jour peuvent avoir des ascendants totalement différents.",
+  "cmp": [
+   [
+    "Signe solaire",
+    "Déterminé par le jour et le mois de naissance, il indique dans quelle constellation du zodiaque se trouvait le Soleil (change environ une fois par mois)."
+   ],
+   [
+    "Ascendant",
+    "Calculé grâce à l'heure exacte et au lieu de naissance, il correspond au signe qui émergeait à l'horizon est à cet instant précis (change environ toutes les deux heures)."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Pourquoi l'heure exacte de naissance est-elle indispensable pour calculer l'ascendant ?",
+    "o": [
+     "Parce que le Soleil change de signe toutes les heures",
+     "Parce que la rotation de la Terre fait changer le signe à l'horizon environ toutes les 2 heures",
+     "Parce que l'ascendant ne dépend que de la position de la Lune"
+    ],
+    "a": 1,
+    "w": "En effectuant un tour complet sur elle-même en 24h, la Terre fait défiler les 12 signes du zodiaque à l'horizon est, soit un nouveau signe toutes les 2 heures environ."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis - Astrologie",
+    "https://www.universalis.fr/"
+   ],
+   [
+    "Wikipédia - Ascendant (astrologie)",
+    "https://fr.wikipedia.org/wiki/Ascendant_(astrologie)"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "pourquoi-se-serre-t-on-la-main",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "Pourquoi se serre-t-on la main pour se saluer ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "histoire",
+   "salutation",
+   "Antiquité",
+   "paix",
+   "tradition"
+  ],
+  "hook": "T'es-tu déjà demandé pourquoi ce simple geste physique était devenu le symbole universel de la salutation ? L'origine exacte de cette pratique reste toutefois incertaine et fait l'objet de plusieurs hypothèses.",
+  "core": [
+   "L'origine précise de la poignée de main n'est pas formellement établie par les historiens, qui proposent plusieurs explications pour en retracer l'évolution.",
+   "Selon une hypothèse répandue, tendre la main droite, celle qui tenait généralement l'épée ou la lance, pouvait servir à montrer aux arrivants qu'on ne portait pas d'arme visible.",
+   "D'après une autre théorie liée à des récits anciens, ce geste aurait pu symboliser le scellement d'une alliance ou la confiance mutuelle entre deux personnes.",
+   "Au fil des siècles, cette coutume s'est progressivement transformée en un simple signe de respect, d'accueil et de courtoisie dans de nombreuses cultures."
+  ],
+  "ex": "Aujourd'hui, ce geste reste le fondement des salutations professionnelles et diplomatiques, symbolisant par exemple un accord conclu (« serrer un marché »).",
+  "deep": "Certaines interprétations populaires suggèrent que le mouvement de haut en bas servait à faire tomber une arme cachée dans la manche, mais ces récits relèvent souvent de la tradition orale plutôt que de faits historiques attestés par des archives.",
+  "quiz": [
+   {
+    "q": "Que disent les historiens concernant l'origine de la poignée de main ?",
+    "o": [
+     "Qu'elle a été inventée précisément en l'an 500 av. J.-C. par les Romains",
+     "Qu'elle reste incertaine et fait l'objet de plusieurs hypothèses",
+     "Qu'elle servait uniquement à départager des duellistes"
+    ],
+    "a": 1,
+    "w": "L'origine exacte de la poignée de main n'est pas un fait établi et plusieurs théories coexistent."
+   },
+   {
+    "q": "Quelle est l'une des hypothèses fréquemment avancées sur ce geste ?",
+    "o": [
+     "Il permettait de prouver que l'on ne portait pas d'arme visible",
+     "Il servait à mesurer la température du corps",
+     "Il marquait obligatoirement la fin d'un traité de guerre"
+    ],
+    "a": 0,
+    "w": "Tendre la main droite, celle qui tenait les armes, est souvent évoquée comme un signe potentiel d'intentions pacifiques."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Poignée de main",
+    "https://fr.wikipedia.org/wiki/Poignée_de_main"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "pourquoi-prix-or-monte-quand-economie-va-mal",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Pourquoi le prix de l'or monte-t-il quand l'économie va mal ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "or",
+   "valeur refuge",
+   "économie",
+   "crise",
+   "inflation"
+  ],
+  "hook": "En période de crise financière ou de tensions géopolitiques, le cours de l'or atteint souvent des sommets. Pourquoi ce métal précieux attire-t-il autant les investisseurs quand tout va mal ?",
+  "core": [
+   "L'or est considéré comme une « valeur refuge », c'est-à-dire un actif dont la valeur est perçue comme stable et durable, même en cas de tempête économique.",
+   "Contrairement à une monnaie papier ou à des actions d'entreprise, l'or ne peut pas être imprimé en quantité infinie par une banque centrale, ce qui protège sa valeur contre l'inflation et la perte de confiance dans les monnaies traditionnelles.",
+   "Lorsque les taux d'intérêt baissent ou que les marchés boursiers s'affolent, placer son argent dans l'or devient une alternative rassurante pour préserver son capital."
+  ],
+  "ex": "Si une forte instabilité géopolitique provoque la chute des bourses mondiales, de nombreux investisseurs achètent de l'or pour sécuriser leur épargne, faisant mécaniquement monter son prix en raison de la forte demande.",
+  "deep": "Les banques centrales elles-mêmes détiennent d'importantes réserves d'or pour garantir la solidité de leur économie et diversifier leurs avoirs en dehors des grandes monnaies comme le dollar ou l'euro.",
+  "quiz": [
+   {
+    "q": "Comment qualifie-t-on traditionnellement l'or en période de crise ?",
+    "o": [
+     "Une valeur refuge",
+     "Un actif à haut risque",
+     "Une monnaie numérique"
+    ],
+    "a": 0,
+    "w": "L'or est une valeur refuge vers laquelle les investisseurs se tournent pour sécuriser leur épargne en période d'incertitude."
+   },
+   {
+    "q": "Pourquoi l'or protège-t-il généralement contre l'inflation ?",
+    "o": [
+     "Parce qu'il est produit en quantité limitée",
+     "Parce que son prix est fixé par l'État",
+     "Parce qu'il rapporte des intérêts réguliers"
+    ],
+    "a": 0,
+    "w": "Contrairement à la monnaie fiduciaire, on ne peut pas fabriquer de l'or à volonté, ce qui préserve sa rareté et sa valeur."
+   }
+  ],
+  "src": [
+   [
+    "Conseil mondial de l'or — Pourquoi investir dans l'or",
+    "https://www.gold.org/"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "pourquoi-le-sable-du-desert-ne-convient-pas-pour-la-construction",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Pourquoi le sable des déserts ne convient-il pas pour la construction ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "sable",
+   "désert",
+   "construction",
+   "béton",
+   "géologie"
+  ],
+  "hook": "Le monde semble regorger de sable à perte de vue dans les déserts. Pourtant, les acteurs du bâtiment doivent en importer pour construire nos villes. Pourquoi cette pénurie paradoxale ?",
+  "core": [
+   "Le sable des déserts est sculpté par le vent et non par l'eau, ce qui rend ses grains particulièrement lisses et ronds.",
+   "Pour fabriquer du béton solide, il faut du sable aux arêtes vives et anguleuses, comme celui des rivières ou des fonds marins, qui s'emboîte et crée de la friction.",
+   "Les grains trop ronds du sable du Sahara roulent les uns sur les autres : le mélange avec le ciment ne prend pas et s'avère incapable de supporter de lourdes charges."
+  ],
+  "ex": "Une structure construite avec du sable de désert se fissurerait et s'effondrerait rapidement sous le poids des bâtiments, car le béton manquerait de cohésion.",
+  "deep": "Par conséquent, le secteur du bâtiment utilise du sable alluvial (prélevé dans les lits de rivières) ou du sable de concassage (obtenu en broyant de la roche), ce qui entraîne une pression écologique importante sur ces milieux.",
+  "quiz": [
+   {
+    "q": "Quel type de sable est privilégié pour fabriquer du béton résistant ?",
+    "o": [
+     "Le sable du désert, car il est très fin",
+     "Le sable aux arêtes anguleuses des rivières ou des carrières",
+     "Le sable volcanique noir uniquement"
+    ],
+    "a": 1,
+    "w": "Les grains anguleux s'imbriquent mieux entre eux et assurent la solidité du béton, contrairement aux grains lisses façonnés par le vent dans les déserts."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Sable",
+    "https://fr.wikipedia.org/wiki/Sable"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "tete-qui-tourne-lever-vite",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi a-t-on la tête qui tourne quand on se lève trop vite ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "hypotension orthostatique",
+   "tension artérielle",
+   "cerveau",
+   "gravité",
+   "santé"
+  ],
+  "hook": "Tu te lèves d'un bond du canapé et soudain, le monde tangue. Que se passe-t-il là-haut ?",
+  "core": [
+   "Ce phénomène s'appelle l'hypotension orthostatique : lorsque tu es allongé ou assis, le sang s'accumule un peu dans le bas de ton corps à cause de la gravité.",
+   "Quand tu te redresses brusquement, le sang met un court instant à remonter vers le cerveau.",
+   "La pression artérielle chute donc temporairement, ce qui prive le cerveau d'un tout petit peu d'oxygène pendant quelques secondes, provoquant cette sensation de vertige."
+  ],
+  "ex": "En te levant très vite le matin après une bonne nuit de sommeil, ton système circulatoire n'a pas eu le temps d'ajuster instantanément la pression.",
+  "deep": "Pour contrer cela, ton système nerveux envoie très vite un signal pour resserrer les vaisseaux sanguins et accélérer légèrement le cœur, ce qui rétablit la situation en quelques secondes.",
+  "quiz": [
+   {
+    "q": "Comment nomme-t-on ce vertige lié au passage de la position assise ou couchée à debout ?",
+    "o": [
+     "Une hypotension orthostatique",
+     "Une myokymie",
+     "Un œdème cérébral"
+    ],
+    "a": 0,
+    "w": "Il s'agit d'une baisse temporaire de la tension artérielle lors du passage à la position verticale."
+   }
+  ],
+  "src": [
+   [
+    "Hypotension orthostatique - Wikipédia",
+    "https://fr.wikipedia.org/wiki/Hypotension_orthostatique"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "la-regle-d-or-de-la-morale",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Qu'est-ce que la règle d'or de la morale ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "morale",
+   "règle d'or",
+   "philosophie",
+   "altruisme",
+   "éthique"
+  ],
+  "hook": "Et si le secret de la morale universelle tenait en une seule phrase simple que l'on retrouve partout dans le monde ?",
+  "core": [
+   "La « règle d'or » est un principe éthique fondamental qui enjoint de traiter les autres comme on aimerait soi-même être traité.",
+   "On la retrouve sous des formes similaires dans presque toutes les grandes traditions philosophiques et religieuses de l'histoire humaine, de Confucius à la philosophie des Lumières.",
+   "Il existe deux versions de cette règle : une version positive (faire aux autres ce qu'on veut qu'ils nous fassent) et une version négative (ne pas faire aux autres ce qu'on ne veut pas qu'on nous fasse)."
+  ],
+  "ex": "Avant de mentir à un collégien, se demander si l'on accepterait qu'on nous mente dans la même situation est une application directe de la règle d'or.",
+  "deep": "Le philosophe Emmanuel Kant a cherché à donner une base purement rationnelle à cette intuition avec son « impératif catégorique », qui demande d'agir de telle sorte que notre action puisse devenir une loi universelle.",
+  "quiz": [
+   {
+    "q": "Qu'exprime principalement la règle d'or en morale ?",
+    "o": [
+     "L'obligation de s'enrichir pour aider sa famille",
+     "L'idée de traiter autrui comme on aimerait être traité",
+     "Le respect exclusif des lois écrites par l'État"
+    ],
+    "a": 1,
+    "w": "La règle d'or repose sur la réciprocité et l'empathie, en prenant sa propre sensibilité comme mesure pour respecter autrui."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopédie Stanford de Philosophie — La règle d'or",
+    "https://plato.stanford.edu/"
+   ]
+  ],
+  "created": "2026-12-26"
+ },
+ {
+  "id": "perception-temps-vieillissement-neurosciences",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous l'impression que le temps passe plus vite en vieillissant ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "perception du temps",
+   "vieillissement",
+   "neurosciences",
+   "psychologie",
+   "mémoire"
+  ],
+  "hook": "Tu as l'impression que les années défilent de plus en plus vite à mesure que tu grandis ? Ce n'est pas qu'une simple impression.",
+  "core": [
+   "La perception du temps n'est pas constante : elle évolue tout au long de notre vie selon notre âge et nos expériences.",
+   "Une des hypothèses principales, dite proportionnelle, suggère qu'à dix ans, une année représente 10 % de ta vie, ce qui paraît énorme, alors qu'à cinquante ans, elle n'en représente plus que 2 %.",
+   "En neurosciences, on observe que le cerveau des enfants traite une quantité énorme de nouveautés, ce qui crée des souvenirs plus denses et donne l'impression que le temps dure plus longtemps.",
+   "Avec l'âge, la routine s'installe et le cerveau automatise les tâches quotidiennes, ce qui produit moins de nouveaux souvenirs détaillés et raccourcit la perception rétrospective du temps."
+  ],
+  "ex": "Un voyage vers une destination inconnue semble toujours plus long à l'aller qu'au retour, car le cerveau emmagasine de nouvelles informations à l'aller.",
+  "deep": "Certains chercheurs étudient également le rythme biologique interne et le ralentissement du métabolisme, mais l'explication psychologique liée à la densité mémorielle reste la plus largement admise.",
+  "quiz": [
+   {
+    "q": "Selon l'hypothèse proportionnelle, pourquoi une année semble-t-elle plus courte quand on vieillit ?",
+    "o": [
+     "Parce qu'elle représente une fraction de plus en plus petite de la vie déjà vécue",
+     "Parce que la Terre tourne plus vite",
+     "Parce que le corps humain grandit"
+    ],
+    "a": 0,
+    "w": "Chaque année compte pour un pourcentage de moins en moins élevé de ton existence totale."
+   },
+   {
+    "q": "Quel rôle joue la nouveauté dans notre perception du temps ?",
+    "o": [
+     "Elle ralentit la vitesse des horloges",
+     "Elle crée des souvenirs plus denses qui donnent l'impression que le temps dure plus longtemps",
+     "Elle efface la mémoire à long terme"
+    ],
+    "a": 1,
+    "w": "Plus une période est riche en expériences nouvelles, plus le cerveau la perçoit rétrospectivement comme longue."
+   }
+  ],
+  "src": [
+   [
+    "Time perception – Wikipedia",
+    "https://en.wikipedia.org/wiki/Time_perception"
+   ],
+   [
+    "Psychology Today",
+    "https://www.psychologytoday.com/"
+   ]
+  ],
+  "created": "2026-12-26"
+ }
+]

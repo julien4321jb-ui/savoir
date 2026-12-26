@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-25-128",
+ "rev": "2026-12-26-140",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -43,6 +43,10 @@
   },
   {
    "f": "2026-12-25.json",
+   "n": 12
+  },
+  {
+   "f": "2026-12-26.json",
    "n": 12
   }
  ],
@@ -1070,6 +1074,102 @@
    "title": "D'où viennent les gestes que nous faisons tous en parlant ?",
    "created": "2026-12-25",
    "file": "2026-12-25.json"
+  },
+  {
+   "id": "comment-cafe-bloque-fatigue",
+   "cat": "science",
+   "fmt": "lecon",
+   "title": "Comment le café bloque-t-il la fatigue ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "fonctionnement-qr-code",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment un QR code stocke des informations ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "paradoxe-cote-bretonne-fractales",
+   "cat": "maths",
+   "fmt": "lecon",
+   "title": "Pourquoi il est impossible de mesurer la côte bretonne",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "detroit-de-malacca-geopolitique",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Détroit de Malacca : le goulot d'étranglement du commerce mondial",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "hibernation-vs-hivernation",
+   "cat": "nature",
+   "fmt": "comparaison",
+   "title": "Hibernation et hivernation : quelle différence ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "signe-solaire-vs-ascendant",
+   "cat": "astro",
+   "fmt": "comparaison",
+   "title": "Signe solaire et ascendant : quelle différence ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "pourquoi-se-serre-t-on-la-main",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "Pourquoi se serre-t-on la main pour se saluer ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "pourquoi-prix-or-monte-quand-economie-va-mal",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Pourquoi le prix de l'or monte-t-il quand l'économie va mal ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "pourquoi-le-sable-du-desert-ne-convient-pas-pour-la-construction",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Pourquoi le sable des déserts ne convient-il pas pour la construction ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "tete-qui-tourne-lever-vite",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi a-t-on la tête qui tourne quand on se lève trop vite ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "la-regle-d-or-de-la-morale",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Qu'est-ce que la règle d'or de la morale ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
+  },
+  {
+   "id": "perception-temps-vieillissement-neurosciences",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous l'impression que le temps passe plus vite en vieillissant ?",
+   "created": "2026-12-26",
+   "file": "2026-12-26.json"
   }
  ]
 }

@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-26",
+ "runs": [
+  {
+   "date": "2026-12-26",
+   "started": "2026-12-26T07:56:35.156Z",
+   "finished": "2026-12-26T08:12:25.437Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 12,
+   "rejected": 2,
+   "notes": [
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : quota épuisé, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Comment le café bloque-t-il la fatigue ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.inserm.fr/dossier/sommeil/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ine",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "comment-cafe-bloque-fatigue"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment un QR code stocke des informations ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.qrcode.com/en/history/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Code_QR",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "fonctionnement-qr-code"
+    },
+    {
+     "cat": "maths",
+     "title": "Pourquoi il est impossible de mesurer la côte bretonne",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Paradoxe_du_littoral",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Les deux valeurs chiffrées de la longueur de la côte bretonne (≈1 100 km et >2 700 km) ne sont pas justifiées par la source citée (article Wikipédia sur le paradoxe du littoral) et peuvent être inexactes.",
+       "La source fournie ne mentionne pas ces chiffres spécifiques ; il faut soit ajouter une source fiable qui les confirme, soit reformuler les valeurs comme des estimations très approximatives sans donner de nombres précis."
+      ]
+     },
+     "corrected": true,
+     "id": "paradoxe-cote-bretonne-fractales",
+     "minorLeft": true
+    },
+    {
+     "cat": "geo",
+     "title": "Détroit de Malacca : le goulot d'étranglement du commerce mondial",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Malacca",
+       "ok": true
+      },
+      {
+       "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_f.pdf",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "detroit-de-malacca-geopolitique"
+    },
+    {
+     "cat": "nature",
+     "title": "Pourquoi les feuilles changent-elles de couleur en automne ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Pourquoi les feuilles changent-elles de couleur en automne ? »"
+    },
+    {
+     "cat": "nature",
+     "title": "Hibernation et hivernation : quelle différence ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.mnhn.fr",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Hibernation",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "hibernation-vs-hivernation"
+    },
+    {
+     "cat": "astro",
+     "title": "Signe solaire et ascendant : quelle différence ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Ascendant_(astrologie)",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "signe-solaire-vs-ascendant"
+    },
+    {
+     "cat": "histoire",
+     "title": "Pourquoi se serre-t-on la main pour se saluer ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Poignée_de_main",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "pourquoi-se-serre-t-on-la-main"
+    },
+    {
+     "cat": "economie",
+     "title": "Pourquoi le prix de l'or monte-t-il quand l'économie va mal ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.gold.org/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-prix-or-monte-quand-economie-va-mal"
+    },
+    {
+     "cat": "geographie",
+     "title": "Pourquoi le sable des déserts ne convient-il pas pour la construction ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Sable",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-le-sable-du-desert-ne-convient-pas-pour-la-construction"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi a-t-on la tête qui tourne quand on se lève trop vite ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypotension/orthostatic-hypotension",
+       "ok": false,
+       "why": "HTTP 404"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Hypotension_orthostatique",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "tete-qui-tourne-lever-vite"
+    },
+    {
+     "cat": "arts",
+     "title": "D'où vient l'habitude de jeter des fleurs sur scène aux artistes ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "format invalide : quiz[0].q : question manquante. ; quiz[1].q : question manquante.",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Spectacle_vivant",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Fait inexact : la carte affirme que la tradition de jeter des fleurs remonte aux « traditions anciennes du théâtre et de l'opéra ». Les sources historiques indiquent que ce geste s'est popularisé au XIXᵉ siècle, surtout dans les salles d'opéra romantiques, et n'est pas attesté dans l'Antiquité.",
+       "Source trop générale : la page Wikipédia « Spectacle vivant » ne traite pas spécifiquement de l'origine de la tradition des fleurs. Une source plus ciblée est nécessaire pour étayer l'information."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "philo",
+     "title": "Qu'est-ce que la règle d'or de la morale ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "la-regle-d-or-de-la-morale"
+    },
+    {
+     "cat": "langues",
+     "title": "Pourquoi avons-nous l'impression que le temps passe plus vite en vieillissant ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Time_perception",
+       "ok": true
+      },
+      {
+       "url": "https://www.psychologytoday.com/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "perception-temps-vieillissement-neurosciences"
+    }
+   ],
+   "calls": 60,
+   "failedCalls": 9
+  }
+ ]
+}

@@ -110,3 +110,11 @@ main{padding-bottom:10px}
 #rest.in{animation:in .35s ease-out}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
 .blk .srs{margin-top:14px}
+
+/* Creuser ce sujet */
+.ghost.dig{margin:18px 0 0}
+.digs{display:grid;gap:8px;margin-top:10px}
+.digs a,.digs button{display:block;width:100%;text-align:left;text-decoration:none;color:var(--ink);background:var(--bg);border:0;border-radius:12px;padding:14px}
+.digs b{display:block;color:var(--a);font-size:17px}
+.digs span{font-size:14px;color:var(--mute)}
+.lnk{color:var(--a);font-weight:600}

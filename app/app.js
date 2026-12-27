@@ -113,7 +113,7 @@ function nextEpisode() {
     eps.sort((a, b) => a.series.ep - b.series.ep);
     const i = eps.findIndex(c => !S.read[c.id]);
     if (i < 0 || eps[i].series.ep !== i + 1) continue; // tout est lu, ou un épisode manque encore
-    options.push({ card: eps[i], rank: (planned.has(sid) ? 2 : 0) + (i > 0 ? 1 : 0) });
+    options.push({ card: eps[i], rank: (sid.startsWith('creuser-') ? 4 : planned.has(sid) ? 2 : 0) + (i > 0 ? 1 : 0) });
   }
   options.sort((a, b) => b.rank - a.rank);
   return options.length ? options[0].card : null;
@@ -239,6 +239,7 @@ function contentBlocks(c) {
   if (c.core) h += blk(c.fmt === 'enigme' ? 'La solution' : "L'essentiel", ps(c.core));
   if (c.ex) h += blk('Exemple concret', `<p>${esc(c.ex)}</p>`);
   if (c.deep) h += blk(c.fmt === 'enigme' ? "L'idée à retenir" : 'Pour aller plus loin', `<p>${esc(c.deep)}</p>`);
+  if (c.book) h += blk('Pour aller vraiment plus loin', `<p>Un livre : <a class="lnk" href="${esc(c.book.url)}" target="_blank" rel="noopener">${esc(c.book.title)}</a>, de ${esc(c.book.author)}.</p>`);
   return h;
 }
 const srcBlock = c => blk('Sources', `<ul class="src">${(c.src || []).map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>`);
@@ -249,6 +250,18 @@ function order(n, mix) {
   return a;
 }
 const quizBlock = (c, mix) => blk(mix ? "Tu t'en souviens ?" : 'Mini-quiz', c.quiz.map((q, i) => `<div class="q" data-q="${i}"><p>${esc(q.q)}</p><div class="opts">${order(q.o.length, mix).map(j => `<button data-j="${j}">${esc(q.o[j])}</button>`).join('')}</div><p class="why" hidden>${esc(q.w)}</p></div>`).join('') + '<p class="srs" id="srsMsg" role="status" hidden></p>');
+// Creuser un sujet : tout de suite avec Claude, ou en mini-série fabriquée la nuit (commande passée par un ticket GitHub).
+const digId = id => ('creuser-' + id).slice(0, 60).replace(/-+$/, '');
+function digQuestion(c) {
+  return `J'ai lu une petite leçon intitulée « ${c.title} » (${catOf(c).name}) et je veux creuser ce sujet.\n\nCe que j'ai déjà lu :\n${[c.riddle, ...(c.facts || []), ...(c.core || []), c.deep].filter(Boolean).map(x => '- ' + x).join('\n')}\n\nEmmène-moi plus loin, comme un bon prof : une idée à la fois, avec des exemples concrets. Après chaque idée, pose-moi une question pour vérifier que j'ai compris, puis attends ma réponse. Distingue ce qui est établi de ce qui est débattu. À la fin, conseille-moi un livre dont tu as vérifié l'existence, en français ou en espagnol.`;
+}
+function digBlock(c) {
+  const done = CARDS.filter(x => x.series && x.series.id === digId(c.id)).sort((a, b) => a.series.ep - b.series.ep)[0];
+  const url = `https://github.com/${CFG.repo}/issues/new?` + new URLSearchParams({ title: 'Creuser : ' + c.title, body: `carte : ${c.id}\n\nTouche le bouton vert pour commander la mini-série. Ne modifie pas la première ligne.` });
+  const order = done ? `<button data-open="${esc(done.id)}"><b>Ta mini-série est là</b><span>Commencer à l'épisode 1</span></button>`
+    : CFG.repo && !(c.series && c.series.id.startsWith('creuser-')) ? `<a href="${esc(url)}" target="_blank" rel="noopener"><b>En mini-série</b><span>5 épisodes, un par jour, dès demain si tout va bien. Valide la page GitHub qui s'ouvre.</span></a>` : '';
+  return `<button class="ghost dig" id="digBtn" aria-expanded="false" aria-controls="dig">Creuser ce sujet</button><div class="digs" id="dig" hidden><a id="digNow" href="https://claude.ai/new?q=${esc(encodeURIComponent(digQuestion(c)))}" target="_blank" rel="noopener"><b>Tout de suite</b><span>Avec Claude. La question est aussi copiée : colle-la si la page s'ouvre vide.</span></a>${order}</div>`;
+}
 const nextBlock = '<button class="next" id="nextBtn">Carte suivante</button>';
 
 // Avant de lire : deviner (vrai ou faux, ou le chiffre du jour).
@@ -295,11 +308,11 @@ function openCard(id) {
   const top = `<div class="hero"><div class="wrap"><span class="fmt">${esc(fmtLabel(c))}</span><h2>${esc(c.title)}</h2><div class="cat">${esc(catOf(c).name)} · ${mode === 'review' ? 'révision éclair' : c.min + ' min'}</div></div></div>`;
   const rest = inner => `<div id="rest" hidden>${inner}</div>`;
   let h;
-  if (mode === 'review') h = quizBlock(c, true) + nextBlock + '<button class="ghost" id="reread">Relire la carte</button>' + rest(contentBlocks(c) + srcBlock(c) + seriesBlock(c));
-  else if (mode === 'riddle') h = riddleBlock(c) + rest(contentBlocks(c) + srcBlock(c) + nextBlock);
-  else if (c.fmt === 'enigme') h = blk("L'énigme", `<p>${esc(c.hook)}</p><p>${esc(c.riddle)}</p><p class="ask">${esc(c.quiz[0].q)}</p>`) + blk('La réponse', `<p>${esc(c.quiz[0].o[c.quiz[0].a])}</p>`) + contentBlocks(c) + srcBlock(c) + nextBlock;
+  if (mode === 'review') h = quizBlock(c, true) + nextBlock + '<button class="ghost" id="reread">Relire la carte</button>' + rest(contentBlocks(c) + srcBlock(c) + seriesBlock(c) + digBlock(c));
+  else if (mode === 'riddle') h = riddleBlock(c) + rest(contentBlocks(c) + srcBlock(c) + digBlock(c) + nextBlock);
+  else if (c.fmt === 'enigme') h = blk("L'énigme", `<p>${esc(c.hook)}</p><p>${esc(c.riddle)}</p><p class="ask">${esc(c.quiz[0].q)}</p>`) + blk('La réponse', `<p>${esc(c.quiz[0].o[c.quiz[0].a])}</p>`) + contentBlocks(c) + srcBlock(c) + digBlock(c) + nextBlock;
   else {
-    const full = contentBlocks(c) + quizBlock(c, false) + srcBlock(c) + seriesBlock(c) + nextBlock;
+    const full = contentBlocks(c) + quizBlock(c, false) + srcBlock(c) + seriesBlock(c) + digBlock(c) + nextBlock;
     h = mode === 'guess' ? guessBlock(c) + rest(full) : full;
   }
   body.innerHTML = top + '<div class="wrap">' + h + '</div>';
@@ -332,6 +345,8 @@ body.addEventListener('click', e => {
     }
     const i = view.indexOf(cur.id); openCard(view[(i + 1) % view.length]); return;
   }
+  if (e.target.id === 'digBtn') { const d = $('dig'); d.hidden = !d.hidden; e.target.setAttribute('aria-expanded', !d.hidden); if (!d.hidden) d.scrollIntoView({ block: 'nearest' }); return; }
+  if (e.target.closest('#digNow')) { try { navigator.clipboard.writeText(digQuestion(cur)).catch(() => {}); } catch {} return; }
   if (e.target.id === 'hintBtn') { $('hint').hidden = false; e.target.hidden = true; return; }
   if (e.target.id === 'skipBtn') { solved(null); return; }
   if (e.target.id === 'reread') { e.target.hidden = true; reveal(); return; }

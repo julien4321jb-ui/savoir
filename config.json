@@ -2,6 +2,7 @@
   "cardsPerNight": 13,
   "dailyNew": 5,
   "riddleEvery": 3,
+  "repo": "julien4321jb-ui/savoir",
   "ai": {
     "providers": {
       "gemini":     { "base": "https://generativelanguage.googleapis.com/v1beta/openai", "key": "GEMINI_API_KEY", "pauseMs": 7000 },

@@ -11,9 +11,10 @@ import { fileURLToPath } from 'node:url';
 import { ROOT, readJSON, writeJSON, parisDate, slugify } from './lib/util.mjs';
 import { validateCard } from './lib/schema.mjs';
 import { AI, NoProviderError } from './lib/ai.mjs';
-import { topicsPrompt, cardPrompt, reviewPrompt } from './lib/prompts.mjs';
+import { topicsPrompt, cardPrompt, reviewPrompt, digPrompt } from './lib/prompts.mjs';
 import { checkSources } from './lib/links.mjs';
 import { findDuplicate, signature } from './lib/dedupe.mjs';
+import { listOrders, cleanPlan, orderId, verifyBook } from './lib/orders.mjs';
 import { buildIndex } from './build-index.mjs';
 
 // Catégories où le format « faits · positions · débats » est obligatoire (hors épisodes de série).
@@ -51,7 +52,8 @@ export function nextPlanned(miniSeries, cards) {
     const i = s.episodes.findIndex((_, k) => !have.has(k + 1));
     if (i < 0) continue;
     const e = s.episodes[i];
-    return { cat: s.cat, topic: { title: e.title, angle: e.angle, keywords: e.keywords || [], fmt: 'serie', planned: true, series: { id: s.id, name: s.name, ep: i + 1, total: s.episodes.length } } };
+    return { cat: s.cat, topic: { title: e.title, angle: e.angle, keywords: e.keywords || [], fmt: 'serie', planned: true, book: i === s.episodes.length - 1 ? s.book : null,
+      context: s.card ? `Cette mini-série creuse un sujet déjà présenté dans une carte : va plus loin (niveau "intermediaire" accepté), en restant clair. Plan complet : ${s.episodes.map((x, k) => (k + 1) + '. ' + x.title).join(' ; ')}. Traite seulement l'épisode ${i + 1}, sans répéter les autres.` : '', series: { id: s.id, name: s.name, ep: i + 1, total: s.episodes.length } } };
   }
   return null;
 }
@@ -70,7 +72,7 @@ function pickExamples(cards, fmt, cat) {
 }
 
 export async function run({ dataDir = join(ROOT, 'data'), configPath = join(ROOT, 'config.json'), env = process.env, fake = null,
-  today = parisDate(), count, cats, dry = false, log = console.log } = {}) {
+  today = parisDate(), orders: getOrders = () => listOrders(env), bookFetch = fetch, count, cats, dry = false, log = console.log } = {}) {
   const cfg = await readJSON(configPath);
   const categories = cfg.categories.filter(c => !cats || cats.includes(c.id));
   const catIds = cfg.categories.map(c => c.id);
@@ -90,9 +92,31 @@ export async function run({ dataDir = join(ROOT, 'data'), configPath = join(ROOT
 
   const target = count ?? cfg.cardsPerNight ?? 13;
   // L'épisode du jour et l'énigme prennent la place de cartes ordinaires : le volume total ne change pas.
-  const episode = nextPlanned((cfg.miniSeries || []).filter(s => categories.some(c => c.id === s.cat)), existing);
+  // Les mini-séries commandées avec « Creuser ce sujet » passent avant celles prévues dans config.json.
+  const ordersFile = join(dataDir, 'orders.json');
+  const orders = await readJSON(ordersFile, []);
+  if (!stopped) try {
+    for (const o of await getOrders()) {
+      if (orders.some(x => x.id === orderId(o.card))) continue;
+      const card = existing.find(c => c.id === o.card), cat = card && categories.find(c => c.id === card.cat);
+      if (!card || !cat) { notes.push(`Commande ${o.issue} ignorée : carte inconnue.`); continue; }
+      const { data } = await ai.ask('generate', digPrompt({ card, cat }));
+      const order = cleanPlan(data, card, o.issue);
+      if (!order) { notes.push(`Commande ${o.issue} : plan inutilisable, nouvel essai la nuit prochaine.`); continue; }
+      const book = await verifyBook(data.books, { fetchImpl: bookFetch });
+      if (book) order.book = book;
+      orders.push(order);
+      if (!dry) await writeJSON(ordersFile, orders);
+      log(`Commande : mini-série « ${order.name} »${book ? `, livre vérifié : ${book.title}` : ''}`);
+    }
+  } catch (e) {
+    // Un souci avec les commandes ne doit jamais empêcher la fabrication normale.
+    notes.push('Commandes : ' + e.message); log('  · Commandes : ' + e.message);
+  }
+  const planned = [...orders, ...(cfg.miniSeries || [])];
+  const episode = nextPlanned(planned.filter(s => categories.some(c => c.id === s.cat)), existing);
   const riddleCat = riddleDue(existing, today, cfg.riddleEvery) && categories.some(c => c.id === 'maths') ? 'maths' : null;
-  const plannedIds = new Set((cfg.miniSeries || []).map(s => s.id));
+  const plannedIds = new Set(planned.map(s => s.id));
   const quota = plan(categories, existing, Math.max(0, target - (episode ? 1 : 0) - (riddleCat ? 1 : 0)));
   log(`Savoir — fabrication du ${today} : ${target} carte(s) visée(s).`);
 
@@ -147,6 +171,7 @@ export async function run({ dataDir = join(ROOT, 'data'), configPath = join(ROOT
           const taken = new Set([...existing, ...accepted].map(c => c.id));
           for (let i = 2; taken.has(id); i++) id = slugify(raw.id || raw.title) + '-' + i;
           raw.id = id;
+          delete raw.book; if (topic.book) raw.book = topic.book;
           previous = raw;
           const v = validateCard(raw, { categories: catIds });
           if (!v.ok) {

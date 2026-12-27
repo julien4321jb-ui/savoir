@@ -2,7 +2,7 @@
 export const FORMATS = ['lecon', 'vrai-faux', 'comparaison', 'serie', 'chiffre', 'faits-positions-debats', 'enigme'];
 export const LEVELS = ['debutant', 'intermediaire', 'avance'];
 const ONLY = { verdict: ['vrai-faux'], cmp: ['comparaison'], big: ['chiffre'], guess: ['chiffre'], riddle: ['enigme'], hint: ['enigme'], facts: ['faits-positions-debats'], who: ['faits-positions-debats'], debate: ['faits-positions-debats'], series: ['serie'] };
-const KNOWN = ['id', 'cat', 'fmt', 'title', 'min', 'level', 'keywords', 'hook', 'core', 'ex', 'deep', 'verdict', 'cmp', 'big', 'guess', 'riddle', 'hint', 'facts', 'who', 'debate', 'series', 'quiz', 'src', 'created'];
+const KNOWN = ['id', 'cat', 'fmt', 'title', 'min', 'level', 'keywords', 'hook', 'core', 'ex', 'deep', 'verdict', 'cmp', 'big', 'guess', 'riddle', 'hint', 'facts', 'who', 'debate', 'series', 'quiz', 'src', 'book', 'created'];
 
 const isStr = (v, min = 1, max = 2000) => typeof v === 'string' && v.trim().length >= min && v.length <= max;
 const isStrArr = (v, min, max, smin, smax) => Array.isArray(v) && v.length >= min && v.length <= max && v.every(x => isStr(x, smin, smax));
@@ -72,6 +72,9 @@ export function validateCard(input, { categories = [] } = {}) {
   else c.src.forEach((s, i) => {
     if (!Array.isArray(s) || s.length !== 2 || !isStr(s[0], 3, 200) || !/^https:\/\/[^\s]+$/.test(s[1] || '')) e.push(`src[${i}] : [titre, URL https].`);
   });
+
+  // Livre conseillé (dernier épisode d'une mini-série commandée) : ajouté par le programme après vérification.
+  if (c.book !== undefined && !(isStr(c.book.title, 2, 150) && isStr(c.book.author, 3, 100) && /^https:\/\/openlibrary\.org\/works\/OL\w+$/.test(c.book.url || ''))) delete c.book;
 
   return { ok: e.length === 0, errors: e, card: c };
 }

@@ -77,6 +77,25 @@ Réponds uniquement en JSON : { "topics": [ { "title": "…", "fmt": "…", "ang
   ];
 }
 
+/** Plan d'une mini-série commandée depuis une carte (« Creuser ce sujet »). */
+export function digPrompt({ card, cat }) {
+  const { title, hook, core, facts, deep, riddle } = card;
+  return [
+    sys(`Tu es rédacteur en chef d'une app française de micro-leçons. Le lecteur a aimé une carte et veut creuser son sujet. Tu réponds uniquement en JSON.\n\n${RULES}`),
+    user(`Catégorie : ${cat.name}. Carte de départ :
+${JSON.stringify({ title, hook, riddle, core, facts, deep }, null, 1)}
+
+Prépare une mini-série de 5 épisodes qui va PLUS LOIN que cette carte, sans la répéter :
+- une vraie progression : chaque épisode s'appuie sur le précédent ;
+- chaque épisode porte sur une seule idée, vérifiable dans une source de référence, compréhensible par un adulte curieux ;
+- varie les angles : mécanisme, histoire, cas concret, limites ou débats, ce que ça change dans la vie ou dans la façon de raisonner ;
+- pas d'actualité brûlante.
+Propose aussi 4 livres grand public sur ce sujet, qui existent vraiment, en français ou en espagnol de préférence. N'invente ni titre ni auteur.
+
+Réponds uniquement en JSON : { "name": "nom court de la mini-série (40 caractères maximum)", "episodes": [ { "title": "…", "angle": "ce que l'épisode doit expliquer, en une phrase" } ], "books": [ { "title": "…", "author": "Prénom Nom" } ] }`)
+  ];
+}
+
 /** Génération d'une carte. examples : cartes existantes servant de modèle. */
 export function cardPrompt({ topic, cat, today, examples, feedback, previous }) {
   const msgs = [
@@ -88,7 +107,7 @@ Format : "${topic.fmt}"
 Sujet : ${topic.title}
 Angle : ${topic.angle || '—'}
 ${topic.series ? `Série : ${JSON.stringify(topic.series)}` : ''}
-Date du jour (champ "created") : ${today}
+${topic.context ? topic.context + '\n' : ''}Date du jour (champ "created") : ${today}
 Réponds uniquement avec l'objet JSON de la carte.`)
   ];
   if (feedback) {

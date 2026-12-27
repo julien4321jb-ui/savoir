@@ -1,0 +1,537 @@
+[
+ {
+  "id": "venimeux-ou-veneneux",
+  "cat": "science",
+  "fmt": "comparaison",
+  "title": "Venimeux ou vénéneux : quelle est la différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "venin",
+   "toxine",
+   "biologie",
+   "animaux",
+   "plantes"
+  ],
+  "hook": "Un serpent produit du venin, mais mange-t-on un champignon venimeux ou vénéneux ? Ne confonds plus ces deux mots proches.",
+  "core": [
+   "La différence réside dans l'action : le venimeux attaque ou se défend en injectant sa substance.",
+   "Le vénéneux, lui, la subit : la toxine est stockée dans ses tissus et se transmet passivement.",
+   "Ainsi, un animal peut être vénéneux sans être venimeux s'il ne possède aucun moyen d'injection."
+  ],
+  "ex": "La vipère est venimeuse car elle mord avec ses crochets. En revanche, certaines grenouilles ou champignons sont vénéneux : les toucher ou les avaler suffit à s'intoxiquer.",
+  "deep": "En français, cette distinction précise est bien ancrée, mais elle n'existe pas dans toutes les langues (en anglais, on utilise souvent 'venomous' et 'poisonous').",
+  "cmp": [
+   [
+    "Venimeux",
+    "Se dit d'un animal qui produit un venin et l'injecte activement à l'aide d'un dard, de crochets ou d'aiguillons."
+   ],
+   [
+    "Vénéneux",
+    "Se dit d'un organisme (animal ou plante) qui contient une toxine et empoisonne par contact ou en cas d'ingestion."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Comment un organisme vénéneux transmet-il sa toxine ?",
+    "o": [
+     "Par morsure ou piqûre active",
+     "Par simple contact ou ingestion",
+     "Uniquement par voie aérienne"
+    ],
+    "a": 1,
+    "w": "Un organisme vénéneux est toxique passivement lorsqu'on le touche ou qu'on le mange, contrairement au venimeux qui l'injecte."
+   }
+  ],
+  "src": [
+   [
+    "Larousse",
+    "https://www.larousse.fr/"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "le-cloud-cest-quoi-concretement",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Le cloud, c'est quoi concrètement ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Cloud",
+   "centres de données",
+   "serveurs",
+   "Internet",
+   "stockage"
+  ],
+  "hook": "Quand tu stockes tes photos dans le « nuage », tu imagines peut-être qu'elles flottent dans le ciel. En réalité, elles dorment bien au chaud sur Terre.",
+  "core": [
+   "Le terme « cloud » (ou nuage) est une image marketing : il désigne simplement des milliers d'ordinateurs et de disques durs installés dans d'immenses bâtiments.",
+   "Ces bâtiments s'appellent des centres de données (ou data centers). Ils tournent jour et nuit, climatisés pour éviter la surchauffe.",
+   "Quand tu sauvegardes un fichier en ligne, tu l'envoies via Internet vers l'un de ces serveurs distants où il est stocké en sécurité."
+  ],
+  "ex": "Ton document Google Docs ou tes photos sur iCloud ne sont pas dans ton téléphone : ils se trouvent sur un serveur physique situé dans un hangar, parfois à des centaines de kilomètres de chez toi.",
+  "deep": "Ces centres de données consomment énormément d'électricité pour faire fonctionner les machines et les refroidir. Les grandes entreprises qui les gèrent cherchent de plus en plus à les implanter près de sources d'énergie renouvelable ou de climats froids pour réduire leur impact.",
+  "quiz": [
+   {
+    "q": "Où sont réellement stockées tes données dans le cloud ?",
+    "o": [
+     "Dans des satellites en orbite",
+     "Sur des serveurs physiques dans des bâtiments terrestres",
+     "Nulle part, elles sont converties en ondes invisibles"
+    ],
+    "a": 1,
+    "w": "Le cloud repose sur des ordinateurs très puissants (serveurs) regroupés dans des centres de données bien ancrés sur Terre."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Centre de données",
+    "https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "paradoxe-fermi-probabilites-univers",
+  "cat": "maths",
+  "fmt": "lecon",
+  "title": "Le paradoxe de Fermi : où sont passés les extraterrestres ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "maths",
+   "probabilites",
+   "astronomie",
+   "univers",
+   "fermi"
+  ],
+  "hook": "S'il y a des milliards de planètes dans l'univers, pourquoi n'avons-nous encore croisé aucune trace de vie intelligente ?",
+  "core": [
+   "En mathématiques, le physicien Enrico Fermi a formulé un calcul simple basé sur les probabilités pour poser cette énigme.",
+   "Il a estimé le nombre immense d'étoiles et de planètes propices à la vie dans notre galaxie, la Voie lactée.",
+   "Si la vie se développait facilement, même à un rythme très lent, des civilisations avancées auraient eu largement le temps de coloniser la galaxie depuis des millions d'années."
+  ],
+  "ex": "C'est comme lancer un dé à un milliard de faces : mathématiquement, l'événement devrait s'être produit, et pourtant nous ne voyons rien autour de nous.",
+  "deep": "Une tentative célèbre pour formaliser ce calcul est l'équation de Drake, qui multiplie plusieurs facteurs de probabilité (nombre d'étoiles, planètes habitables, apparition de la vie, technologies détectables).",
+  "quiz": [
+   {
+    "q": "Quel type de raisonnement Enrico Fermi a-t-il utilisé pour formuler son paradoxe ?",
+    "o": [
+     "Un calcul de probabilités et d'estimations logiques",
+     "Une observation directe avec un télescope géant",
+     "Une simulation informatique quantique"
+    ],
+    "a": 0,
+    "w": "Fermi a utilisé un calcul mental rapide basé sur la probabilité pour souligner l'absence de signaux."
+   }
+  ],
+  "src": [
+   [
+    "Paradoxe de Fermi — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Paradoxe_de_Fermi"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "zones-economiques-exclusives-zee",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Zones économiques exclusives : à qui appartiennent les richesses de la mer ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "ZEE",
+   "droit de la mer",
+   "ressources",
+   "souveraineté",
+   "pêche"
+  ],
+  "hook": "Jusqu'où s'étend la souveraineté d'un pays sur les océans et qui a le droit d'exploiter les fonds marins ?",
+  "facts": [
+   "La Convention des Nations unies sur le droit de la mer (1982) définit la Zone économique exclusive (ZEE) comme une zone s'étendant jusqu'à 200 milles marins (environ 370 kilomètres) des côtes d'un État.",
+   "Dans sa ZEE, un État côtier possède des droits souverains exclusifs pour l'exploration, l'exploitation, la conservation et la gestion des ressources naturelles, qu'elles soient biologiques (pêche) ou minérales (pétrole, gaz, nodules polymétalliques).",
+   "Au-delà de la ZEE se trouvent les « haute mer » et la « Zone », considérées comme le patrimoine commun de l'humanité, où la liberté de navigation et de survol s'applique pour tous les pays."
+  ],
+  "who": [
+   [
+    "Les États côtiers",
+    "Ils défendent une application stricte de leur souveraineté dans leur ZEE pour protéger leurs ressources halieutiques et énergétiques face aux flottes étrangères."
+   ],
+   [
+    "Les nations pratiquant la pêche hauturière ou dotées de grandes flottes (comme la Chine ou l'Union européenne)",
+    "Elles insistent sur la liberté de navigation et la nécessité d'accords de pêche internationaux pour éviter la surpêche tout en accédant aux ressources éloignées."
+   ],
+   [
+    "Les petits États insulaires en développement",
+    "Ils considèrent leur ZEE (souvent immense par rapport à leur territoire terrestre) comme leur principale richesse économique et un enjeu vital de sécurité alimentaire."
+   ]
+  ],
+  "debate": [
+   "Comment concilier la souveraineté des États sur leur ZEE et la protection de la biodiversité marine face à la surpêche et au changement climatique ?",
+   "Les critères de délimitation des ZEE entre pays voisins aux côtes rapprochées provoquent de nombreux litiges frontaliers non résolus.",
+   "L'exploitation minière des fonds marins profonds, situés parfois hors des ZEE, fait l'objet de vives discussions sur l'impact environnemental et le partage des profits."
+  ],
+  "quiz": [
+   {
+    "q": "Quelle est la distance maximale d'une Zone économique exclusive (ZEE) mesurée à partir des côtes d'un État ?",
+    "o": [
+     "50 milles marins",
+     "200 milles marins",
+     "500 milles marins"
+    ],
+    "a": 1,
+    "w": "La ZEE s'étend jusqu'à 200 milles marins (environ 370 km) des côtes selon la Convention de l'ONU sur le droit de la mer."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Zone économique exclusive",
+    "https://fr.wikipedia.org/wiki/Zone_%C3%A9conomique_exclusive"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "d-ou-vient-l-habitude-de-trinquer",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "D'où vient l'habitude de trinquer avant de boire ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "histoire",
+   "tradition",
+   "boisson",
+   "antiquité",
+   "moyen âge"
+  ],
+  "hook": "Pourquoi entrechoque-t-on nos verres en disant « santé » avant de boire ? Ce geste convivial cache des origines plus soignées qu'on ne le pense.",
+  "core": [
+   "Une légende populaire affirme qu'au Moyen Âge, entrechoquer vigoureusement les verres permettait de verser quelques gouttes d'un breuvage d'un récipient à l'autre pour prouver qu'il n'était pas empoisonné.",
+   "Toutefois, les historiens peinent à trouver des preuves écrites formelles de cette pratique du « mélange » des verres comme test de survie.",
+   "D'autres sources suggèrent une origine plus ancienne liée à la convivialité et aux rituels religieux : le choc des verres permettait d'unir les sens pour participer pleinement au banquet.",
+   "Le mot « trinquer » vient de l'allemand « trinken » (boire)."
+  ],
+  "ex": "Dans la Rome antique, le fait de porter un toast consistait souvent à boire en l'honneur des dieux ou des défunts lors des repas partagés.",
+  "deep": "Selon une superstition populaire en Allemagne, il est d'usage de regarder son interlocuteur dans les yeux en trinquant, une tradition locale associant le non-respect de cette règle à un manque de sincérité.",
+  "quiz": [
+   {
+    "q": "Quelle est l'origine supposée la plus populaire du geste de trinquer ?",
+    "o": [
+     "Un signe de respect envers le roi",
+     "Une méthode pour prouver que le vin n'était pas empoisonné",
+     "Une façon de tester la solidité du verre"
+    ],
+    "a": 1,
+    "w": "La légende veut que l'on entrechoquât les verres pour mélanger les liquides et prouver l'absence de poison, même si les historiens nuancent cette idée."
+   },
+   {
+    "q": "D'où vient le mot « trinquer » ?",
+    "o": [
+     "Du latin classique « trincare »",
+     "Du mot allemand « trinken » (boire)",
+     "Du nom d'un célèbre tavernier du Moyen Âge"
+    ],
+    "a": 1,
+    "w": "Le terme français vient directement de l'allemand « trinken », qui signifie simplement boire."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Trinquer",
+    "https://fr.wikipedia.org/wiki/Trinquer"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "marche-droits-polluer-europe",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Comment fonctionne le marché des droits à polluer en Europe ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "climat",
+   "carbone",
+   "quotas",
+   "industrie",
+   "UE"
+  ],
+  "hook": "Et si le meilleur moyen de réduire la pollution était de lui donner un prix ? C'est le principe du marché du carbone en Europe.",
+  "core": [
+   "Créé en 2005, le système d'échange de quotas d'émission de l'Union européenne impose un plafond maximal de gaz à effet de serre que les usines et les compagnies aériennes peuvent rejeter.",
+   "Chaque entreprise doit posséder un quota pour chaque tonne de CO2 qu'elle émet. Si elle pollue plus que prévu, elle doit en acheter à d'autres, tandis que celle qui pollue moins peut revendre son surplus.",
+   "Pour forcer les acteurs économiques à faire des efforts, ce plafond total de quotas diminue chaque année, ce qui fait monter le prix du carbone et rend les énergies propres plus rentables."
+  ],
+  "ex": "Une usine qui modernise ses machines et réduit ses émissions se retrouve avec des quotas en trop qu'elle peut revendre à une autre entreprise plus polluante.",
+  "deep": "Ce système européen concerne aujourd'hui environ la moitié des émissions de l'UE et s'étend progressivement à de nouveaux secteurs, comme le transport maritime.",
+  "quiz": [
+   {
+    "q": "Que se passe-t-il si une entreprise émet plus de CO2 que ses quotas ne l'autorisent ?",
+    "o": [
+     "Elle doit acheter des quotas supplémentaires sur le marché",
+     "Elle reçoit une amende mais peut continuer à polluer sans quota",
+     "Elle change automatiquement de secteur d'activité"
+    ],
+    "a": 0,
+    "w": "L'entreprise doit se procurer des quotas auprès d'autres acteurs du marché ou risquer de lourdes sanctions financières."
+   },
+   {
+    "q": "Quel est l'effet de la diminution annuelle du nombre total de quotas ?",
+    "o": [
+     "Elle fait baisser le prix du carbone",
+     "Elle incite les entreprises à réduire leurs rejets polluants",
+     "Elle encourage les usines à consommer plus de charbon"
+    ],
+    "a": 1,
+    "w": "Moins il y a de quotas disponibles, plus le coût de la pollution augmente, ce qui pousse les industriels à investir dans des technologies propres."
+   }
+  ],
+  "src": [
+   [
+    "Commission européenne — Le système d'échange de quotas d'émission de l'UE (SEQE)",
+    "https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets_fr"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "paradoxe-canaries-acores",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Pourquoi les Canaries et les Açores sont-elles européennes ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Canaries",
+   "Açores",
+   "Espagne",
+   "Portugal",
+   "Atlantique"
+  ],
+  "hook": "Situées à des centaines de kilomètres des côtes européennes, ces îles appartiennent pourtant pleinement à l'Union européenne. Comment est-ce possible ?",
+  "core": [
+   "Les îles Canaries sont situées au large du Maroc, en Afrique, mais constituent une communauté autonome d'Espagne.",
+   "Les Açores, quant à elles, se trouvent en plein milieu de l'océan Atlantique et forment une région autonome du Portugal.",
+   "Leur appartenance politique s'explique par l'Histoire : ces archipels ont été découverts, explorés et colonisés par les Ibériques dès le XVe siècle."
+  ],
+  "ex": "Quand tu te baignes aux Canaries, tu es géographiquement très proche du Sahara occidental, mais tu paies tes achats en euros et dépends de lois européennes.",
+  "deep": "Aujourd'hui, ces territoires bénéficient du statut de « régions ultrapériphériques » (RUP) de l'Union européenne, ce qui leur permet d'adapter les lois européennes à leur situation géographique éloignée.",
+  "quiz": [
+   {
+    "q": "À quel pays appartiennent les îles Canaries ?",
+    "o": [
+     "Au Portugal",
+     "À l'Espagne",
+     "Au Maroc"
+    ],
+    "a": 1,
+    "w": "Les Canaries sont une communauté autonome espagnole, bien qu'elles soient proches des côtes africaines."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Îles Canaries",
+    "https://fr.wikipedia.org/wiki/%C3%8Eles_Canaries"
+   ],
+   [
+    "Wikipédia — Açores",
+    "https://fr.wikipedia.org/wiki/A%C3%A7ores"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "courbatures-apres-effort",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous des courbatures après l'effort ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "courbatures",
+   "muscles",
+   "acide lactique",
+   "effort physique",
+   "micro-lésions"
+  ],
+  "hook": "Ces douleurs musculaires qui surviennent un ou deux jours après une séance intense te font regretter tes efforts. Mais que se passe-t-il vraiment dans tes muscles ?",
+  "core": [
+   "Pendant longtemps, on a accusé l'acide lactique d'être le seul responsable des courbatures. On sait aujourd'hui que c'est une idée reçue, car l'acide lactique est éliminé du corps très rapidement après l'exercice.",
+   "Les courbatures sont en réalité des micro-lésions qui apparaissent dans les fibres musculaires, en particulier lors d'exercices dits 'excentriques' où le muscle s'étire en même temps qu'il se contracte.",
+   "Ce processus active une réaction inflammatoire naturelle : le corps envoie des cellules de réparation sur la zone touchée, ce qui provoque la douleur et la sensation de raideur."
+  ],
+  "ex": "Courir en descente ou faire de la musculation en retenant le poids lors de la descente (comme freiner sur une charge) sollicite fortement les muscles de cette manière et génère des courbatures.",
+  "deep": "Ces micro-lésions font partie du processus normal d'adaptation du corps : en se réparant, le muscle devient plus fort et mieux préparé pour les efforts futurs.",
+  "quiz": [
+   {
+    "q": "Quelle est la cause principale des courbatures musculaires ?",
+    "o": [
+     "L'accumulation définitive d'acide lactique",
+     "Des micro-lésions dans les fibres musculaires",
+     "Une carence soudaine en eau"
+    ],
+    "a": 1,
+    "w": "Les courbatures proviennent de micro-lésions des fibres musculaires et de la réaction inflammatoire qui suit, et non de l'acide lactique."
+   }
+  ],
+  "src": [
+   [
+    "Courbature — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Courbature"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "couleurs-sombres-renaissance",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi les chefs-d'œuvre de la Renaissance ont-ils l'air si sombres ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "peinture",
+   "renaissance",
+   "restauration",
+   "vernis",
+   "pigments"
+  ],
+  "hook": "En visitant un musée, as-tu déjà remarqué que les vieux tableaux ont souvent des teintes très sombres et jaunies ? Sont-ils peints ainsi à l'origine ?",
+  "core": [
+   "Les tableaux de la Renaissance n'étaient pas aussi sombres au moment de leur création. Leur aspect actuel est le résultat du vieillissement naturel des matériaux.",
+   "Au fil des siècles, le vernis appliqué pour protéger la peinture s'oxyde et prend une teinte jaune ou brune.",
+   "Certains pigments chimiques utilisés par les artistes se dégradent aussi avec le temps, assombrissant ou modifiant les couleurs initiales."
+  ],
+  "ex": "Lors de la restauration du plafond de la Chapelle Sixtine au cours des années 1980-1994, le nettoyage des couches de suie et de vieux vernis par des conservateurs a révélé des couleurs éclatantes et acidulées que l'on croyait perdues.",
+  "deep": "Le nettoyage des peintures anciennes est un sujet délicat pour les experts. Retirer le vernis jauni redonne sa luminosité à l'œuvre, mais certains critiques estiment qu'un nettoyage trop poussé peut altérer l'équilibre voulu par l'artiste ou enlever des retouches d'époque.",
+  "quiz": [
+   {
+    "q": "Quel composant s'oxyde principalement au fil du temps pour jaunir les peintures anciennes ?",
+    "o": [
+     "Le vernis protecteur",
+     "La toile en lin",
+     "Le châssis en bois"
+    ],
+    "a": 0,
+    "w": "Avec le temps, le vernis jauni et s'assombrit, modifiant la perception des couleurs d'origine."
+   },
+   {
+    "q": "Que révèle généralement le nettoyage d'une vieille couche de vernis sur une peinture ancienne ?",
+    "o": [
+     "Des couleurs plus ternes et sombres",
+     "Des couleurs plus lumineuses et éclatantes",
+     "La disparition totale de la peinture"
+    ],
+    "a": 1,
+    "w": "Le retrait du vernis oxydé permet de retrouver la luminosité et les teintes d'origine cachées sous les couches jaunies."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Peinture",
+    "https://www.universalis.fr/encyclopedie/peinture/"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "pression-groupe-conformite",
+  "cat": "philo",
+  "fmt": "vrai-faux",
+  "title": "La pression du groupe supprime toute liberté de pensée",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "conformisme",
+   "pensée unique",
+   "sociologie",
+   "psychologie sociale",
+   "liberté"
+  ],
+  "hook": "On a vite fait de croire que nous sommes tous des moutons manipulés par la société. Mais est-ce si simple ?",
+  "core": [
+   "Les expériences de psychologie sociale, comme celle de Solomon Asch, montrent qu'une forte majorité pousse effectivement une partie des individus à se conformer à un groupe, même dans l'erreur.",
+   "Cependant, cela n'efface pas toute réflexion : de nombreux individus résistent à cette pression, et le conformisme varie selon les cultures et les situations."
+  ],
+  "ex": "Dans l'expérience d'Asch (1951), des participants devaient identifier la longueur de lignes tracées sur des cartes. Même face à une majorité qui donnait manifestement une mauvaise réponse, un tiers des sujets finissait par s'y plier pour ne pas se faire remarquer, mais les deux tiers restaient indépendants.",
+  "deep": "En philosophie, la question du conformnisme (souvent liée au concept de « normalisation » ou d'aliénation) montre que nous sommes influencés par notre environnement social sans pour autant être totalement dépourvus de libre-arbitre. La confrontation des idées permet précisément de questionner ces évidences admises.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Dans l'expérience de Solomon Asch sur le conformisme, comment réagit la majorité des participants face à une mauvaise réponse unanime du groupe ?",
+    "o": [
+     "Tous se conforment aveuglément",
+     "Une minorité seulement cède, tandis que la majorité garde son indépendance d'esprit",
+     "Personne ne se laisse influencer"
+    ],
+    "a": 1,
+    "w": "L'expérience montre une forte pression du groupe, mais pas une soumission totale de tous les individus."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Psychologie sociale et conformisme",
+    "https://www.universalis.fr/encyclopedie/psychologie-sociale/"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "origine-et-naissance-de-l-alphabet",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "D'où vient l'alphabet et comment est-il né ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "alphabet",
+   "histoire de l'écriture",
+   "phéniciens",
+   "proto-sinaïtique",
+   "phonétisation"
+  ],
+  "hook": "Tu utilises des lettres tous les jours pour écrire, mais sais-tu qu'elles descendent toutes d'un vieux système inventé par des travailleurs sémites ?",
+  "core": [
+   "Les premiers systèmes d'écriture, comme les hiéroglyphes égyptiens ou le cunéiforme mésopotamien, utilisaient des centaines de signes complexes représentant des idées ou des syllabes.",
+   "L'alphabet est né vers le deuxième millénaire avant notre ère dans la région du Sinaï, inspiré par les hiéroglyphes égyptiens mais simplifié par des travailleurs parlant une langue sémitique.",
+   "Ce nouveau système repose sur le principe acrophonique : un signe ne représente plus un mot entier, mais le premier son du mot qui désigne ce dessin.",
+   "Les Phéniciens ont ensuite popularisé et affiné cet alphabet consonantique, qui a servi de modèle direct aux alphabets grec et latin, et, via l'araméen/nabatéen, a également influencé l'alphabet arabe."
+  ],
+  "ex": "Si le symbole d'une maison (qu'on appelle 'bayt' en sémitique) en vient à représenter le son 'b', c'est le début d'un alphabet phonétique.",
+  "deep": "Le passage d'une écriture réservée à une élite de scribes à un alphabet simple a permis de démocratiser l'écrit, car il ne demandait d'apprendre qu'une trentaine de signes au lieu de centaines de pictogrammes.",
+  "quiz": [
+   {
+    "q": "Quel principe a permis de transformer des dessins en lettres alphabétiques ?",
+    "o": [
+     "Le principe acrophonique (utiliser le son initial d'un mot)",
+     "Le tirage au sort des symboles",
+     "L'utilisation exclusive de chiffres"
+    ],
+    "a": 0,
+    "w": "Le signe représente le son initial du mot illustré par le dessin, ce qui permet de simplifier l'écriture."
+   },
+   {
+    "q": "Quel peuple a grandement contribué à diffuser l'alphabet ancêtre du grec et du latin ?",
+    "o": [
+     "Les Phéniciens",
+     "Les Romains",
+     "Les Aztèques"
+    ],
+    "a": 0,
+    "w": "Les Phéniciens ont propagé leur alphabet à travers le commerce en Méditerranée, inspirant de nombreux alphabets ultérieurs."
+   }
+  ],
+  "src": [
+   [
+    "History of the alphabet – Wikipedia",
+    "https://en.wikipedia.org/wiki/History_of_the_alphabet"
+   ]
+  ],
+  "created": "2026-12-27"
+ }
+]

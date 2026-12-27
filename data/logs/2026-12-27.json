@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-27",
+ "runs": [
+  {
+   "date": "2026-12-27",
+   "started": "2026-12-27T07:56:56.127Z",
+   "finished": "2026-12-27T08:10:29.901Z",
+   "dry": false,
+   "target": 13,
+   "generated": 12,
+   "validated": 11,
+   "rejected": 2,
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : Expected double-quoted property name in JSON at position 252 (line 7 column 7) — nouvel essai.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Les poissons rouges ont une mémoire de trois secondes",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Le poisson rouge n'a que 3 secondes de mémoire »"
+    },
+    {
+     "cat": "science",
+     "title": "Venimeux ou vénéneux : quelle est la différence ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.larousse.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "venimeux-ou-veneneux"
+    },
+    {
+     "cat": "tech",
+     "title": "Le cloud, c'est quoi concrètement ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "le-cloud-cest-quoi-concretement"
+    },
+    {
+     "cat": "maths",
+     "title": "Le paradoxe de Fermi : où sont passés les extraterrestres ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_Fermi",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "paradoxe-fermi-probabilites-univers"
+    },
+    {
+     "cat": "geo",
+     "title": "Zones économiques exclusives : à qui appartiennent les richesses de la mer ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_f.pdf",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Zone_%C3%A9conomique_exclusive",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "zones-economiques-exclusives-zee"
+    },
+    {
+     "cat": "astro",
+     "title": "Quand le zodiaque gouvernait le corps humain",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Astrologie_m%C3%A9dicale",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "La source citée est la page d'accueil de Wikipédia, qui ne couvre pas le sujet de l'astrologie médicale. Il faut une source précise portant sur l'astrologie médicale."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "histoire",
+     "title": "D'où vient l'habitude de trinquer avant de boire ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Trinquer",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "d-ou-vient-l-habitude-de-trinquer"
+    },
+    {
+     "cat": "economie",
+     "title": "Comment fonctionne le marché des droits à polluer en Europe ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets_fr",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Sujet économique controversé : le texte ne suit pas le format « faits-positions-debats » requis pour les sujets débattus.",
+       "Chiffre « environ la moitié des émissions de l'UE » n’est pas sourcé et peut prêter à confusion (le pourcentage réel est d’environ 40‑45 %).",
+       "Affirmation « s'étend progressivement à de nouveaux secteurs, comme le transport maritime » est présentée comme un fait alors que l’inclusion du transport maritime n’est qu’en cours de proposition (prévue à partir de 2024)."
+      ]
+     },
+     "corrected": true,
+     "id": "marche-droits-polluer-europe",
+     "minorLeft": true
+    },
+    {
+     "cat": "geographie",
+     "title": "Pourquoi les Canaries et les Açores sont-elles européennes ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Canaries",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/A%C3%A7ores",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "paradoxe-canaries-acores"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi avons-nous des courbatures après l'effort ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Courbature",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "courbatures-apres-effort"
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi les chefs-d'œuvre de la Renaissance ont-ils l'air si sombres ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/peinture/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "couleurs-sombres-renaissance"
+    },
+    {
+     "cat": "philo",
+     "title": "La pression du groupe supprime toute liberté de pensée",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/psychologie-sociale/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pression-groupe-conformite"
+    },
+    {
+     "cat": "langues",
+     "title": "D'où vient l'alphabet et comment est-il né ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://en.wikipedia.org/wiki/History_of_the_alphabet",
+       "ok": true
+      },
+      {
+       "url": "https://www.britannica.com/topic/alphabet-writing",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "origine-et-naissance-de-l-alphabet"
+    }
+   ],
+   "calls": 61,
+   "failedCalls": 11
+  }
+ ]
+}

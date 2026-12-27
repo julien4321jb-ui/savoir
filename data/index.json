@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-26-140",
+ "rev": "2026-12-27-151",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -48,6 +48,10 @@
   {
    "f": "2026-12-26.json",
    "n": 12
+  },
+  {
+   "f": "2026-12-27.json",
+   "n": 11
   }
  ],
  "cards": [
@@ -1170,6 +1174,94 @@
    "title": "Pourquoi avons-nous l'impression que le temps passe plus vite en vieillissant ?",
    "created": "2026-12-26",
    "file": "2026-12-26.json"
+  },
+  {
+   "id": "venimeux-ou-veneneux",
+   "cat": "science",
+   "fmt": "comparaison",
+   "title": "Venimeux ou vénéneux : quelle est la différence ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "le-cloud-cest-quoi-concretement",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Le cloud, c'est quoi concrètement ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "paradoxe-fermi-probabilites-univers",
+   "cat": "maths",
+   "fmt": "lecon",
+   "title": "Le paradoxe de Fermi : où sont passés les extraterrestres ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "zones-economiques-exclusives-zee",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Zones économiques exclusives : à qui appartiennent les richesses de la mer ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "d-ou-vient-l-habitude-de-trinquer",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "D'où vient l'habitude de trinquer avant de boire ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "marche-droits-polluer-europe",
+   "cat": "economie",
+   "fmt": "lecon",
+   "title": "Comment fonctionne le marché des droits à polluer en Europe ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "paradoxe-canaries-acores",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Pourquoi les Canaries et les Açores sont-elles européennes ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "courbatures-apres-effort",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous des courbatures après l'effort ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "couleurs-sombres-renaissance",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi les chefs-d'œuvre de la Renaissance ont-ils l'air si sombres ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "pression-groupe-conformite",
+   "cat": "philo",
+   "fmt": "vrai-faux",
+   "title": "La pression du groupe supprime toute liberté de pensée",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "origine-et-naissance-de-l-alphabet",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "D'où vient l'alphabet et comment est-il né ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
   }
  ]
 }

@@ -1,6 +1,7 @@
 {
   "cardsPerNight": 13,
   "dailyNew": 5,
+  "riddleEvery": 3,
   "ai": {
     "providers": {
       "gemini":     { "base": "https://generativelanguage.googleapis.com/v1beta/openai", "key": "GEMINI_API_KEY", "pauseMs": 7000 },
@@ -37,5 +38,40 @@
     { "id": "arts",       "name": "Arts",         "color": "#952b8a", "icon": "M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8zM7.5 11.5h.01M10 7.5h.01M15 7.5h.01" },
     { "id": "philo",      "name": "Philosophie",  "color": "#45474d", "icon": "M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z" },
     { "id": "langues",    "name": "Langues",      "color": "#006d85", "icon": "M4 5h11v8H8l-4 3zM15 9h5v8l-3-2h-6v-2" }
+  ],
+  "miniSeries": [
+    { "id": "pieges-du-hasard", "name": "Les pièges du hasard", "cat": "maths", "episodes": [
+      {"title": "Un test fiable à 99 % peut se tromper une fois sur deux"},
+      {"title": "Après un exploit, pourquoi c'est souvent moins bien ?"},
+      {"title": "Pourquoi les petits groupes donnent des résultats extrêmes"},
+      {"title": "Les avions revenus de mission cachaient la vraie réponse"},
+      {"title": "Pourquoi l'incroyable arrive tous les jours"}
+    ] },
+    { "id": "manipuler-avec-des-chiffres", "name": "Comment on te manipule avec des chiffres", "cat": "economie", "episodes": [
+      {"title": "Le graphique qui transforme une bosse en montagne"},
+      {"title": "« Le risque augmente de 50 % » : faut-il avoir peur ?"},
+      {"title": "Les glaces provoquent-elles des noyades ?"},
+      {"title": "+2 points ou +20 % ? La même hausse, deux effets"},
+      {"title": "Choisir la bonne date pour prouver ce qu'on veut"}
+    ] },
+    { "id": "pieges-de-ton-cerveau", "name": "Les pièges de ton cerveau", "cat": "philo", "episodes": [
+      {"title": "Pourquoi on ne voit que ce qui nous donne raison", "angle": "Le biais de confirmation, et une façon simple de le contrer."},
+      {"title": "Le premier chiffre entendu fausse ton jugement", "angle": "L'effet d'ancrage, avec un exemple de prix ou de négociation."},
+      {"title": "Pourquoi on a du mal à abandonner un mauvais projet", "angle": "Les coûts irrécupérables : pourquoi l'argent ou le temps déjà dépensé ne devrait pas compter."},
+      {"title": "Pourquoi perdre 50 € fait plus mal que gagner 50 € ne fait plaisir", "angle": "L'aversion à la perte, en précisant que son ampleur est discutée par les chercheurs."},
+      {"title": "Après coup, tout semblait évident", "angle": "Le biais rétrospectif, et l'intérêt de noter ses prévisions à l'avance."}
+    ] },
+    { "id": "demeler-le-vrai-du-faux", "name": "Démêler le vrai du faux", "cat": "tech", "episodes": [
+      {"title": "D'où vient vraiment cette information ?", "angle": "Remonter à la source d'origine d'une information au lieu de se fier au dernier site qui la reprend."},
+      {"title": "Comment retrouver l'origine d'une photo", "angle": "La recherche d'image inversée, et le piège de la vraie photo sortie de son contexte."},
+      {"title": "Une étude dit que… : laquelle, et sur qui ?", "angle": "Taille du groupe, groupe de comparaison, résultat confirmé ou non par d'autres études."},
+      {"title": "Pourquoi une intelligence artificielle peut inventer avec assurance", "angle": "Les hallucinations des IA génératives, et comment vérifier une réponse."}
+    ] },
+    { "id": "l-argent-simplement", "name": "L'argent expliqué simplement", "cat": "economie", "episodes": [
+      {"title": "Les intérêts composés : quand l'argent fait des petits", "angle": "Le mécanisme des intérêts sur les intérêts, dans les deux sens : épargne et dette. Aucun conseil de placement."},
+      {"title": "Pourquoi 100 € d'aujourd'hui ne valent pas 100 € de demain", "angle": "L'effet de l'inflation sur le pouvoir d'achat."},
+      {"title": "D'où vient l'argent que prête une banque ?", "angle": "La création monétaire par le crédit, expliquée simplement et de façon neutre."},
+      {"title": "Action et obligation : quelle différence ?", "angle": "Être propriétaire d'une part ou prêter de l'argent. Aucun conseil de placement."}
+    ] }
   ]
 }

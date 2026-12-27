@@ -44,6 +44,24 @@ function openSeries(cards, cat) {
     .filter(s => s.next <= s.total);
 }
 
+/** Prochain épisode manquant des mini-séries prévues dans config.json (dans l'ordre), ou null. */
+export function nextPlanned(miniSeries, cards) {
+  for (const s of miniSeries || []) {
+    const have = new Set(cards.filter(c => c.series && c.series.id === s.id).map(c => c.series.ep));
+    const i = s.episodes.findIndex((_, k) => !have.has(k + 1));
+    if (i < 0) continue;
+    const e = s.episodes[i];
+    return { cat: s.cat, topic: { title: e.title, angle: e.angle, keywords: e.keywords || [], fmt: 'serie', planned: true, series: { id: s.id, name: s.name, ep: i + 1, total: s.episodes.length } } };
+  }
+  return null;
+}
+/** Faut-il une nouvelle énigme cette nuit ? (une tous les `every` jours) */
+export function riddleDue(cards, today, every) {
+  if (!every) return false;
+  const last = cards.filter(c => c.fmt === 'enigme').map(c => c.created).sort().pop();
+  return !last || (Date.parse(today) - Date.parse(last)) / 864e5 >= every;
+}
+
 function pickExamples(cards, fmt, cat) {
   const same = cards.filter(c => c.fmt === fmt);
   const ex = [...same.filter(c => c.cat === cat), ...same.filter(c => c.cat !== cat)].slice(0, 2);
@@ -71,34 +89,45 @@ export async function run({ dataDir = join(ROOT, 'data'), configPath = join(ROOT
   }
 
   const target = count ?? cfg.cardsPerNight ?? 13;
-  const quota = plan(categories, existing, target);
+  // L'épisode du jour et l'énigme prennent la place de cartes ordinaires : le volume total ne change pas.
+  const episode = nextPlanned((cfg.miniSeries || []).filter(s => categories.some(c => c.id === s.cat)), existing);
+  const riddleCat = riddleDue(existing, today, cfg.riddleEvery) && categories.some(c => c.id === 'maths') ? 'maths' : null;
+  const plannedIds = new Set((cfg.miniSeries || []).map(s => s.id));
+  const quota = plan(categories, existing, Math.max(0, target - (episode ? 1 : 0) - (riddleCat ? 1 : 0)));
   log(`Savoir — fabrication du ${today} : ${target} carte(s) visée(s).`);
 
   try {
     for (const cat of categories) {
       if (stopped) break;
-      const want = quota[cat.id]; if (!want) continue;
-      log(`\n[${cat.name}] ${want} carte(s)`);
+      const want = quota[cat.id], ep = episode && episode.cat === cat.id ? episode.topic : null, riddle = riddleCat === cat.id;
+      if (!want && !ep && !riddle) continue;
+      log(`\n[${cat.name}] ${want + (ep ? 1 : 0) + (riddle ? 1 : 0)} carte(s)`);
       const titles = existing.filter(c => c.cat === cat.id).map(c => c.title).slice(-200);
-      const series = openSeries(existing, cat.id);
+      const series = openSeries(existing, cat.id).filter(s => !plannedIds.has(s.id));
       const forceFmt = CONTROVERSIAL.includes(cat.id) ? 'faits-positions-debats' : null;
 
       // 1. Choix des sujets (quelques propositions de plus que nécessaire, pour absorber les doublons).
-      const { data: tp } = await ai.ask('generate', topicsPrompt({ cat, count: want + 2, existingTitles: titles, openSeries: series, forceFmt }));
-      const proposals = (Array.isArray(tp?.topics) ? tp.topics : []).filter(t => t && typeof t.title === 'string');
-      const chosen = [];
-      for (const t of proposals) {
-        if (chosen.length >= want) break;
-        const continuing = t.fmt === 'serie' && t.series && series.find(s => s.id === t.series.id);
-        if (continuing) t.series = { id: continuing.id, name: continuing.name, ep: continuing.next, total: continuing.total };
-        if (forceFmt && !continuing) t.fmt = forceFmt;
-        if (!['lecon', 'vrai-faux', 'comparaison', 'serie', 'chiffre', 'faits-positions-debats'].includes(t.fmt)) t.fmt = 'lecon';
-        if (t.fmt === 'serie' && !t.series) t.fmt = 'lecon';
-        if (t.fmt === 'serie' && !continuing) t.series = { id: slugify(t.series.id || t.series.name || t.title).slice(0, 40), name: t.series.name || t.title, ep: 1, total: Math.min(Math.max(+t.series.total || 4, 2), 8) };
-        const dup = findDuplicate(t, [...known, ...accepted.map(signature)]);
-        if (dup) { entries.push({ cat: cat.id, title: t.title, status: 'rejetée', step: 'sujet', reason: `trop proche de « ${dup.title} »` }); log(`  ✗ sujet écarté (doublon) : ${t.title}`); continue; }
-        chosen.push(t);
-      }
+      const pickTopics = async (want, forceFmt, series) => {
+        const { data: tp } = await ai.ask('generate', topicsPrompt({ cat, count: want + 2, existingTitles: titles, openSeries: series, forceFmt }));
+        const proposals = (Array.isArray(tp?.topics) ? tp.topics : []).filter(t => t && typeof t.title === 'string');
+        const chosen = [];
+        for (const t of proposals) {
+          if (chosen.length >= want) break;
+          const continuing = t.fmt === 'serie' && t.series && series.find(s => s.id === t.series.id);
+          if (continuing) t.series = { id: continuing.id, name: continuing.name, ep: continuing.next, total: continuing.total };
+          if (forceFmt && !continuing) t.fmt = forceFmt;
+          if (t.fmt !== forceFmt && !['lecon', 'vrai-faux', 'comparaison', 'serie', 'chiffre', 'faits-positions-debats'].includes(t.fmt)) t.fmt = 'lecon';
+          if (t.fmt === 'serie' && !t.series) t.fmt = 'lecon';
+          if (t.fmt === 'serie' && !continuing) t.series = { id: slugify(t.series.id || t.series.name || t.title).slice(0, 40), name: t.series.name || t.title, ep: 1, total: Math.min(Math.max(+t.series.total || 4, 2), 8) };
+          const dup = findDuplicate(t, [...known, ...accepted.map(signature)]);
+          if (dup) { entries.push({ cat: cat.id, title: t.title, status: 'rejetée', step: 'sujet', reason: `trop proche de « ${dup.title} »` }); log(`  ✗ sujet écarté (doublon) : ${t.title}`); continue; }
+          chosen.push(t);
+        }
+        return chosen;
+      };
+      const chosen = ep ? [ep] : [];
+      if (want) chosen.push(...await pickTopics(want, forceFmt, series));
+      if (riddle) chosen.push(...await pickTopics(1, 'enigme', []));
 
       // 2. Rédaction, vérifications et relecture de chaque carte.
       for (const topic of chosen) {
@@ -139,7 +168,7 @@ export async function run({ dataDir = join(ROOT, 'data'), configPath = join(ROOT
             continue;
           }
           card.src = links.valid;
-          const dup = findDuplicate(card, [...known, ...accepted.map(signature)]);
+          const dup = topic.planned ? null : findDuplicate(card, [...known, ...accepted.map(signature)]);
           if (dup) { entry.reason = `doublon de « ${dup.title} »`; log(`  ✗ doublon : ${card.title}`); break; }
 
           const sourcesInfo = links.report.map(r => `- ${r.u} : ${r.ok ? `répond, titre réel « ${r.title || 'sans titre'} »` : `ne répond pas (${r.reason}), retirée`}`).join('\n');
@@ -160,7 +189,7 @@ export async function run({ dataDir = join(ROOT, 'data'), configPath = join(ROOT
             log(`  … à corriger : ${card.title}`);
             continue;
           }
-          if (verdict === 'corriger' && reviewFix) {
+          if (verdict === 'corriger' && reviewFix && card.fmt !== 'enigme') {
             // Déjà corrigée une fois : les remarques restantes sont des détails, la carte est gardée.
             accepted.push(card); entry.status = 'validée'; entry.id = card.id; entry.minorLeft = true; delete entry.reason;
             log(`  ✓ ${card.title} (remarques mineures restantes)`);

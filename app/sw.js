@@ -12,8 +12,13 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k.startsWith('savoir-app-') && k !== SHELL).map(k => caches.delete(k))))
-    .then(() => self.clients.claim()));
+    .then(async keys => {
+      const old = keys.filter(k => k.startsWith('savoir-app-') && k !== SHELL);
+      await Promise.all(old.map(k => caches.delete(k)));
+      await self.clients.claim();
+      // Mise à jour de l'app : la page ouverte se recharge pour passer tout de suite à la nouvelle version.
+      if (old.length) for (const c of await self.clients.matchAll({ type: 'window' })) c.navigate(c.url).catch(() => {});
+    }));
 });
 
 // Réseau d'abord (contenu frais), cache si hors ligne.
@@ -32,7 +37,9 @@ async function cacheFirst(req, cacheName) {
   const cache = await caches.open(cacheName);
   const hit = await cache.match(req);
   if (hit) return hit;
-  const res = await fetch(req);
+  let res;
+  try { res = await fetch(req); }
+  catch (err) { const old = await cache.match(req, { ignoreSearch: true }); if (old) return old; throw err; } // hors ligne : version précédente du fichier
   if (res.ok || res.type === 'opaque') cache.put(req, res.clone());
   return res;
 }

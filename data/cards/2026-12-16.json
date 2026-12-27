@@ -135,6 +135,16 @@
     "https://fr.wikipedia.org/wiki/Paradoxe_des_anniversaires"
    ]
   ],
-  "created": "2026-12-16"
+  "created": "2026-12-16",
+  "guess": {
+   "q": "À partir de combien de personnes y a-t-il une chance sur deux que deux d'entre elles aient le même anniversaire ?",
+   "o": [
+    "23",
+    "90",
+    "183",
+    "366"
+   ],
+   "a": 0
+  }
  }
 ]

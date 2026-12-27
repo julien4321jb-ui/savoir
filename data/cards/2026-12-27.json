@@ -533,5 +533,792 @@
    ]
   ],
   "created": "2026-12-27"
+ },
+ {
+  "id": "hasard-test-fiable-99",
+  "cat": "maths",
+  "fmt": "serie",
+  "title": "Un test fiable à 99 % peut se tromper une fois sur deux",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "probabilités",
+   "faux positif",
+   "fréquence de base"
+  ],
+  "hook": "Un test fiable à 99 % te déclare positif. Tu te dis que c'est sûr à 99 %. Pourtant, il n'y a parfois qu'une chance sur deux que ce soit vrai.",
+  "core": [
+   "Imagine 10 000 personnes. Une maladie en touche 1 %, soit 100 personnes. Le test repère 99 % des malades et ne se trompe que sur 1 % des personnes saines.",
+   "Sur les 100 malades, 99 sont positifs. Mais sur les 9 900 personnes saines, 1 % sont positives par erreur : 99 aussi.",
+   "Résultat : 198 tests positifs, dont la moitié sont de fausses alertes. Plus ce qu'on cherche est rare, plus les fausses alertes prennent de la place."
+  ],
+  "ex": "Même logique pour une caméra qui repère des suspects dans une foule : si presque personne n'est suspect, presque toutes les alertes concernent des innocents.",
+  "deep": "Un test positif reste une information importante : ici, il fait passer la probabilité de 1 % à 50 %. C'est pour cela qu'on fait souvent un second test de confirmation.",
+  "series": {
+   "id": "pieges-du-hasard",
+   "name": "Les pièges du hasard",
+   "total": 5,
+   "ep": 1
+  },
+  "quiz": [
+   {
+    "q": "De quoi dépend surtout la valeur d'un résultat positif, en plus de la fiabilité du test ?",
+    "o": [
+     "De l'âge du test",
+     "De la rareté de ce qu'on cherche",
+     "Du nombre de personnes qui le font passer"
+    ],
+    "a": 1,
+    "w": "Si la chose cherchée est très rare, même un bon test produit surtout de fausses alertes."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Oubli de la fréquence de base",
+    "https://fr.wikipedia.org/wiki/Oubli_de_la_fr%C3%A9quence_de_base"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "hasard-retour-a-la-moyenne",
+  "cat": "maths",
+  "fmt": "serie",
+  "title": "Après un exploit, pourquoi c'est souvent moins bien ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "hasard",
+   "moyenne",
+   "performance"
+  ],
+  "hook": "Un sportif fait le match de sa vie, puis redevient « normal » au suivant. Pression ? Grosse tête ? Souvent, ni l'un ni l'autre.",
+  "core": [
+   "Un résultat mélange le niveau réel et la chance du jour. Un résultat exceptionnel a en général profité des deux.",
+   "La fois suivante, le niveau est toujours là, mais la chance, elle, revient à la normale. Le résultat se rapproche donc de la moyenne.",
+   "Cela marche dans les deux sens : après une très mauvaise journée, la suivante est souvent meilleure, sans que personne n'ait rien fait."
+  ],
+  "ex": "Une classe répond au hasard à 100 questions vrai ou faux. Les meilleurs dépassent 60 points. Refais-leur passer un test : ils retombent autour de 50.",
+  "deep": "Ce piège s'appelle la régression vers la moyenne. Il fait croire qu'une punition marche (on punit après un gros raté) et qu'un compliment nuit (on félicite après un exploit).",
+  "series": {
+   "id": "pieges-du-hasard",
+   "name": "Les pièges du hasard",
+   "total": 5,
+   "ep": 2
+  },
+  "quiz": [
+   {
+    "q": "Tu prends un remède au pire moment de ton rhume et tu vas mieux après. Que peux-tu en conclure ?",
+    "o": [
+     "Le remède marche",
+     "Le remède ne marche pas",
+     "Rien de sûr : au pire moment, on va souvent mieux ensuite de toute façon"
+    ],
+    "a": 2,
+    "w": "Pour savoir, il faut comparer avec des personnes qui n'ont pas pris le remède."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Régression vers la moyenne",
+    "https://fr.wikipedia.org/wiki/R%C3%A9gression_vers_la_moyenne"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "hasard-petits-nombres",
+  "cat": "maths",
+  "fmt": "serie",
+  "title": "Pourquoi les petits groupes donnent des résultats extrêmes",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "échantillon",
+   "statistiques",
+   "hasard"
+  ],
+  "hook": "Le meilleur et le pire taux de réussite au bac sont souvent ceux de petits lycées. Ce n'est pas forcément une question de qualité.",
+  "core": [
+   "Lance une pièce 4 fois : obtenir 4 « face » n'a rien d'étonnant. Lance-la 400 fois : tu seras presque toujours proche de la moitié.",
+   "Plus un groupe est petit, plus le hasard peut faire bouger son résultat, vers le haut comme vers le bas.",
+   "Avant de t'étonner d'un pourcentage, demande donc toujours : sur combien de personnes ?"
+  ],
+  "ex": "Un restaurant noté 5/5 avec 3 avis en dit moins qu'un restaurant noté 4,6/5 avec 900 avis.",
+  "deep": "Un grand groupe ne suffit pas toujours : s'il est mal choisi (par exemple seulement des volontaires), le résultat peut rester faux, même avec des milliers de réponses.",
+  "series": {
+   "id": "pieges-du-hasard",
+   "name": "Les pièges du hasard",
+   "total": 5,
+   "ep": 3
+  },
+  "quiz": [
+   {
+    "q": "Un hôpital voit 45 naissances par jour, un autre 15. Lequel a le plus de journées avec plus de 60 % de garçons ?",
+    "o": [
+     "Le grand",
+     "Le petit",
+     "Les deux pareil"
+    ],
+    "a": 1,
+    "w": "Avec 15 naissances, le hasard s'écarte plus souvent de 50 %. La plupart des gens répondent « les deux pareil »."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — Insensitivity to sample size",
+    "https://en.wikipedia.org/wiki/Insensitivity_to_sample_size"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "hasard-biais-des-survivants",
+  "cat": "maths",
+  "fmt": "serie",
+  "title": "Les avions revenus de mission cachaient la vraie réponse",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "biais des survivants",
+   "Abraham Wald",
+   "raisonnement"
+  ],
+  "hook": "Pendant la Seconde Guerre mondiale, on étudie les impacts sur les bombardiers rentrés de mission. Où faut-il renforcer le blindage ?",
+  "core": [
+   "Le réflexe : renforcer les zones les plus touchées. Le statisticien Abraham Wald recommande l'inverse : renforcer les zones presque intactes.",
+   "Les avions observés sont ceux qui sont revenus. Leurs impacts montrent donc où un avion peut être touché et rentrer quand même.",
+   "Les avions touchés ailleurs ne sont pas là pour être comptés. L'information la plus importante est dans ce qu'on ne voit pas."
+  ],
+  "ex": "« Les objets d'autrefois étaient plus solides. » Peut-être, mais on ne voit plus que ceux qui ont tenu : les autres sont à la décharge depuis longtemps.",
+  "deep": "Wald n'avait aucune donnée directe sur les avions perdus, et d'autres causes étaient possibles, comme une panne. Son raisonnement restait donc une déduction prudente.",
+  "series": {
+   "id": "pieges-du-hasard",
+   "name": "Les pièges du hasard",
+   "total": 5,
+   "ep": 4
+  },
+  "quiz": [
+   {
+    "q": "« Ces trois milliardaires ont quitté l'école, donc les études ne servent à rien. » Que manque-t-il ?",
+    "o": [
+     "Le nom de leur école",
+     "Tous ceux qui ont quitté l'école et n'ont pas réussi",
+     "Le montant exact de leur fortune"
+    ],
+    "a": 1,
+    "w": "On ne raconte que les gagnants. Sans les autres, impossible de juger."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Biais des survivants",
+    "https://fr.wikipedia.org/wiki/Biais_des_survivants"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "hasard-coincidences",
+  "cat": "maths",
+  "fmt": "serie",
+  "title": "Pourquoi l'incroyable arrive tous les jours",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "coïncidence",
+   "probabilités",
+   "loi de Littlewood"
+  ],
+  "hook": "Tu penses à un ami perdu de vue, et il t'appelle dans la minute. Un signe ? Regarde plutôt combien de fois ça aurait pu arriver.",
+  "core": [
+   "Un événement qui a une chance sur un million de t'arriver aujourd'hui paraît impossible.",
+   "Mais dans un pays de 68 millions d'habitants, il arrive en moyenne à 68 personnes chaque jour.",
+   "On remarque et on raconte la coïncidence. On oublie toutes les fois où l'on a pensé à quelqu'un qui n'a pas appelé."
+  ],
+  "ex": "Le mathématicien Littlewood s'en amusait : si tu vis un petit événement par seconde, 8 heures par jour, tu en vis un million en 35 jours environ. Tu as donc droit à un « miracle » à peu près chaque mois.",
+  "deep": "Cela ne prouve pas que toute coïncidence est due au hasard. Mais une coïncidence seule n'est pas une preuve : il faut compter aussi les ratés.",
+  "series": {
+   "id": "pieges-du-hasard",
+   "name": "Les pièges du hasard",
+   "total": 5,
+   "ep": 5
+  },
+  "quiz": [
+   {
+    "q": "Quelqu'un gagne deux fois au loto dans sa vie. Quelle est la bonne question à se poser ?",
+    "o": [
+     "Quelle était sa chance à lui, précisément ?",
+     "Quelle est la chance que cela arrive à quelqu'un, quelque part, un jour ?",
+     "Quels numéros a-t-il joués ?"
+    ],
+    "a": 1,
+    "w": "Avec des millions de joueurs pendant des années, il devient probable que cela arrive à quelqu'un."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Loi de Littlewood",
+    "https://fr.wikipedia.org/wiki/Loi_de_Littlewood"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "chiffres-axe-tronque",
+  "cat": "economie",
+  "fmt": "serie",
+  "title": "Le graphique qui transforme une bosse en montagne",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "graphique",
+   "axe",
+   "manipulation"
+  ],
+  "hook": "Deux graphiques montrent exactement les mêmes chiffres. Sur l'un, rien ne bouge. Sur l'autre, c'est l'explosion.",
+  "core": [
+   "Tout se joue sur l'axe vertical. S'il commence à 0, les barres gardent leurs vraies proportions.",
+   "S'il commence à 95, une barre à 100 paraît cinq fois plus haute qu'une barre à 96, alors que l'écart réel est d'environ 4 %.",
+   "Le réflexe à prendre : avant de regarder la courbe, regarde où commence l'axe."
+  ],
+  "ex": "Des ventes qui passent de 96 à 100 : dessinées à partir de 0, les barres sont presque identiques. Dessinées à partir de 95, on croit à un triomphe.",
+  "deep": "Un axe coupé n'est pas toujours malhonnête : pour une courbe de température du corps, partir de 0 rendrait une fièvre invisible. Le problème, c'est quand rien ne le signale.",
+  "series": {
+   "id": "manipuler-avec-des-chiffres",
+   "name": "Comment on te manipule avec des chiffres",
+   "total": 5,
+   "ep": 1
+  },
+  "quiz": [
+   {
+    "q": "Que regarder en premier sur un graphique ?",
+    "o": [
+     "Les couleurs",
+     "Où commence l'axe vertical",
+     "L'épaisseur du trait"
+    ],
+    "a": 1,
+    "w": "Un axe coupé grossit visuellement les petites différences."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — Misleading graph",
+    "https://en.wikipedia.org/wiki/Misleading_graph"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "chiffres-risque-relatif",
+  "cat": "economie",
+  "fmt": "serie",
+  "title": "« Le risque augmente de 50 % » : faut-il avoir peur ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "risque relatif",
+   "risque absolu",
+   "médias"
+  ],
+  "hook": "« Ce produit augmente le risque de 50 % ! » Le chiffre peut être exact, et pourtant ne presque rien changer pour toi.",
+  "core": [
+   "Imagine un risque qui passe de 2 à 3 personnes sur 1 000. En proportion, c'est bien +50 %.",
+   "Mais en nombre réel, cela fait une seule personne de plus sur 1 000.",
+   "Le premier chiffre s'appelle le risque relatif, le second l'augmentation absolue. Le plus spectaculaire est souvent le seul qu'on te montre."
+  ],
+  "ex": "L'inverse existe aussi : « réduit le risque de moitié » peut vouloir dire passer de 2 à 1 sur 10 000.",
+  "deep": "Le risque relatif reste utile. Une hausse de 50 % sur un risque déjà fréquent concerne beaucoup de monde. La bonne question est toujours : 50 % de combien ?",
+  "series": {
+   "id": "manipuler-avec-des-chiffres",
+   "name": "Comment on te manipule avec des chiffres",
+   "total": 5,
+   "ep": 2
+  },
+  "quiz": [
+   {
+    "q": "Un risque passe de 1 à 2 sur 10 000. Quelle phrase est vraie ?",
+    "o": [
+     "Le risque a doublé",
+     "Une personne de plus sur 10 000 est concernée",
+     "Les deux sont vraies"
+    ],
+    "a": 2,
+    "w": "Ce sont deux façons de dire la même chose, mais elles ne font pas du tout le même effet."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Risque relatif",
+    "https://fr.wikipedia.org/wiki/Risque_relatif"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "chiffres-correlation-causalite",
+  "cat": "economie",
+  "fmt": "serie",
+  "title": "Les glaces provoquent-elles des noyades ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "corrélation",
+   "causalité",
+   "facteur caché"
+  ],
+  "hook": "Les jours où l'on vend le plus de glaces, il y a aussi plus de noyades. Faut-il interdire les glaces ?",
+  "core": [
+   "Les deux chiffres montent ensemble : on dit qu'ils sont corrélés. Mais l'un ne cause pas l'autre.",
+   "Un troisième élément explique les deux : la chaleur. Quand il fait chaud, on mange des glaces et on se baigne.",
+   "Devant deux courbes qui se suivent, cherche donc ce troisième élément, ou demande-toi si la cause n'est pas dans l'autre sens."
+  ],
+  "ex": "Il y a plus de naissances là où il y a plus de nids de cigognes. Une explication possible : les zones rurales ont plus de cigognes et de plus grandes familles.",
+  "deep": "Une corrélation n'est pas inutile pour autant : c'est un indice. Pour prouver une cause, on compare des groupes semblables qui ne diffèrent que sur un point.",
+  "series": {
+   "id": "manipuler-avec-des-chiffres",
+   "name": "Comment on te manipule avec des chiffres",
+   "total": 5,
+   "ep": 3
+  },
+  "quiz": [
+   {
+    "q": "Au collège, les élèves aux plus grands pieds sont meilleurs en maths. Pourquoi ?",
+    "o": [
+     "Les grands pieds aident à réfléchir",
+     "Ils sont en moyenne plus âgés",
+     "C'est forcément une erreur de mesure"
+    ],
+    "a": 1,
+    "w": "L'âge est le facteur caché : il fait grandir les pieds et avancer le programme."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Corrélation n'implique pas causalité",
+    "https://fr.wikipedia.org/wiki/Cum_hoc_ergo_propter_hoc"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "chiffres-points-et-pourcents",
+  "cat": "economie",
+  "fmt": "serie",
+  "title": "+2 points ou +20 % ? La même hausse, deux effets",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "pourcentage",
+   "points",
+   "taux"
+  ],
+  "hook": "Un taux passe de 10 % à 12 %. L'un annonce « une petite hausse de 2 points », l'autre « un bond de 20 % ». Qui ment ?",
+  "core": [
+   "Personne. De 10 à 12, il y a 2 points d'écart : c'est la simple soustraction entre deux pourcentages.",
+   "Mais 2 représente 20 % de 10 : en proportion, le taux a bien augmenté de 20 %.",
+   "Chacun choisit la version qui l'arrange. Pour y voir clair, cherche toujours les deux taux : celui de départ et celui d'arrivée."
+  ],
+  "ex": "Un crédit qui passe de 2 % à 3 % : « seulement 1 point de plus », mais les intérêts de la première année augmentent de moitié.",
+  "deep": "L'erreur est souvent involontaire : beaucoup de gens disent « 2 % de hausse » en voulant dire « 2 points ». Les deux taux d'origine lèvent toujours le doute.",
+  "series": {
+   "id": "manipuler-avec-des-chiffres",
+   "name": "Comment on te manipule avec des chiffres",
+   "total": 5,
+   "ep": 4
+  },
+  "quiz": [
+   {
+    "q": "Un taux passe de 4 % à 5 %. Il a augmenté de…",
+    "o": [
+     "1 %",
+     "1 point, soit 25 %",
+     "5 points"
+    ],
+    "a": 1,
+    "w": "5 − 4 = 1 point. Et 1 représente un quart de 4, donc +25 %."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Point de pourcentage",
+    "https://fr.wikipedia.org/wiki/Point_de_pourcentage"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "chiffres-periode-choisie",
+  "cat": "economie",
+  "fmt": "serie",
+  "title": "Choisir la bonne date pour prouver ce qu'on veut",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "picorage",
+   "période",
+   "données"
+  ],
+  "hook": "Le même produit a « gagné 50 % » et « perdu 10 % ». Les deux affirmations sont vraies. Comment est-ce possible ?",
+  "core": [
+   "Son prix valait 100 il y a deux ans, 60 il y a un an, et 90 aujourd'hui.",
+   "Depuis un an, il a gagné 50 %. Depuis deux ans, il a perdu 10 %. Tout dépend du point de départ choisi.",
+   "Ne montrer que la période ou les exemples qui arrangent s'appelle le picorage, ou « cherry picking » en anglais."
+  ],
+  "ex": "Une publicité cite trois clients ravis. Rien ne dit combien ont été déçus.",
+  "deep": "Le picorage n'est pas toujours volontaire : on retient plus facilement ce qui confirme ce qu'on pense déjà. Le bon réflexe est de demander à voir la période longue, ou tous les cas.",
+  "series": {
+   "id": "manipuler-avec-des-chiffres",
+   "name": "Comment on te manipule avec des chiffres",
+   "total": 5,
+   "ep": 5
+  },
+  "quiz": [
+   {
+    "q": "Quelle question pose-t-on face à « +50 % depuis mars » ?",
+    "o": [
+     "Pourquoi avoir choisi mars comme départ ?",
+     "Est-ce que mars a 31 jours ?",
+     "Est-ce que 50 est un nombre rond ?"
+    ],
+    "a": 0,
+    "w": "Si mars était un point très bas, la hausse est surtout un retour à la normale."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Cherry picking (picorage)",
+    "https://fr.wikipedia.org/wiki/Cherry_picking"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-batte-et-balle",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "La batte et la balle",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "intuition",
+   "calcul",
+   "réflexion"
+  ],
+  "hook": "Une question très courte, connue pour piéger beaucoup de monde.",
+  "core": [
+   "« 10 centimes » vient tout seul à l'esprit. Mais alors la batte coûterait 1,10 €, et le total ferait 1,20 €.",
+   "Avec une balle à 5 centimes, la batte coûte 1,05 €. L'écart est bien de 1 € et le total de 1,10 €."
+  ],
+  "riddle": "Une batte et une balle coûtent 1,10 € au total. La batte coûte 1 € de plus que la balle.",
+  "hint": "Vérifie ta première réponse : l'écart entre les deux prix fait-il vraiment 1 € ?",
+  "deep": "Une réponse qui arrive sans effort mérite cinq secondes de vérification. Cette question vient d'un test publié en 2005 par le chercheur Shane Frederick, qui mesure justement cette capacité à se méfier de sa première idée.",
+  "quiz": [
+   {
+    "q": "Combien coûte la balle ?",
+    "o": [
+     "10 centimes",
+     "5 centimes",
+     "1 centime"
+    ],
+    "a": 1,
+    "w": "La balle coûte 5 centimes."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — Cognitive reflection test",
+    "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-quatre-cartes",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "Les quatre cartes",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "logique",
+   "Wason",
+   "vérification"
+  ],
+  "hook": "Dans sa version classique, environ 80 % des gens se trompent.",
+  "core": [
+   "Le D : s'il n'y a pas de 5 derrière, la règle est fausse.",
+   "Le 7 : s'il y a un D derrière, la règle est fausse aussi.",
+   "Le 5 ne sert à rien : la règle ne dit pas que seul un D peut aller avec un 5. Le K n'est pas concerné."
+  ],
+  "riddle": "Quatre cartes sont posées devant toi. Chacune a une lettre d'un côté et un chiffre de l'autre. Tu vois : D, K, 5 et 7. On t'affirme : « S'il y a un D d'un côté, il y a un 5 de l'autre. »",
+  "hint": "Cherche les cartes qui pourraient prouver que la règle est fausse.",
+  "deep": "On cherche spontanément ce qui confirme une idée (le 5), alors que c'est ce qui pourrait la contredire (le 7) qui permet de la tester.",
+  "quiz": [
+   {
+    "q": "Quelles cartes faut-il retourner pour vérifier la règle ?",
+    "o": [
+     "D seulement",
+     "D et 5",
+     "D et 7",
+     "Les quatre"
+    ],
+    "a": 2,
+    "w": "Il faut retourner le D et le 7."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Tâche de sélection de Wason",
+    "https://fr.wikipedia.org/wiki/T%C3%A2che_de_s%C3%A9lection_de_Wason"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-loup-chevre-chou",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "Le loup, la chèvre et le chou",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "logique",
+   "traversée",
+   "classique"
+  ],
+  "hook": "Un grand classique des problèmes de traversée.",
+  "core": [
+   "Il emmène la chèvre, puis revient seul.",
+   "Il emmène le loup, et ramène la chèvre.",
+   "Il emmène le chou, revient seul, puis repart avec la chèvre. Cela fait 4 allers et 3 retours."
+  ],
+  "riddle": "Un fermier doit faire passer une rivière à un loup, une chèvre et un chou. Sa barque ne peut porter que lui et un seul des trois. Sans lui, le loup mange la chèvre, et la chèvre mange le chou.",
+  "hint": "Rien n'interdit de ramener quelqu'un en arrière.",
+  "deep": "La clé est d'accepter un pas en arrière : ramener la chèvre semble annuler le travail déjà fait, mais c'est ce qui débloque tout.",
+  "quiz": [
+   {
+    "q": "Combien de trajets faut-il au minimum, en comptant les allers et les retours ?",
+    "o": [
+     "5",
+     "7",
+     "9"
+    ],
+    "a": 1,
+    "w": "Il faut 7 trajets."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Problème du loup, de la chèvre et du chou",
+    "https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_loup,_de_la_ch%C3%A8vre_et_du_chou"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-nenuphars",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "Le lac aux nénuphars",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "croissance",
+   "doublement",
+   "intuition"
+  ],
+  "hook": "Une petite question sur ce qui double chaque jour.",
+  "core": [
+   "La surface double chaque jour.",
+   "Si le lac est plein le 48e jour, il était donc à moitié plein la veille, le 47e jour."
+  ],
+  "riddle": "Des nénuphars recouvrent peu à peu un lac. Chaque jour, la surface couverte double. Il leur faut 48 jours pour couvrir le lac entier.",
+  "hint": "Pars de la fin, et remonte d'un jour.",
+  "deep": "Ce qui double régulièrement paraît négligeable très longtemps, puis explose. Ici, 5 jours avant la fin, le lac n'est couvert qu'à 3 % environ.",
+  "quiz": [
+   {
+    "q": "Au bout de combien de jours la moitié du lac est-elle couverte ?",
+    "o": [
+     "24 jours",
+     "36 jours",
+     "47 jours"
+    ],
+    "a": 2,
+    "w": "La moitié est couverte au bout de 47 jours."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — Cognitive reflection test",
+    "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-deux-gardiens",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "Les deux gardiens",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "logique",
+   "mensonge",
+   "vérité"
+  ],
+  "hook": "L'un dit toujours la vérité, l'autre ment toujours. Mais lequel ?",
+  "core": [
+   "Le gardien honnête te rapporte fidèlement le mensonge de l'autre : il montre la mauvaise porte.",
+   "Le menteur déforme la bonne réponse de l'autre : il montre aussi la mauvaise porte.",
+   "Dans les deux cas, on te montre la prison. Tu prends l'autre porte."
+  ],
+  "riddle": "Deux portes : l'une mène à la liberté, l'autre à une prison. Devant elles, deux gardiens. L'un dit toujours la vérité, l'autre ment toujours, et tu ne sais pas qui est qui. Eux savent tout. Tu n'as droit qu'à une seule question, posée à un seul gardien.",
+  "hint": "Trouve une question qui oblige les deux gardiens à te donner la même réponse.",
+  "deep": "Quand tu ne peux pas savoir à qui te fier, cherche une question dont la réponse t'aide dans tous les cas.",
+  "quiz": [
+   {
+    "q": "Quelle question te permet de sortir à coup sûr ?",
+    "o": [
+     "« Es-tu le menteur ? »",
+     "« Quelle porte l'autre gardien me montrerait-il pour la liberté ? »",
+     "« Quelle porte mène à la liberté ? »"
+    ],
+    "a": 1,
+    "w": "Tu demandes ce que dirait l'autre, puis tu prends la porte opposée."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — Knights and Knaves",
+    "https://en.wikipedia.org/wiki/Knights_and_Knaves"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-huit-billes",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "Huit billes et une balance",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "pesée",
+   "logique",
+   "information"
+  ],
+  "hook": "Tu as une balance à deux plateaux, et le droit de t'en servir le moins possible.",
+  "core": [
+   "Pèse 3 billes contre 3 billes, et laisse les 2 autres de côté.",
+   "Si un côté descend, la bille lourde est parmi ces 3 : pèses-en une contre une autre. Si c'est l'équilibre, c'est la troisième.",
+   "Si la première pesée est à l'équilibre, la lourde est parmi les 2 restantes : pèse-les l'une contre l'autre."
+  ],
+  "riddle": "Huit billes ont exactement la même apparence. Sept pèsent le même poids, la huitième est un peu plus lourde. Tu disposes d'une balance à deux plateaux, sans poids gradués.",
+  "hint": "Une pesée a trois résultats possibles, pas deux : gauche, droite ou équilibre.",
+  "deep": "Le réflexe est de couper en deux (4 contre 4), ce qui demande 3 pesées. Couper en trois exploite aussi l'équilibre, qui est une information comme les autres.",
+  "quiz": [
+   {
+    "q": "Combien de pesées suffisent pour trouver la bille lourde à coup sûr ?",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1,
+    "w": "Deux pesées suffisent."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — Balance puzzle",
+    "https://en.wikipedia.org/wiki/Balance_puzzle"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-pont-et-torche",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "Le pont dans la nuit",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "optimisation",
+   "logique",
+   "temps"
+  ],
+  "hook": "Aller le plus vite possible n'est pas toujours envoyer le plus rapide.",
+  "core": [
+   "Les 1 et 2 minutes traversent (2), et le plus rapide ramène la torche (1).",
+   "Les 5 et 10 minutes traversent ensemble (10), et celui de 2 minutes ramène la torche (2).",
+   "Les 1 et 2 minutes traversent à nouveau (2). Total : 2 + 1 + 10 + 2 + 2 = 17."
+  ],
+  "riddle": "Quatre personnes doivent traverser un pont de nuit, avec une seule torche, obligatoire pour traverser. Le pont supporte deux personnes à la fois. Elles mettent 1, 2, 5 et 10 minutes. À deux, on avance au rythme du plus lent, et il faut ramener la torche.",
+  "hint": "Et si les deux plus lents traversaient ensemble ?",
+  "deep": "Faire raccompagner tout le monde par le plus rapide donne 19 minutes. Regrouper les deux lents « cache » les 5 minutes derrière les 10.",
+  "quiz": [
+   {
+    "q": "Quel est le temps minimum pour que tout le monde soit passé ?",
+    "o": [
+     "17 minutes",
+     "19 minutes",
+     "21 minutes"
+    ],
+    "a": 0,
+    "w": "17 minutes suffisent."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — Bridge and torch problem",
+    "https://en.wikipedia.org/wiki/Bridge_and_torch_problem"
+   ]
+  ],
+  "created": "2026-12-27"
+ },
+ {
+  "id": "enigme-corde-autour-de-la-terre",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "La corde autour de la Terre",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "cercle",
+   "intuition",
+   "géométrie"
+  ],
+  "hook": "Ton intuition va probablement protester.",
+  "core": [
+   "Si le tour augmente de 1 mètre, le rayon augmente de 1 mètre divisé par 6,28.",
+   "Cela fait environ 16 cm, partout autour de la Terre."
+  ],
+  "riddle": "Une corde fait exactement le tour de la Terre, supposée parfaitement ronde, soit environ 40 000 km. On l'allonge d'un seul mètre, puis on la soulève partout à la même hauteur du sol.",
+  "hint": "Le tour d'un cercle, c'est environ 6,28 fois son rayon, quelle que soit sa taille.",
+  "deep": "Le résultat ne dépend pas de la taille du cercle : avec un ballon ou une planète, 1 mètre de corde en plus donne toujours 16 cm. On se trompe parce qu'on compare 1 mètre à 40 000 km.",
+  "quiz": [
+   {
+    "q": "Qu'est-ce qui peut passer sous la corde ?",
+    "o": [
+     "Rien, même pas une feuille de papier",
+     "Une fourmi, tout juste",
+     "Un chat"
+    ],
+    "a": 2,
+    "w": "L'espace est d'environ 16 cm : un chat peut passer."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia (en anglais) — String girdling Earth",
+    "https://en.wikipedia.org/wiki/String_girdling_Earth"
+   ]
+  ],
+  "created": "2026-12-27"
  }
 ]

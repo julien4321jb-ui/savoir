@@ -240,7 +240,16 @@
     "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001127"
    ]
   ],
-  "created": "2026-12-15"
+  "created": "2026-12-15",
+  "guess": {
+   "q": "Combien d'espèces d'animaux, de plantes et de champignons vivraient sur Terre ?",
+   "o": [
+    "Environ 100 000",
+    "Environ 9 millions",
+    "Environ 1 milliard"
+   ],
+   "a": 1
+  }
  },
  {
   "id": "arctique-revendications",

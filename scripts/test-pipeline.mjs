@@ -1,15 +1,24 @@
 // Test complet de la fabrication avec des IA simulées (aucune clé nécessaire).
 // Les liens sont vérifiés pour de vrai (réseau requis). Travaille sur une copie des données.
 // Usage : node scripts/test-pipeline.mjs
-import { cpSync, mkdtempSync, rmSync, existsSync, readFileSync } from 'node:fs';
+import { cpSync, mkdtempSync, rmSync, existsSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from './lib/util.mjs';
-import { run } from './generate.mjs';
+import { run, nextPlanned, riddleDue } from './generate.mjs';
+import { validateCard } from './lib/schema.mjs';
+import { buildIndex } from './build-index.mjs';
 
 const tmp = mkdtempSync(join(tmpdir(), 'savoir-pipeline-'));
 cpSync(join(ROOT, 'data'), join(tmp, 'data'), { recursive: true });
 const dataDir = join(tmp, 'data');
+// Point de départ fixe : seulement les cartes du premier jour, pour que le test ne dépende pas des cartes ajoutées depuis.
+for (const d of ['cards', 'logs']) for (const f of readdirSync(join(dataDir, d))) if (f !== '2026-12-15.json') rmSync(join(dataDir, d, f));
+await buildIndex(dataDir);
+const CFG = JSON.parse(readFileSync(join(ROOT, 'config.json'), 'utf8'));
+const configPath = join(tmp, 'config.json'), configPath2 = join(tmp, 'config2.json');
+writeFileSync(configPath, JSON.stringify({ ...CFG, miniSeries: [], riddleEvery: 0 }));
+writeFileSync(configPath2, JSON.stringify({ ...CFG, riddleEvery: 3, miniSeries: [{ id: 'serie-test', name: 'Série de test', cat: 'histoire', episodes: [{ title: 'Comment naît une série de test', angle: 'Test.' }, { title: 'La suite de la série de test', angle: 'Test.' }] }] }));
 const BASE = JSON.parse(readFileSync(join(dataDir, 'index.json'), 'utf8')).cards.length; // cartes déjà publiées
 const W = 'https://fr.wikipedia.org/wiki/';
 
@@ -42,7 +51,9 @@ function fakeCard(cat, title, fmt, attempt) {
     src: SRC[cat]
   };
   if (fmt === 'vrai-faux') c.verdict = attempt === 0 ? 'PEUT-ÊTRE' : 'VRAI'; // 1re version invalide
-  if (fmt === 'chiffre') c.big = '≈ 3,14159';
+  if (fmt === 'chiffre') { c.big = '≈ 3,14159'; c.guess = { q: 'Combien vaut environ pi ?', o: ['1', '3', '10'], a: 1 }; }
+  if (fmt === 'enigme') { delete c.ex; c.riddle = 'Un énoncé de test assez long pour être accepté.'; c.hint = 'Un indice de test.'; c.src = [['Wikipédia — Pi', W + 'Pi']]; }
+  if (fmt === 'serie' && cat === 'histoire') c.src = SRC.nature;
   if (fmt === 'faits-positions-debats') { c.facts = ['Fait établi numéro un, de test.', 'Fait établi numéro deux, de test.']; c.who = [['Acteur A', 'Position de test de A.'], ['Acteur B', 'Position de test de B.']]; c.debate = ['Point de désaccord de test.']; }
   return c;
 }
@@ -57,13 +68,14 @@ function fake(entry, messages) {
   const all = messages.map(m => m.content).join('\n');
   if (/Propose \d+ sujet/.test(last)) {
     const cat = last.match(/identifiant "([a-z]+)"/)[1];
+    if (/obligatoirement "enigme"/.test(last)) return JSON.stringify({ topics: [{ title: 'Le casse-tête de test', fmt: 'enigme', keywords: ['logique', 'test'] }] });
     return JSON.stringify({ topics: TOPICS[cat] || [] });
   }
   if (/Carte à relire/.test(last)) {
     families.push(entry.family);
     const card = JSON.parse(last.slice(last.indexOf('{'), last.indexOf('\n\nVérification automatique')));
     const catName = last.match(/Catégorie : ([^.]+)./)[1];
-    if (catName === 'Maths') return JSON.stringify({ verdict: 'rejeter', problems: ['Sujet trop vague pour une carte « chiffre ».'] });
+    if (catName === 'Maths' && !card.riddle) return JSON.stringify({ verdict: 'rejeter', problems: ['Sujet trop vague pour une carte « chiffre ».'] });
     if (catName === 'Science' && !/corrigée/.test(card.hook)) return JSON.stringify({ verdict: 'corriger', problems: ["L'accroche doit mentionner la chlorophylle."], fixes: 'Reformuler l\'accroche.' });
     return JSON.stringify({ verdict: 'ok', problems: [] });
   }
@@ -81,7 +93,7 @@ const results = [];
 const check = (name, ok, detail = '') => { results.push(ok); console.log(`${ok ? 'OK  ' : 'ÉCHEC'} ${name}${detail ? ' — ' + detail : ''}`); };
 
 try {
-  const { summary } = await run({ dataDir, fake, today: '2026-12-16', count: 6, cats: ['science', 'nature', 'histoire', 'maths', 'geo'], log: () => {} });
+  const { summary } = await run({ dataDir, configPath, fake, today: '2026-12-16', count: 6, cats: ['science', 'nature', 'histoire', 'maths', 'geo'], log: () => {} });
   if (process.env.DEBUG) console.log(JSON.stringify(summary.cards, null, 1));
   const by = t => summary.cards.find(c => c.title.includes(t)) || {};
   console.log('\nRésultat attendu : photosynthèse, pieuvres et ONU validées ; ciel, pyramides et pi rejetées.\n');
@@ -103,8 +115,23 @@ try {
   check('Journal de la nuit écrit', existsSync(join(dataDir, 'logs', '2026-12-16.json')));
 
   // Nuit sans aucune clé : doit s'arrêter proprement sans rien casser.
-  const empty = await run({ dataDir, env: {}, today: '2026-12-17', count: 3, log: () => {} });
+  const empty = await run({ dataDir, configPath, env: {}, today: '2026-12-17', count: 3, log: () => {} });
   check('Sans clé : arrêt propre, rien de cassé', empty.summary.validated === 0 && /Clés/.test(empty.summary.stopped) && JSON.parse(readFileSync(join(dataDir, 'index.json'), 'utf8')).cards.length === BASE + 3, empty.summary.stopped);
+
+  // Mini-série prévue + énigme : deux nuits de suite.
+  const n1 = (await run({ dataDir, configPath: configPath2, fake, today: '2026-12-18', count: 2, cats: ['histoire', 'maths'], log: () => {} })).accepted;
+  check('Nuit 1 : épisode 1 et une énigme', n1.length === 2 && n1.some(c => c.series?.id === 'serie-test' && c.series.ep === 1) && n1.some(c => c.fmt === 'enigme' && c.riddle && c.hint), n1.map(c => c.title).join(' ; '));
+  const n2 = (await run({ dataDir, configPath: configPath2, fake, today: '2026-12-19', count: 1, cats: ['histoire', 'maths'], log: () => {} })).accepted;
+  check('Nuit 2 : épisode 2, pas de nouvelle énigme', n2.length === 1 && n2[0].series?.ep === 2, n2.map(c => c.title).join(' ; '));
+
+  // Cartes et réglages réels.
+  const all = readdirSync(join(ROOT, 'data', 'cards')).flatMap(f => JSON.parse(readFileSync(join(ROOT, 'data', 'cards', f), 'utf8')));
+  const cats = CFG.categories.map(c => c.id), bad = all.map(c => [c.id, validateCard(c, { categories: cats })]).filter(([, v]) => !v.ok);
+  check('Toutes les cartes publiées respectent le format', !bad.length, bad.map(([id, v]) => id + ' : ' + v.errors[0]).join(' | ') || all.length + ' cartes');
+  check('Réglages des mini-séries valides', CFG.miniSeries.every(s => cats.includes(s.cat) && s.episodes.length >= 2 && s.episodes.length <= 10));
+  const np = nextPlanned(CFG.miniSeries, all);
+  check('Prochain épisode prévu', !np || (np.topic.series.ep >= 1 && np.topic.title.length > 7), np ? `${np.topic.series.name}, épisode ${np.topic.series.ep}` : 'toutes les mini-séries sont complètes');
+  check('Rythme des énigmes', riddleDue([], '2026-12-20', 3) && !riddleDue([{ fmt: 'enigme', created: '2026-12-18' }], '2026-12-20', 3) && riddleDue([{ fmt: 'enigme', created: '2026-12-17' }], '2026-12-20', 3));
 } catch (e) {
   check('Déroulement du test', false, e.stack);
 } finally {

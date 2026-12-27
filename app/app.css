@@ -98,3 +98,15 @@ main{padding-bottom:10px}
 .series{font-size:15px;margin-top:12px}
 .series a{color:var(--a);font-weight:600}
 .next{display:block;width:100%;min-height:52px;margin:18px 0 30px;border:0;border-radius:12px;background:var(--c);color:#fff;font-weight:600}
+
+/* Deviner, énigmes, révision éclair */
+.ask{font-weight:600;font-size:19px}
+.duo{grid-template-columns:1fr 1fr}
+.duo button{text-align:center;min-height:64px;font-size:19px;font-weight:600}
+.hintbox{background:var(--bg);border-radius:10px;padding:12px;margin-top:12px!important;font-size:15px}
+.ract{display:flex;gap:10px;margin-top:14px}
+.ract button,.ghost{flex:1;min-height:48px;border:1.5px solid var(--a);color:var(--a);background:none;border-radius:12px;font-size:15px}
+.ghost{display:block;width:100%;margin:-18px 0 30px}
+#rest.in{animation:in .35s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.blk .srs{margin-top:14px}

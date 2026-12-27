@@ -22,15 +22,16 @@ const FORMAT_HELP = {
   'vrai-faux': 'Vrai ou faux : le titre est une affirmation ; verdict "VRAI" ou "FAUX" ; hook, core, ex, deep.',
   'comparaison': 'Comparaison de 2 (ou 3) notions souvent confondues : cmp = [["Notion", "définition"], …], plus hook, core, ex, deep.',
   'serie': 'Épisode d\'une série : series = { id, name, ep, total } ; hook, core, ex, deep.',
-  'chiffre': 'Chiffre du jour : big = le chiffre court (ex. "≈ 8,7 millions"), hook avec la source et la date, core, ex, deep.',
-  'faits-positions-debats': 'Faits · positions · débats : facts (faits établis), who = [["Acteur", "sa position et ses arguments"], …], debate (points de désaccord), hook. core est facultatif.'
+  'chiffre': 'Chiffre du jour : big = le chiffre court (ex. "≈ 8,7 millions"), guess = une question « à deviner » posée AVANT la lecture, avec 3 ou 4 ordres de grandeur nettement différents dont le bon ; le titre ne doit pas donner la réponse ; hook avec la source et la date, core, ex, deep.',
+  'faits-positions-debats': 'Faits · positions · débats : facts (faits établis), who = [["Acteur", "sa position et ses arguments"], …], debate (points de désaccord), hook. core est facultatif.',
+  'enigme': 'Énigme : hook (une phrase de mise en situation), riddle (énoncé complet, sans ambiguïté), hint (un indice qui met sur la voie sans donner la réponse), quiz = UNE seule question avec 3 ou 4 réponses possibles (dont l\'erreur la plus tentante), core (la solution expliquée pas à pas, 2 à 5 phrases), deep (l\'idée ou le piège de raisonnement à retenir). Pas de champ ex.'
 };
 
 export const SCHEMA = `SCHÉMA JSON d'une carte :
 {
   "id": "slug-unique-en-minuscules",
   "cat": "<identifiant de catégorie>",
-  "fmt": "lecon | vrai-faux | comparaison | serie | chiffre | faits-positions-debats",
+  "fmt": "lecon | vrai-faux | comparaison | serie | chiffre | faits-positions-debats | enigme",
   "title": "Titre accrocheur",
   "min": 2,
   "level": "debutant | intermediaire | avance",
@@ -42,6 +43,9 @@ export const SCHEMA = `SCHÉMA JSON d'une carte :
   "verdict": "VRAI | FAUX (vrai-faux uniquement)",
   "cmp": [["Notion A", "Définition"], ["Notion B", "Définition"]],
   "big": "le chiffre (chiffre uniquement)",
+  "guess": { "q": "Question à deviner ?", "o": ["petit", "moyen", "grand"], "a": 1 },
+  "riddle": "Énoncé (enigme uniquement)",
+  "hint": "Indice (enigme uniquement)",
   "facts": ["faits établis (faits-positions-debats)"],
   "who": [["Acteur", "Sa position et ses arguments"]],
   "debate": ["Points de désaccord"],
@@ -64,7 +68,7 @@ Les sujets doivent rester ABORDABLES : faciles à comprendre en 2 minutes, liés
     user(`Catégorie : ${cat.name} (identifiant "${cat.id}").
 Propose ${count} sujet(s) NOUVEAU(X), différents de tous les titres déjà publiés ci-dessous (ni le même sujet, ni un angle trop proche).
 Varie les formats : ${forceFmt ? `ici, le format est obligatoirement "${forceFmt}" (sauf pour continuer une série existante).` : 'lecon, vrai-faux, comparaison, chiffre, serie (série en plusieurs épisodes sur un même thème), faits-positions-debats (obligatoire si le sujet est controversé).'}
-${openSeries.length ? `Séries en cours dans cette catégorie (tu peux proposer l'épisode suivant) :\n${openSeries.map(s => `- id "${s.id}", "${s.name}", prochain épisode ${s.next}/${s.total} ; déjà publiés : ${s.titles.join(' ; ')}`).join('\n')}\n` : ''}
+${forceFmt === 'enigme' ? "Une énigme est un problème de logique ou de raisonnement CLASSIQUE et documenté (avec une page de référence), à solution unique et vérifiable, faisable de tête en une ou deux minutes. Jamais de devinette à jeu de mots, jamais de calcul long, jamais une énigme dont tu n'es pas certain de la solution. Donne un titre qui ne révèle pas la solution.\n" : ''}${openSeries.length ? `Séries en cours dans cette catégorie (tu peux proposer l'épisode suivant) :\n${openSeries.map(s => `- id "${s.id}", "${s.name}", prochain épisode ${s.next}/${s.total} ; déjà publiés : ${s.titles.join(' ; ')}`).join('\n')}\n` : ''}
 Titres déjà publiés dans cette catégorie :
 ${existingTitles.length ? existingTitles.map(t => '- ' + t).join('\n') : '(aucun)'}
 
@@ -113,7 +117,7 @@ Vérifie :
 3. Format et simplicité : la carte respecte le format "${card.fmt}" ; un débutant la comprend sans effort.
 4. Quiz : une seule bonne réponse, l'index "a" pointe bien sur la bonne réponse, aucune ambiguïté, explication juste.
 5. Sources : semblent-elles réelles et en rapport avec le sujet (vu leur titre réel) ? Chiffres datés et sourcés, « estimation » si besoin.
-6. Actualité brûlante interdite ; astrologie présentée comme tradition non validée scientifiquement.
+${card.fmt === 'enigme' ? "Énigme : résous-la toi-même entièrement AVANT de regarder la solution proposée. Si ton résultat diffère, si plusieurs réponses sont défendables ou si l'énoncé oublie une condition, le verdict est \"rejeter\".\n" : ''}${card.fmt === 'chiffre' ? 'Question à deviner (guess) : la bonne réponse correspond bien au chiffre "big" et les autres sont nettement fausses.\n' : ''}6. Actualité brûlante interdite ; astrologie présentée comme tradition non validée scientifiquement.
 
 Ne bloque une carte que pour un vrai problème. Les petites imprécisions sont acceptables :
 - Une source de référence générale (article Wikipédia, site d'une institution) qui couvre le sujet de la carte suffit. Ne demande pas une source par phrase ni pour chaque chiffre courant et bien établi.

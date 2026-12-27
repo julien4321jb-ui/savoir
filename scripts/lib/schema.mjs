@@ -1,8 +1,8 @@
 // Validation d'une carte : vérifie le schéma, nettoie les champs propres à d'autres formats.
-export const FORMATS = ['lecon', 'vrai-faux', 'comparaison', 'serie', 'chiffre', 'faits-positions-debats'];
+export const FORMATS = ['lecon', 'vrai-faux', 'comparaison', 'serie', 'chiffre', 'faits-positions-debats', 'enigme'];
 export const LEVELS = ['debutant', 'intermediaire', 'avance'];
-const ONLY = { verdict: ['vrai-faux'], cmp: ['comparaison'], big: ['chiffre'], facts: ['faits-positions-debats'], who: ['faits-positions-debats'], debate: ['faits-positions-debats'], series: ['serie'] };
-const KNOWN = ['id', 'cat', 'fmt', 'title', 'min', 'level', 'keywords', 'hook', 'core', 'ex', 'deep', 'verdict', 'cmp', 'big', 'facts', 'who', 'debate', 'series', 'quiz', 'src', 'created'];
+const ONLY = { verdict: ['vrai-faux'], cmp: ['comparaison'], big: ['chiffre'], guess: ['chiffre'], riddle: ['enigme'], hint: ['enigme'], facts: ['faits-positions-debats'], who: ['faits-positions-debats'], debate: ['faits-positions-debats'], series: ['serie'] };
+const KNOWN = ['id', 'cat', 'fmt', 'title', 'min', 'level', 'keywords', 'hook', 'core', 'ex', 'deep', 'verdict', 'cmp', 'big', 'guess', 'riddle', 'hint', 'facts', 'who', 'debate', 'series', 'quiz', 'src', 'created'];
 
 const isStr = (v, min = 1, max = 2000) => typeof v === 'string' && v.trim().length >= min && v.length <= max;
 const isStrArr = (v, min, max, smin, smax) => Array.isArray(v) && v.length >= min && v.length <= max && v.every(x => isStr(x, smin, smax));
@@ -29,12 +29,23 @@ export function validateCard(input, { categories = [] } = {}) {
   const needCore = c.fmt !== 'faits-positions-debats';
   if (needCore || c.core !== undefined) if (!isStrArr(c.core, 2, 5, 15, 600)) e.push('core : 2 à 5 phrases.');
   if (needCore) {
-    if (!isStr(c.ex, 15, 600)) e.push('ex : un exemple concret (15 à 600 caractères).');
+    if (c.fmt !== 'enigme' && !isStr(c.ex, 15, 600)) e.push('ex : un exemple concret (15 à 600 caractères).');
     if (!isStr(c.deep, 15, 700)) e.push('deep : une nuance (15 à 700 caractères).');
   }
   if (c.fmt === 'vrai-faux' && !['VRAI', 'FAUX'].includes(c.verdict)) e.push('verdict : VRAI ou FAUX.');
   if (c.fmt === 'comparaison' && !isPairs(c.cmp, 2, 3)) e.push('cmp : 2 ou 3 paires [notion, définition].');
   if (c.fmt === 'chiffre' && !isStr(c.big, 1, 40)) e.push('big : le chiffre mis en avant (40 caractères max).');
+  if (c.fmt === 'chiffre') {
+    const g = c.guess;
+    if (!g || !isStr(g.q, 8, 300) || !isStrArr(g.o, 3, 4, 1, 60) || new Set(g.o.map(o => o.trim().toLowerCase())).size !== g.o.length || !Number.isInteger(g.a) || g.a < 0 || g.a >= g.o.length)
+      e.push('guess : { q, o (3 ou 4 ordres de grandeur différents), a (index de la bonne réponse) }.');
+    else c.guess = { q: g.q, o: g.o, a: g.a };
+  }
+  if (c.fmt === 'enigme') {
+    if (!isStr(c.riddle, 30, 900)) e.push("riddle : l'énoncé de l'énigme (30 à 900 caractères).");
+    if (!isStr(c.hint, 10, 300)) e.push('hint : un indice (10 à 300 caractères).');
+    if (Array.isArray(c.quiz) && c.quiz.length !== 1) e.push('quiz : une seule question pour une énigme.');
+  }
   if (c.fmt === 'faits-positions-debats') {
     if (!isStrArr(c.facts, 2, 6, 15, 600)) e.push('facts : 2 à 6 faits établis.');
     if (!isPairs(c.who, 2, 6)) e.push('who : 2 à 6 paires [acteur, position].');

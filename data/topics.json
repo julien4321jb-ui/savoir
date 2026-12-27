@@ -1803,5 +1803,185 @@
    "proto-sinaïtique",
    "phonétisation"
   ]
+ },
+ {
+  "id": "hasard-test-fiable-99",
+  "cat": "maths",
+  "title": "Un test fiable à 99 % peut se tromper une fois sur deux",
+  "keywords": [
+   "probabilités",
+   "faux positif",
+   "fréquence de base"
+  ]
+ },
+ {
+  "id": "hasard-retour-a-la-moyenne",
+  "cat": "maths",
+  "title": "Après un exploit, pourquoi c'est souvent moins bien ?",
+  "keywords": [
+   "hasard",
+   "moyenne",
+   "performance"
+  ]
+ },
+ {
+  "id": "hasard-petits-nombres",
+  "cat": "maths",
+  "title": "Pourquoi les petits groupes donnent des résultats extrêmes",
+  "keywords": [
+   "échantillon",
+   "statistiques",
+   "hasard"
+  ]
+ },
+ {
+  "id": "hasard-biais-des-survivants",
+  "cat": "maths",
+  "title": "Les avions revenus de mission cachaient la vraie réponse",
+  "keywords": [
+   "biais des survivants",
+   "Abraham Wald",
+   "raisonnement"
+  ]
+ },
+ {
+  "id": "hasard-coincidences",
+  "cat": "maths",
+  "title": "Pourquoi l'incroyable arrive tous les jours",
+  "keywords": [
+   "coïncidence",
+   "probabilités",
+   "loi de Littlewood"
+  ]
+ },
+ {
+  "id": "chiffres-axe-tronque",
+  "cat": "economie",
+  "title": "Le graphique qui transforme une bosse en montagne",
+  "keywords": [
+   "graphique",
+   "axe",
+   "manipulation"
+  ]
+ },
+ {
+  "id": "chiffres-risque-relatif",
+  "cat": "economie",
+  "title": "« Le risque augmente de 50 % » : faut-il avoir peur ?",
+  "keywords": [
+   "risque relatif",
+   "risque absolu",
+   "médias"
+  ]
+ },
+ {
+  "id": "chiffres-correlation-causalite",
+  "cat": "economie",
+  "title": "Les glaces provoquent-elles des noyades ?",
+  "keywords": [
+   "corrélation",
+   "causalité",
+   "facteur caché"
+  ]
+ },
+ {
+  "id": "chiffres-points-et-pourcents",
+  "cat": "economie",
+  "title": "+2 points ou +20 % ? La même hausse, deux effets",
+  "keywords": [
+   "pourcentage",
+   "points",
+   "taux"
+  ]
+ },
+ {
+  "id": "chiffres-periode-choisie",
+  "cat": "economie",
+  "title": "Choisir la bonne date pour prouver ce qu'on veut",
+  "keywords": [
+   "picorage",
+   "période",
+   "données"
+  ]
+ },
+ {
+  "id": "enigme-batte-et-balle",
+  "cat": "maths",
+  "title": "La batte et la balle",
+  "keywords": [
+   "intuition",
+   "calcul",
+   "réflexion"
+  ]
+ },
+ {
+  "id": "enigme-quatre-cartes",
+  "cat": "maths",
+  "title": "Les quatre cartes",
+  "keywords": [
+   "logique",
+   "Wason",
+   "vérification"
+  ]
+ },
+ {
+  "id": "enigme-loup-chevre-chou",
+  "cat": "maths",
+  "title": "Le loup, la chèvre et le chou",
+  "keywords": [
+   "logique",
+   "traversée",
+   "classique"
+  ]
+ },
+ {
+  "id": "enigme-nenuphars",
+  "cat": "maths",
+  "title": "Le lac aux nénuphars",
+  "keywords": [
+   "croissance",
+   "doublement",
+   "intuition"
+  ]
+ },
+ {
+  "id": "enigme-deux-gardiens",
+  "cat": "maths",
+  "title": "Les deux gardiens",
+  "keywords": [
+   "logique",
+   "mensonge",
+   "vérité"
+  ]
+ },
+ {
+  "id": "enigme-huit-billes",
+  "cat": "maths",
+  "title": "Huit billes et une balance",
+  "keywords": [
+   "pesée",
+   "logique",
+   "information"
+  ]
+ },
+ {
+  "id": "enigme-pont-et-torche",
+  "cat": "maths",
+  "title": "Le pont dans la nuit",
+  "keywords": [
+   "optimisation",
+   "logique",
+   "temps"
+  ]
+ },
+ {
+  "id": "enigme-corde-autour-de-la-terre",
+  "cat": "maths",
+  "title": "La corde autour de la Terre",
+  "keywords": [
+   "cercle",
+   "intuition",
+   "géométrie"
+  ]
  }
 ]

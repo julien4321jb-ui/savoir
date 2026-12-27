@@ -72,8 +72,8 @@ function streak() {
 
 // ---------- Contenu ----------
 let CATS = {}, CFG = { dailyNew: 5 }, CARDS = [], BY_ID = new Map(), REV = '';
-const FMT = { 'lecon': 'Leçon', 'vrai-faux': 'Vrai ou faux', 'comparaison': 'Comparaison', 'serie': 'Série', 'chiffre': 'Chiffre du jour', 'faits-positions-debats': 'Faits · positions · débats' };
-const fmtLabel = c => c.fmt === 'serie' && c.series ? `Série · épisode ${c.series.ep}/${c.series.total}` : (FMT[c.fmt] || c.fmt);
+const FMT = { 'lecon': 'Leçon', 'vrai-faux': 'Vrai ou faux', 'comparaison': 'Comparaison', 'serie': 'Série', 'chiffre': 'Chiffre du jour', 'faits-positions-debats': 'Faits · positions · débats', 'enigme': 'Énigme' };
+const fmtLabel = c => c.fmt === 'serie' && c.series ? `${c.series.name || 'Série'} · ${c.series.ep}/${c.series.total}` : (FMT[c.fmt] || c.fmt);
 const catOf = c => CATS[c.cat] || { name: c.cat, color: '#5b6170', icon: '' };
 // Une seule couleur par catégorie dans la config : accent et teinte en sont dérivés.
 const vars = k => {
@@ -91,8 +91,8 @@ async function loadContent() {
   const [cfg, idx] = await Promise.all([getJSON('config.json'), getJSON('data/index.json')]);
   CFG = cfg; CATS = Object.fromEntries(cfg.categories.map(c => [c.id, c]));
   if (idx.rev === REV) return 0;
-  // Le nombre de cartes fait partie de l'adresse : si un fichier change, il est retéléchargé.
-  const lists = await Promise.all(idx.files.map(f => getJSON(`data/cards/${f.f}?n=${f.n}`).catch(() => [])));
+  // Le nombre de cartes et l'empreinte du fichier font partie de l'adresse : si un fichier change, il est retéléchargé.
+  const lists = await Promise.all(idx.files.map(f => getJSON(`data/cards/${f.f}?n=${f.n}${f.h ? '&h=' + f.h : ''}`).catch(() => [])));
   const before = CARDS.length;
   CARDS = lists.flat().filter(c => c && c.id && c.quiz).sort((a, b) => (b.created || '').localeCompare(a.created || ''));
   BY_ID = new Map(CARDS.map(c => [c.id, c]));
@@ -101,15 +101,39 @@ async function loadContent() {
 }
 
 // ---------- Sélection du jour ----------
-// Choisie une fois par jour : cartes jamais lues, les plus récentes d'abord, une catégorie après l'autre.
+// Choisie une fois par jour : l'épisode suivant d'une mini-série, de temps en temps une énigme,
+// puis des cartes jamais lues, les plus récentes d'abord, une catégorie après l'autre.
+
+// Un seul épisode par jour, toujours dans l'ordre. Priorité aux mini-séries de config.json, puis à celles déjà commencées.
+function nextEpisode() {
+  const by = new Map(), planned = new Set((CFG.miniSeries || []).map(s => s.id));
+  for (const c of CARDS) if (c.series) { if (!by.has(c.series.id)) by.set(c.series.id, []); by.get(c.series.id).push(c); }
+  const options = [];
+  for (const [sid, eps] of by) {
+    eps.sort((a, b) => a.series.ep - b.series.ep);
+    const i = eps.findIndex(c => !S.read[c.id]);
+    if (i < 0 || eps[i].series.ep !== i + 1) continue; // tout est lu, ou un épisode manque encore
+    options.push({ card: eps[i], rank: (planned.has(sid) ? 2 : 0) + (i > 0 ? 1 : 0) });
+  }
+  options.sort((a, b) => b.rank - a.rank);
+  return options.length ? options[0].card : null;
+}
+// Une énigme tous les CFG.riddleEvery jours.
+function nextRiddle() {
+  if (S.rid && Math.abs(daysBetween(S.rid, today())) < (CFG.riddleEvery || 3)) return null;
+  return CARDS.find(c => c.fmt === 'enigme' && !S.read[c.id]) || null;
+}
+const PICK = 2; // à augmenter quand la façon de choisir change : la sélection du jour est alors refaite
 function daily() {
-  if (S.daily.d !== today()) {
-    const fresh = CARDS.filter(c => !S.read[c.id] && !S.srs[c.id]);
+  if (S.daily.d !== today() || S.daily.p !== PICK) {
+    const max = CFG.dailyNew || 5, ep = nextEpisode(), riddle = nextRiddle();
+    const fresh = CARDS.filter(c => !S.read[c.id] && !S.srs[c.id] && !c.series && c.fmt !== 'enigme');
     const byCat = new Map();
     for (const c of fresh) { if (!byCat.has(c.cat)) byCat.set(c.cat, []); byCat.get(c.cat).push(c); }
-    const pick = [], queues = [...byCat.values()];
-    while (pick.length < (CFG.dailyNew || 5) && queues.some(q => q.length)) for (const q of queues) if (q.length && pick.length < (CFG.dailyNew || 5)) pick.push(q.shift().id);
-    S.daily = { d: today(), ids: pick }; save();
+    const pick = ep ? [ep.id] : [], queues = [...byCat.values()], room = max - (riddle ? 1 : 0);
+    while (pick.length < room && queues.some(q => q.length)) for (const q of queues) if (q.length && pick.length < room) pick.push(q.shift().id);
+    if (riddle) { pick.push(riddle.id); S.rid = today(); }
+    S.daily = { d: today(), p: PICK, ids: pick }; save();
   }
   // Une carte faite disparaît de la sélection : une nouvelle carte une fois lue, une révision une fois reprogrammée.
   const due = CARDS.filter(c => isDue(c.id) && !S.daily.ids.includes(c.id));
@@ -135,7 +159,7 @@ $('more').addEventListener('click', () => { shown += 40; renderList(); });
 
 const hayCache = new WeakMap();
 const hay = c => {
-  if (!hayCache.has(c)) hayCache.set(c, norm([c.title, c.hook, fmtLabel(c), catOf(c).name, ...(c.keywords || []), ...(c.core || []), ...(c.facts || []), ...(c.debate || []), c.ex || '', c.deep || '', c.big || '', ...(c.cmp || []).flat(), ...(c.who || []).flat()].join(' ')));
+  if (!hayCache.has(c)) hayCache.set(c, norm([c.title, c.hook, fmtLabel(c), catOf(c).name, ...(c.keywords || []), ...(c.core || []), ...(c.facts || []), ...(c.debate || []), c.ex || '', c.deep || '', c.big || '', ...(c.cmp || []).flat(), ...(c.who || []).flat(), c.riddle || ''].join(' ')));
   return hayCache.get(c);
 };
 function nextLabel(id) {
@@ -165,14 +189,14 @@ function renderList() {
     fav: "Aucun favori. Touche l'étoile en haut d'une carte pour l'ajouter ici."
   };
   const page = list.slice(0, shown);
-  const row = c => `<div class="${S.read[c.id] ? 'done' : ''}"><button class="item" data-id="${esc(c.id)}" style="${vars(c.cat)}"><span class="glyph">${icon(c.cat)}</span><span><span class="fmt">${esc(fmtLabel(c))}${S.fav[c.id] ? ' · ★' : ''}</span><h3>${esc(c.title)}</h3><span class="meta">${esc(catOf(c).name)} · ${c.min} min${nextLabel(c.id)}</span></span></button></div>`;
+  const row = c => `<div class="${S.read[c.id] ? 'done' : ''}"><button class="item" data-id="${esc(c.id)}" style="${vars(c.cat)}"><span class="glyph">${icon(c.cat)}</span><span><span class="fmt">${esc(fmtLabel(c))}${S.fav[c.id] ? ' · ★' : ''}</span><h3>${esc(c.title)}</h3><span class="meta">${esc(catOf(c).name)} · ${isDue(c.id) ? 'révision éclair' : c.min + ' min' + nextLabel(c.id)}</span></span></button></div>`;
   if (filter === 'today' && !query && page.length) {
     // Deux parties : les nouvelles cartes du jour, puis les révisions prévues aujourd'hui.
     const fresh = page.filter(c => !S.srs[c.id]), rev = page.filter(c => S.srs[c.id]);
     view = [...fresh, ...rev].map(c => c.id);
     $('secTitle').textContent = 'Nouvelles cartes du jour';
     $('list').innerHTML = (fresh.length ? fresh.map(row).join('') : '<p class="empty">Nouvelles cartes du jour terminées.</p>')
-      + (rev.length ? `<p class="sec">À revoir aujourd'hui</p><p class="hint">Des cartes déjà faites, qui reviennent pour que tu les retiennes. Réponds juste au quiz pour les espacer davantage.</p>` + rev.map(row).join('') : '');
+      + (rev.length ? `<p class="sec">À revoir aujourd'hui</p><p class="hint">Des cartes déjà faites, qui reviennent pour que tu les retiennes. Le quiz d'abord, l'explication ensuite si tu en as besoin.</p>` + rev.map(row).join('') : '');
     $('more').hidden = true;
     return;
   }
@@ -185,7 +209,7 @@ function refresh() { renderCats(); renderList(); stats(); }
 
 // ---------- Lecture d'une carte ----------
 const reader = $('reader'), body = $('body'), favBtn = $('fav');
-let cur = null, answered = 0, missed = false, lastFocus = null;
+let cur = null, mode = 'full', answered = 0, missed = false, lastFocus = null;
 const blk = (h, inner) => `<div class="blk"><h4>${h}</h4>${inner}</div>`;
 const ps = a => a.map(p => `<p>${esc(p)}</p>`).join('');
 const ul = a => `<ul>${a.map(f => `<li>${esc(f)}</li>`).join('')}</ul>`;
@@ -202,28 +226,82 @@ function seriesBlock(c) {
   return `<p class="series note">${name}Dernier épisode de la série.</p>`;
 }
 
-function openCard(id) {
-  const c = BY_ID.get(id); if (!c) return;
-  if (!reader.classList.contains('open')) lastFocus = id;
-  cur = c; answered = 0; missed = false;
-  if (!view.includes(id)) view = CARDS.map(x => x.id);
-  reader.setAttribute('style', vars(c.cat));
-  const top = `<div class="hero"><div class="wrap"><span class="fmt">${esc(fmtLabel(c))}</span><h2>${esc(c.title)}</h2><div class="cat">${esc(catOf(c).name)} · ${c.min} min${isDue(c.id) ? ' · révision' : ''}</div></div></div>`;
+// Tout le contenu à lire d'une carte (sans le quiz).
+function contentBlocks(c) {
   let h = '';
   if (c.big) h += `<div class="blk"><div class="big">${esc(c.big)}</div></div>`;
   if (c.verdict) h += `<div class="blk"><span class="vf">${esc(c.verdict)}</span></div>`;
-  h += blk("L'accroche", `<p>${esc(c.hook)}</p>`);
+  if (c.fmt !== 'enigme') h += blk("L'accroche", `<p>${esc(c.hook)}</p>`);
   if (c.cmp) h += blk('Côte à côte', `<div class="cmp">${c.cmp.map(([t, d]) => `<div><b>${esc(t)}</b>${esc(d)}</div>`).join('')}</div>`);
   if (c.facts) h += blk('<span class="tag" style="color:var(--ok)">Faits établis</span>', ul(c.facts));
   if (c.who) h += blk('<span class="tag" style="color:var(--blue)">Position de chaque acteur</span>', c.who.map(([w, d]) => `<div class="who"><b>${esc(w)}</b> — ${esc(d)}</div>`).join(''));
   if (c.debate) h += blk('<span class="tag" style="color:var(--red)">Points de désaccord</span>', ul(c.debate));
-  if (c.core) h += blk("L'essentiel", ps(c.core));
+  if (c.core) h += blk(c.fmt === 'enigme' ? 'La solution' : "L'essentiel", ps(c.core));
   if (c.ex) h += blk('Exemple concret', `<p>${esc(c.ex)}</p>`);
-  if (c.deep) h += blk('Pour aller plus loin', `<p>${esc(c.deep)}</p>`);
-  h += blk('Mini-quiz', c.quiz.map((q, i) => `<div class="q" data-q="${i}"><p>${esc(q.q)}</p><div class="opts">${q.o.map((o, j) => `<button data-j="${j}">${esc(o)}</button>`).join('')}</div><p class="why" hidden>${esc(q.w)}</p></div>`).join('') + '<p class="srs" id="srsMsg" hidden></p>');
-  h += blk('Sources', `<ul class="src">${(c.src || []).map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>`);
-  h += seriesBlock(c);
-  h += `<button class="next" id="nextBtn">Carte suivante</button>`;
+  if (c.deep) h += blk(c.fmt === 'enigme' ? "L'idée à retenir" : 'Pour aller plus loin', `<p>${esc(c.deep)}</p>`);
+  return h;
+}
+const srcBlock = c => blk('Sources', `<ul class="src">${(c.src || []).map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>`);
+// En révision, les réponses changent de place : il faut se souvenir de l'idée, pas de la position.
+function order(n, mix) {
+  const a = [...Array(n).keys()];
+  if (mix) for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+const quizBlock = (c, mix) => blk(mix ? "Tu t'en souviens ?" : 'Mini-quiz', c.quiz.map((q, i) => `<div class="q" data-q="${i}"><p>${esc(q.q)}</p><div class="opts">${order(q.o.length, mix).map(j => `<button data-j="${j}">${esc(q.o[j])}</button>`).join('')}</div><p class="why" hidden>${esc(q.w)}</p></div>`).join('') + '<p class="srs" id="srsMsg" role="status" hidden></p>');
+const nextBlock = '<button class="next" id="nextBtn">Carte suivante</button>';
+
+// Avant de lire : deviner (vrai ou faux, ou le chiffre du jour).
+function guessBlock(c) {
+  const inner = c.verdict
+    ? '<p class="ask">Vrai ou faux ?</p><div class="opts duo"><button data-g="VRAI">Vrai</button><button data-g="FAUX">Faux</button></div>'
+    : `<p class="ask">${esc(c.guess.q)}</p><div class="opts">${c.guess.o.map((o, j) => `<button data-g="${j}">${esc(o)}</button>`).join('')}</div>`;
+  return blk('À toi de deviner', inner + '<p class="srs" id="guessMsg" role="status" hidden></p>');
+}
+function riddleBlock(c) {
+  const q = c.quiz[0];
+  return blk("L'énigme", `<p>${esc(c.hook)}</p><p>${esc(c.riddle)}</p>`)
+    + `<div class="blk" id="riddle"><p class="ask">${esc(q.q)}</p><div class="opts">${q.o.map((o, j) => `<button data-r="${j}">${esc(o)}</button>`).join('')}</div>`
+    + `<p class="hintbox" id="hint" hidden>${esc(c.hint)}</p><p class="srs" id="riddleMsg" role="status" hidden></p>`
+    + '<div class="ract" id="ract"><button id="hintBtn">Un indice</button><button id="skipBtn">Voir la solution</button></div></div>';
+}
+function reveal() { const r = $('rest'); r.hidden = false; r.classList.add('in'); }
+function guessed(b) {
+  const box = b.closest('.opts'); if (box.dataset.done) return; box.dataset.done = 1;
+  const right = cur.verdict || String(cur.guess.a), ok = b.dataset.g === right;
+  box.querySelectorAll('button').forEach(x => { if (x.dataset.g === right) x.classList.add('good'); else if (x === b) x.classList.add('bad'); });
+  const m = $('guessMsg'); m.hidden = false;
+  m.textContent = ok ? 'Bien vu !' : cur.verdict ? `Raté : la bonne réponse était « ${cur.verdict === 'VRAI' ? 'Vrai' : 'Faux'} ». Voici pourquoi.` : 'Raté, et c\'est souvent là qu\'on retient le mieux.';
+  reveal();
+}
+// Énigme : ni révision ni pénalité. Trouvée, ratée ou passée, elle compte simplement comme lue.
+function solved(b) {
+  const box = $('riddle').querySelector('.opts'); if (box.dataset.done) return; box.dataset.done = 1;
+  const q = cur.quiz[0], ok = !!b && +b.dataset.r === q.a;
+  box.querySelectorAll('button').forEach(x => { if (+x.dataset.r === q.a) x.classList.add('good'); else if (x === b) x.classList.add('bad'); });
+  $('ract').hidden = true;
+  const m = $('riddleMsg'); m.hidden = false;
+  m.textContent = (ok ? 'Bravo, tu as trouvé ! ' : b ? 'Pas cette fois. ' : '') + q.w;
+  markRead(); reveal();
+}
+
+function openCard(id) {
+  const c = BY_ID.get(id); if (!c) return;
+  if (!reader.classList.contains('open')) lastFocus = id;
+  cur = c; answered = 0; missed = false;
+  mode = isDue(id) ? 'review' : S.read[id] ? 'full' : c.fmt === 'enigme' ? 'riddle' : (c.verdict || c.guess) ? 'guess' : 'full';
+  if (!view.includes(id)) view = CARDS.map(x => x.id);
+  reader.setAttribute('style', vars(c.cat));
+  const top = `<div class="hero"><div class="wrap"><span class="fmt">${esc(fmtLabel(c))}</span><h2>${esc(c.title)}</h2><div class="cat">${esc(catOf(c).name)} · ${mode === 'review' ? 'révision éclair' : c.min + ' min'}</div></div></div>`;
+  const rest = inner => `<div id="rest" hidden>${inner}</div>`;
+  let h;
+  if (mode === 'review') h = quizBlock(c, true) + nextBlock + '<button class="ghost" id="reread">Relire la carte</button>' + rest(contentBlocks(c) + srcBlock(c) + seriesBlock(c));
+  else if (mode === 'riddle') h = riddleBlock(c) + rest(contentBlocks(c) + srcBlock(c) + nextBlock);
+  else if (c.fmt === 'enigme') h = blk("L'énigme", `<p>${esc(c.hook)}</p><p>${esc(c.riddle)}</p><p class="ask">${esc(c.quiz[0].q)}</p>`) + blk('La réponse', `<p>${esc(c.quiz[0].o[c.quiz[0].a])}</p>`) + contentBlocks(c) + srcBlock(c) + nextBlock;
+  else {
+    const full = contentBlocks(c) + quizBlock(c, false) + srcBlock(c) + seriesBlock(c) + nextBlock;
+    h = mode === 'guess' ? guessBlock(c) + rest(full) : full;
+  }
   body.innerHTML = top + '<div class="wrap">' + h + '</div>';
   setFav();
   reader.classList.add('open'); reader.scrollTop = 0; document.body.style.overflow = 'hidden';
@@ -254,7 +332,12 @@ body.addEventListener('click', e => {
     }
     const i = view.indexOf(cur.id); openCard(view[(i + 1) % view.length]); return;
   }
+  if (e.target.id === 'hintBtn') { $('hint').hidden = false; e.target.hidden = true; return; }
+  if (e.target.id === 'skipBtn') { solved(null); return; }
+  if (e.target.id === 'reread') { e.target.hidden = true; reveal(); return; }
   const b = e.target.closest('.opts button'); if (!b) return;
+  if (b.dataset.g !== undefined) { guessed(b); return; }
+  if (b.dataset.r !== undefined) { solved(b); return; }
   const qd = b.closest('.q'); if (qd.dataset.done) return; qd.dataset.done = 1;
   const q = cur.quiz[+qd.dataset.q], j = +b.dataset.j;
   qd.querySelectorAll('.opts button').forEach((x, k) => { if (k === q.a) x.classList.add('good'); else if (k === j) x.classList.add('bad'); });
@@ -275,6 +358,9 @@ function finish() {
     const n = daysBetween(today(), r.due);
     m.textContent = `Relecture libre : la révision reste prévue dans ${n} jour${n > 1 ? 's' : ''}.`;
   }
+  markRead();
+}
+function markRead() {
   if (!S.read[cur.id]) S.read[cur.id] = today();
   if (!S.days.includes(today())) S.days.push(today());
   save(); stats();

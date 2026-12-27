@@ -1,57 +1,70 @@
 {
- "rev": "2026-12-27-151",
+ "rev": "2026-12-27-169-5594165f",
  "files": [
   {
    "f": "2026-12-15.json",
-   "n": 13
+   "n": 13,
+   "h": "32204199"
   },
   {
    "f": "2026-12-16.json",
-   "n": 3
+   "n": 3,
+   "h": "dee064fe"
   },
   {
    "f": "2026-12-17.json",
-   "n": 13
+   "n": 13,
+   "h": "5f6ce749"
   },
   {
    "f": "2026-12-18.json",
-   "n": 10
+   "n": 10,
+   "h": "6f7bb23c"
   },
   {
    "f": "2026-12-19.json",
-   "n": 13
+   "n": 13,
+   "h": "82a609f9"
   },
   {
    "f": "2026-12-20.json",
-   "n": 13
+   "n": 13,
+   "h": "7895c849"
   },
   {
    "f": "2026-12-21.json",
-   "n": 13
+   "n": 13,
+   "h": "ad146f94"
   },
   {
    "f": "2026-12-22.json",
-   "n": 12
+   "n": 12,
+   "h": "3cb9c84c"
   },
   {
    "f": "2026-12-23.json",
-   "n": 13
+   "n": 13,
+   "h": "aff3387a"
   },
   {
    "f": "2026-12-24.json",
-   "n": 13
+   "n": 13,
+   "h": "e5ae1bb6"
   },
   {
    "f": "2026-12-25.json",
-   "n": 12
+   "n": 12,
+   "h": "12ea3304"
   },
   {
    "f": "2026-12-26.json",
-   "n": 12
+   "n": 12,
+   "h": "ddf0cbcf"
   },
   {
    "f": "2026-12-27.json",
-   "n": 11
+   "n": 29,
+   "h": "94952d0a"
   }
  ],
  "cards": [
@@ -1260,6 +1273,150 @@
    "cat": "langues",
    "fmt": "lecon",
    "title": "D'où vient l'alphabet et comment est-il né ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "hasard-test-fiable-99",
+   "cat": "maths",
+   "fmt": "serie",
+   "title": "Un test fiable à 99 % peut se tromper une fois sur deux",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "hasard-retour-a-la-moyenne",
+   "cat": "maths",
+   "fmt": "serie",
+   "title": "Après un exploit, pourquoi c'est souvent moins bien ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "hasard-petits-nombres",
+   "cat": "maths",
+   "fmt": "serie",
+   "title": "Pourquoi les petits groupes donnent des résultats extrêmes",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "hasard-biais-des-survivants",
+   "cat": "maths",
+   "fmt": "serie",
+   "title": "Les avions revenus de mission cachaient la vraie réponse",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "hasard-coincidences",
+   "cat": "maths",
+   "fmt": "serie",
+   "title": "Pourquoi l'incroyable arrive tous les jours",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "chiffres-axe-tronque",
+   "cat": "economie",
+   "fmt": "serie",
+   "title": "Le graphique qui transforme une bosse en montagne",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "chiffres-risque-relatif",
+   "cat": "economie",
+   "fmt": "serie",
+   "title": "« Le risque augmente de 50 % » : faut-il avoir peur ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "chiffres-correlation-causalite",
+   "cat": "economie",
+   "fmt": "serie",
+   "title": "Les glaces provoquent-elles des noyades ?",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "chiffres-points-et-pourcents",
+   "cat": "economie",
+   "fmt": "serie",
+   "title": "+2 points ou +20 % ? La même hausse, deux effets",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "chiffres-periode-choisie",
+   "cat": "economie",
+   "fmt": "serie",
+   "title": "Choisir la bonne date pour prouver ce qu'on veut",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-batte-et-balle",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "La batte et la balle",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-quatre-cartes",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "Les quatre cartes",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-loup-chevre-chou",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "Le loup, la chèvre et le chou",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-nenuphars",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "Le lac aux nénuphars",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-deux-gardiens",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "Les deux gardiens",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-huit-billes",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "Huit billes et une balance",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-pont-et-torche",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "Le pont dans la nuit",
+   "created": "2026-12-27",
+   "file": "2026-12-27.json"
+  },
+  {
+   "id": "enigme-corde-autour-de-la-terre",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "La corde autour de la Terre",
    "created": "2026-12-27",
    "file": "2026-12-27.json"
   }

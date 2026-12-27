@@ -63,7 +63,7 @@ try {
   check('App ouverte sans réseau', n > 0, n + ' cartes affichées');
   const total = await evaluate(`document.getElementById('count').textContent`);
   check('Toutes les cartes disponibles hors ligne', total === '9 cartes' || /\d+ cartes/.test(total), total);
-  const card = await evaluate(`(document.querySelector('[data-k=all]').click(), document.querySelector('.item[data-id="arctique-revendications"]').click(), document.querySelector('#body .hero h2').textContent)`);
+  const card = await evaluate(`(document.querySelector('[data-k=geo]').click(), document.querySelector('.item[data-id="arctique-revendications"]').click(), document.querySelector('#body .hero h2').textContent)`);
   check('Lecture d\'une carte hors ligne', /Arctique/.test(card), card);
   const quiz = await evaluate(`(document.querySelector('#body .q button[data-j="0"]').click(), document.getElementById('srsMsg').textContent)`);
   check('Quiz et révision hors ligne', /Bravo/.test(quiz), quiz);

@@ -40,7 +40,16 @@
     "https://www.usgs.gov/special-topics/water-science-school/science/how-much-does-a-cloud-weigh"
    ]
   ],
-  "created": "2026-12-24"
+  "created": "2026-12-24",
+  "guess": {
+   "q": "À ton avis, combien pèse l'eau d'un petit nuage de beau temps ?",
+   "o": [
+    "Environ 5 kg",
+    "Environ 500 kg",
+    "Environ 500 tonnes"
+   ],
+   "a": 2
+  }
  },
  {
   "id": "comment-fonctionne-le-bluetooth",

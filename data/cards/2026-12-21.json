@@ -40,7 +40,16 @@
     "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
    ]
   ],
-  "created": "2026-12-21"
+  "created": "2026-12-21",
+  "guess": {
+   "q": "Combien de temps met la lumière du Soleil pour arriver jusqu'à toi ?",
+   "o": [
+    "Environ 1 seconde",
+    "Environ 8 minutes",
+    "Environ 8 heures"
+   ],
+   "a": 1
+  }
  },
  {
   "id": "riz-telephone-mouille-sechage",

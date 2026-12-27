@@ -138,7 +138,17 @@
     "https://fr.wikipedia.org/wiki/Loi_de_Benford"
    ]
   ],
-  "created": "2026-12-19"
+  "created": "2026-12-19",
+  "guess": {
+   "q": "Prends les populations de tous les pays. Quelle part de ces nombres commence par un 1 ?",
+   "o": [
+    "Environ 5 %",
+    "Environ 11 %",
+    "Environ 30 %",
+    "Environ 60 %"
+   ],
+   "a": 2
+  }
  },
  {
   "id": "casques-bleus-onu-pouvoir",

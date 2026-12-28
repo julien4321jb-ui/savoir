@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-28",
+ "runs": [
+  {
+   "date": "2026-12-28",
+   "started": "2026-12-28T08:58:53.726Z",
+   "finished": "2026-12-28T09:13:09.704Z",
+   "dry": false,
+   "target": 13,
+   "generated": 7,
+   "validated": 5,
+   "rejected": 3,
+   "stopped": "Plus aucune IA disponible pour « review » (hors famille openai).",
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : échec répété, passage au suivant.",
+    "groq:qwen/qwen3.8-27b : quota épuisé, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Le froid rend directement malade",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Rhume",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "le-froid-rend-il-malade"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment un site web s'affiche-t-il sur ton écran ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://developer.mozilla.org/fr/docs/Learn/Getting_started_with_the_web/How_the_web_works",
+       "ok": true
+      },
+      {
+       "url": "https://www.w3.org/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "comment-site-web-s-affiche"
+    },
+    {
+     "cat": "geo",
+     "title": "Les enclaves et exclaves : pourquoi ces aberrations géographiques ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/enclave/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Enclave",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le titre emploie le terme « aberrations », qui porte un jugement de valeur et viole la neutralité requise.",
+       "Dans la section \"who\", l’expression « sans dépendre entièrement du bon vouloir du pays hôte » suggère un parti‑pris et pourrait être reformulée de façon neutre."
+      ]
+     },
+     "corrected": true,
+     "id": "enclaves-exclaves-aberrations-geographiques",
+     "minorLeft": true
+    },
+    {
+     "cat": "nature",
+     "title": "Pourquoi les feuilles changent de couleur en automne ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Pourquoi les feuilles changent-elles de couleur en automne ? »"
+    },
+    {
+     "cat": "nature",
+     "title": "Les abeilles meurent après chaque piqûre",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Abeille_domestique",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Abeille",
+       "ok": true
+      },
+      {
+       "url": "https://www.nationalgeographic.com/animals/invertebrates/facts/honey-bee",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "abeilles-dard-mort"
+    },
+    {
+     "cat": "astro",
+     "title": "L'astrologie médicale affirme que les signes du zodiaque influencent la santé",
+     "fmt": "vrai-faux",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404, HTTP 404)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://www.nccih.nih.gov/health/astrology",
+       "ok": false,
+       "why": "HTTP 404"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Astrologie_m%C3%A9dicale",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ]
+    },
+    {
+     "cat": "histoire",
+     "title": "Pourquoi le calendrier grégorien a remplacé le julien",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Calendrier_grégorien",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "origine-calendrier-gregorien"
+    },
+    {
+     "cat": "economie",
+     "title": "Le revenu de base universel : principe, financement et enjeux",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "interrompue (plus aucune IA disponible)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Basic_income",
+       "ok": true
+      },
+      {
+       "url": "https://www.oecd.org/social/basic-income.htm",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ]
+    }
+   ],
+   "calls": 33,
+   "failedCalls": 10
+  }
+ ]
+}

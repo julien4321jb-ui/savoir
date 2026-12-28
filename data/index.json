@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-27-169-5594165f",
+ "rev": "2026-12-28-174-facb0efa",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -65,6 +65,11 @@
    "f": "2026-12-27.json",
    "n": 29,
    "h": "94952d0a"
+  },
+  {
+   "f": "2026-12-28.json",
+   "n": 5,
+   "h": "e5d01e89"
   }
  ],
  "cards": [
@@ -1419,6 +1424,46 @@
    "title": "La corde autour de la Terre",
    "created": "2026-12-27",
    "file": "2026-12-27.json"
+  },
+  {
+   "id": "le-froid-rend-il-malade",
+   "cat": "science",
+   "fmt": "vrai-faux",
+   "title": "Le froid rend directement malade",
+   "created": "2026-12-28",
+   "file": "2026-12-28.json"
+  },
+  {
+   "id": "comment-site-web-s-affiche",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment un site web s'affiche-t-il sur ton écran ?",
+   "created": "2026-12-28",
+   "file": "2026-12-28.json"
+  },
+  {
+   "id": "enclaves-exclaves-aberrations-geographiques",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Les enclaves et exclaves : pourquoi ces aberrations géographiques ?",
+   "created": "2026-12-28",
+   "file": "2026-12-28.json"
+  },
+  {
+   "id": "abeilles-dard-mort",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les abeilles meurent après chaque piqûre",
+   "created": "2026-12-28",
+   "file": "2026-12-28.json"
+  },
+  {
+   "id": "origine-calendrier-gregorien",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "Pourquoi le calendrier grégorien a remplacé le julien",
+   "created": "2026-12-28",
+   "file": "2026-12-28.json"
   }
  ]
 }

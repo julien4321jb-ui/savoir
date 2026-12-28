@@ -1,0 +1,263 @@
+[
+ {
+  "id": "le-froid-rend-il-malade",
+  "cat": "science",
+  "fmt": "vrai-faux",
+  "title": "Le froid rend directement malade",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "rhume",
+   "système immunitaire",
+   "virus",
+   "hiver",
+   "température"
+  ],
+  "hook": "À l'approche de l'hiver, on entend souvent qu'il faut se couvrir pour éviter d'attraper froid, mais le thermomètre est-il vraiment le seul coupable ?",
+  "core": [
+   "Une maladie infectieuse comme le rhume est causée par un virus ou une bactérie, et non par la baisse de température seule.",
+   "Cependant, le froid a un impact indirect : il peut assécher les muqueuses nasales, ce qui affaiblit les défenses locales contre les microbes.",
+   "En hiver, nous passons également plus de temps à l'intérieur dans des espaces clos, ce qui favorise la transmission des virus d'une personne à l'autre."
+  ],
+  "ex": "Sortir sans manteau par temps glacial ne provoque pas d'infection si aucun virus n'entre en contact avec ton organisme.",
+  "deep": "Certains virus, comme les rhinovirus responsables du rhume, se propagent aussi plus facilement dans l'air sec et froid de l'hiver.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle est la cause principale d'un rhume en hiver ?",
+    "o": [
+     "La baisse des températures extérieures",
+     "Un virus transmis par une autre personne",
+     "Le manque de soleil"
+    ],
+    "a": 1,
+    "w": "Le rhume est une infection virale. Le froid joue un rôle secondaire en facilitant la transmission ou en affaiblissant temporairement les muqueuses."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Rhume",
+    "https://fr.wikipedia.org/wiki/Rhume"
+   ]
+  ],
+  "created": "2026-12-28"
+ },
+ {
+  "id": "comment-site-web-s-affiche",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment un site web s'affiche-t-il sur ton écran ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "navigateur",
+   "HTML",
+   "CSS",
+   "rendu",
+   "web"
+  ],
+  "hook": "Quand tu cliques sur un lien, une page colorée et interactive apparaît en une fraction de seconde. Mais que se passe-t-il entre ton clic et l'affichage ?",
+  "core": [
+   "Ton navigateur envoie une requête au serveur distant qui héberge le site pour récupérer les fichiers sources.",
+   "Il reçoit d'abord du code HTML, qui structure le contenu textuel et indique où placer les images et les liens.",
+   "Il télécharge ensuite les fichiers CSS, qui définissent le design, les couleurs, les polices et la mise en page.",
+   "Enfin, le moteur du navigateur lit ce code pour dessiner la page pixel par pixel sur ton écran : c'est le rendu visuel."
+  ],
+  "ex": "Le code HTML ressemble à une recette de cuisine (« ici un titre, ici un paragraphe »), tandis que le CSS agit comme le décorateur d'intérieur (« mets le titre en gros et en bleu »).",
+  "deep": "Pour les pages complexes, un troisième langage entre en jeu : JavaScript. Il permet d'ajouter de l'interactivité, comme des animations ou des menus qui s'ouvrent au clic.",
+  "quiz": [
+   {
+    "q": "Quel langage donne principalement sa structure et son contenu textuel à une page web ?",
+    "o": [
+     "Le CSS",
+     "Le HTML",
+     "Le Wi-Fi"
+    ],
+    "a": 1,
+    "w": "Le HTML (HyperText Markup Language) est le langage de balisage qui structure les éléments d'une page."
+   },
+   {
+    "q": "Quel est le rôle du CSS dans l'affichage d'un site ?",
+    "o": [
+     "Il gère le design et la mise en page",
+     "Il stocke les photos sur le serveur",
+     "Il envoie les paquets sur Internet"
+    ],
+    "a": 0,
+    "w": "Le CSS (Cascading Style Sheets) s'occupe de l'apparence visuelle, des couleurs et de la disposition."
+   }
+  ],
+  "src": [
+   [
+    "MDN Web Docs — Comment fonctionne le Web",
+    "https://developer.mozilla.org/fr/docs/Learn/Getting_started_with_the_web/How_the_web_works"
+   ],
+   [
+    "W3C — Organisation internationale du Web",
+    "https://www.w3.org/"
+   ]
+  ],
+  "created": "2026-12-28"
+ },
+ {
+  "id": "enclaves-exclaves-aberrations-geographiques",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Les enclaves et exclaves : pourquoi ces aberrations géographiques ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "enclave",
+   "exclave",
+   "frontières",
+   "géopolitique",
+   "territoire"
+  ],
+  "hook": "Comment certains territoires se retrouvent-ils complètement enclavés à l'intérieur d'un autre pays, et quels casse-têtes cela engendre-t-il ?",
+  "facts": [
+   "Une exclave est une portion de territoire d'un État totalement séparée du reste de celui-ci par des terres étrangères. Si cette portion est totalement entourée par un seul autre pays, c'est aussi une enclave pour ce pays.",
+   "Ces configurations résultent souvent de traités historiques, de découpages coloniaux, de successions dynastiques ou de référendums d'autodétermination.",
+   "L'oblast de Kaliningrad (Russie) est une exclave, séparée du territoire russe et bordée par la Pologne, la Lituanie et la mer Baltique. Le village de Llívia (Espagne) est une enclave (et aussi exclave) totalement entouré par la France. Ce sont des exemples typiques de ces configurations géographiques."
+  ],
+  "who": [
+   [
+    "Les États possédant une exclave",
+    "Ils insistent sur le maintien de liaisons terrestres ou aériennes sécurisées (comme des couloirs de transit) pour ravitailler et administrer ces populations sans dépendre entièrement du bon vouloir du pays hôte."
+   ],
+   [
+    "Les pays hôtes (qui entourent l'enclave)",
+    "Ils veillent à leur sécurité nationale, à l'application de leurs douanes et peuvent restreindre le passage de marchandises sensibles ou militaires, surtout en période de tensions géopolitiques."
+   ]
+  ],
+  "debate": [
+   "Le droit de transit des personnes et des marchandises à travers un pays tiers doit-il primer sur la souveraineté territoriale de ce pays hôte ?",
+   "Ces frontières héritées du passé doivent-elles être figées au nom du droit international, ou modifiées pour refléter les réalités démographiques et économiques locales ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quelle est la différence principale entre une enclave et une exclave ?",
+    "o": [
+     "Une enclave est un territoire insulaire, une exclave est continentale.",
+     "Une exclave est séparée de son pays d'origine, tandis qu'une enclave est totalement entourée par un pays étranger.",
+     "Il n'y a aucune différence, ce sont exactement des synonymes."
+    ],
+    "a": 1,
+    "w": "Tout territoire enclavé est entouré par un seul pays tiers. Une exclave désigne son isolement par rapport à sa propre métropole."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis - Enclave",
+    "https://www.universalis.fr/encyclopedie/enclave/"
+   ],
+   [
+    "Wikipédia - Enclave et exclave",
+    "https://fr.wikipedia.org/wiki/Enclave"
+   ]
+  ],
+  "created": "2026-12-28"
+ },
+ {
+  "id": "abeilles-dard-mort",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les abeilles meurent après chaque piqûre",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "abeille",
+   "dard",
+   "piqûre",
+   "mort",
+   "mécanisme"
+  ],
+  "hook": "Tu as déjà entendu que les abeilles meurent quand elles piquent ? Découvrons la vérité.",
+  "core": [
+   "Chez l'abeille domestique, le dard est muni de petites crochets qui restent bloqués dans la peau de la victime.",
+   "Lorsque l'abeille essaie de s'envoler, le dard se déchire avec une partie de son abdomen, ce qui entraîne sa mort.",
+   "En revanche, la plupart des autres abeilles, comme les bourdons ou les abeilles solitaires, possèdent un dard lisse qui ne se coince pas.",
+   "Elles peuvent donc piquer plusieurs fois sans se blesser gravement."
+  ],
+  "ex": "Une abeille à miel qui pique un humain laisse son dard et meurt quelques minutes après, alors qu'un bourdon qui pique un ours garde son dard et peut recommencer.",
+  "deep": "Le mécanisme mortel n'est pas lié à la piqûre elle‑même, mais à la forme barbelée du dard qui a évolué chez les abeilles à miel pour libérer un venin efficace, même au prix de la vie de l'insecte.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle espèce d'abeille meurt généralement après avoir piqué ?",
+    "o": [
+     "Abeille domestique (abeille à miel)",
+     "Bourdon",
+     "Abeille charpentière"
+    ],
+    "a": 0,
+    "w": "Chez l'abeille à miel le dard barbelé se coince et se détache avec l'abdomen, entraînant la mort de l'insecte."
+   }
+  ],
+  "src": [
+   [
+    "Abeille domestique – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Abeille_domestique"
+   ],
+   [
+    "Abeille – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Abeille"
+   ]
+  ],
+  "created": "2026-12-28"
+ },
+ {
+  "id": "origine-calendrier-gregorien",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "Pourquoi le calendrier grégorien a remplacé le julien",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "calendrier",
+   "grégorien",
+   "julien",
+   "astronomie",
+   "Pâques",
+   "politique"
+  ],
+  "hook": "Sais-tu pourquoi on a sauté 10 jours en 1582 pour passer du calendrier julien au grégorien ?",
+  "core": [
+   "Le calendrier julien, instauré en 45 av. J.-C., accumulait un jour d'avance tous les 128 ans parce qu'il supposait une année de 365,25 jour.",
+   "Au XVIe siècle, cet écart faisait que le point d'équinoxe du printemps, fixé au 21 mars, était tombé le 11 mars, perturbant le calcul de la date de Pâques, fête centrale du christianisme.",
+   "Le pape Grégoire XIII a donc décrété en 1582 une réforme : suppression de 10 jours du calendrier et adoption d'une règle de années bissextiles plus précise (les années multiples de 100 ne sont bissextiles que si elles sont aussi multiples de 400).",
+   "Cette réforme visait à stabiliser l'équinoxe de printemps autour du 21 mars et à garantir la cohérence du calcul pascal.",
+   "Politiquement, la réforme a d'abord été adoptée par les pays catholiques, puis progressivement par les États protestants et orthodoxes."
+  ],
+  "ex": "En Italie, en Espagne et en Pologne, le jeudi 4 octobre 1582 fut suivi du vendredi 15 octobre 1582, sautant ainsi 10 jours.",
+  "deep": "Le Royaume‑Uni n’a adopté le calendrier grégorien qu’en 1752, en supprimant 11 jours, ce qui a déclenché la protestation populaire « Give us our eleven days! ».",
+  "quiz": [
+   {
+    "q": "Quel était le principal problème astronomique du calendrier julien au XVIe siècle ?",
+    "o": [
+     "Il accumulait un jour d'avance tous les 128 ans",
+     "Il était trop court de 5 minutes",
+     "Il ne tenait pas compte des éclipses"
+    ],
+    "a": 0,
+    "w": "Le calendrier julien gagnait environ 1 jour tous les 128 ans, décalant l'équinoxe."
+   },
+   {
+    "q": "Combien de jours ont été supprimés lors de l’introduction du calendrier grégorien en 1582 ?",
+    "o": [
+     "5",
+     "10",
+     "15"
+    ],
+    "a": 1,
+    "w": "Les pays qui ont adopté la réforme ont sauté exactement 10 jours du calendrier."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Calendrier grégorien",
+    "https://fr.wikipedia.org/wiki/Calendrier_grégorien"
+   ]
+  ],
+  "created": "2026-12-28"
+ }
+]

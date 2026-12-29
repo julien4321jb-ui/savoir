@@ -1,0 +1,464 @@
+[
+ {
+  "id": "sang-veineux-bleu",
+  "cat": "science",
+  "fmt": "vrai-faux",
+  "title": "Le sang dans nos veines est bleu",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "sang",
+   "veines",
+   "hémoglobine",
+   "illusion d'optique",
+   "biologie"
+  ],
+  "hook": "À travers la peau du poignet, nos vaisseaux paraissent nettement bleutés, ce qui alimente une croyance tenace sur la couleur de notre sang désoxygéné.",
+  "core": [
+   "En réalité, le sang humain n'est absolument jamais bleu : il reste toujours rouge.",
+   "Lorsqu'il quitte les poumons par les artères, il est rouge vif car l'hémoglobine qu'il contient est saturée en oxygène.",
+   "Après avoir alimenté les cellules, le sang qui remonte vers le cœur par les veines devient rouge sombre ou bordeaux, mais conserve sa couleur rouge.",
+   "Cette apparente couleur bleue résulte d'une illusion d'optique causée par la façon dont les différentes longueurs d'onde de la lumière traversent les couches de la peau."
+  ],
+  "ex": "Lors d'une prise de sang veineux au laboratoire, le liquide aspiré dans le tube sous vide est immédiatement visible : il est rouge très foncé, même sans jamais avoir touché l'air ambiant.",
+  "deep": "La lumière rouge pénètre profondément dans les tissus et est absorbée par le sang, tandis que la lumière bleue pénètre mal et se trouve réfléchie vers nos yeux par la peau située au-dessus de la veine.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle est la couleur réelle du sang désoxygéné qui circule dans nos veines ?",
+    "o": [
+     "Bleu foncé",
+     "Rouge sombre",
+     "Vert olive"
+    ],
+    "a": 1,
+    "w": "Le sang désoxygéné perd son éclat vif pour prendre une teinte rouge bordeaux, mais il ne devient jamais bleu."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Sang",
+    "https://fr.wikipedia.org/wiki/Sang"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "fermer-apps-arriere-plan-batterie",
+  "cat": "tech",
+  "fmt": "vrai-faux",
+  "title": "Fermer ses applications en arrière-plan économise la batterie de son smartphone",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "smartphone",
+   "batterie",
+   "applications",
+   "arrière-plan",
+   "RAM"
+  ],
+  "hook": "Tu as l'habitude de balayer frénétiquement toutes tes applications ouvertes vers le haut pour préserver ta batterie ? Ce réflexe produit en réalité l'effet inverse.",
+  "core": [
+   "Sur iOS comme sur Android, la plupart des applications affichées dans le sélecteur ne tournent pas activement : elles sont simplement « gelées » dans la mémoire vive (RAM).",
+   "Dans cet état de veille, l'application ne sollicite presque pas le processeur et n'a quasiment aucun impact sur la batterie.",
+   "Si tu forces la fermeture d'une application, le smartphone doit la recharger entièrement depuis sa mémoire de stockage lors de la prochaine ouverture, ce qui consomme bien plus d'énergie que de la laisser en pause."
+  ],
+  "ex": "C'est comparable à une voiture à un feu rouge : laisser le moteur tourner au ralenti quelques secondes consomme moins d'énergie que de couper le contact et redémarrer le moteur de zéro.",
+  "deep": "Tant Apple que Google ont publiquement confirmé que le système gère la mémoire vive de manière optimale sans intervention humaine. Forcer la fermeture n'est réellement utile que lorsqu'une application a planté ou si elle utilise des fonctions d'arrière-plan continues et gourmandes (comme le guidage GPS actif).",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi rouvrir une application fermée de force consomme-t-il plus d'énergie ?",
+    "o": [
+     "Le processeur doit la recharger entièrement depuis la mémoire de stockage",
+     "L'écran augmente automatiquement sa luminosité au redémarrage",
+     "Le smartphone doit obligatoirement télécharger une mise à jour"
+    ],
+    "a": 0,
+    "w": "Recharger une application depuis zéro demande un effort de calcul important au processeur, alors que la sortir de sa veille en RAM est instantané et économe."
+   }
+  ],
+  "src": [
+   [
+    "Support Apple",
+    "https://support.apple.com"
+   ],
+   [
+    "Wikipédia — Multitâche (informatique)",
+    "https://fr.wikipedia.org/wiki/Multit%C3%A2che"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "fleuves-transfrontaliers-partage-eau",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Fleuves transfrontaliers : à qui appartient l'eau ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "fleuves transfrontaliers",
+   "droit international",
+   "eau douce",
+   "ressources hydriques",
+   "bassin versant"
+  ],
+  "hook": "Plus de 300 bassins fluviaux dans le monde traversent au moins une frontière : comment s'organise le partage de cette ressource vitale entre voisins ?",
+  "facts": [
+   "La Convention des Nations unies de 1997 sur le droit relatif aux utilisations des cours d'eau internationaux (entrée en vigueur en 2014) pose deux principes majeurs : l'utilisation équitable et raisonnable de l'eau, et l'obligation de ne pas causer de préjudice important aux autres riverains.",
+   "Il n'existe pas de propriété absolue d'un fleuve transfrontalier : chaque État riverain possède des droits souverains sur la portion qui traverse son territoire, mais ces droits sont limités par ceux de ses voisins.",
+   "La gestion de l'eau dépend principalement d'accords bilatéraux ou de commissions de bassin (comme pour le Danube, le Rhin ou le Sénégal), car de nombreux pays clés n'ont pas ratifié la convention de l'ONU."
+  ],
+  "who": [
+   [
+    "Les pays d'amont (situés à la source ou au début du cours)",
+    "Ils mettent en avant le principe de souveraineté territoriale pour construire des infrastructures (barrages hydroélectriques, canaux d'irrigation) destinées à leur propre développement économique."
+   ],
+   [
+    "Les pays d'aval (situés vers l'embouchure)",
+    "Ils invoquent l'intégrité du cours d'eau, leurs droits historiques d'usage et le risque d'assèchement, qui menacerait leur agriculture, leur approvisionnement en eau potable et leur sécurité nationale."
+   ]
+  ],
+  "debate": [
+   "Comment définir juridiquement un « préjudice important » lorsqu'un barrage en amont régule le débit sans totalement couper l'eau ?",
+   "La prise en compte des droits historiques de l'aval doit-elle primer sur les besoins de développement actuels des populations situées en amont ?",
+   "L'impact du changement climatique et de la baisse des débits accentue la difficulté d'appliquer des quotas d'eau fixes définis dans des traités anciens."
+  ],
+  "quiz": [
+   {
+    "q": "Selon le droit international coutumier, quel principe encadre l'utilisation d'un fleuve transfrontalier ?",
+    "o": [
+     "Le pays d'amont dispose d'une liberté totale sur toute l'eau qui coule chez lui.",
+     "Le cours d'eau doit être partagé de manière équitable sans causer de dommage significatif aux voisins.",
+     "Le pays d'aval a un droit de veto automatique sur tout aménagement en amont."
+    ],
+    "a": 1,
+    "w": "Le droit international impose une conciliation entre le droit d'utiliser l'eau et l'obligation de ne pas nuire gravement aux autres riverains."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Fleuve international",
+    "https://fr.wikipedia.org/wiki/Fleuve_international"
+   ],
+   [
+    "Nations unies - Convention sur le droit relatif aux utilisations des cours d'eau internationaux",
+    "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-12&chapter=27&clang=_fr"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "toucher-oisillon-abandon-nid",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Toucher un oisillon tombé du nid pousse ses parents à l'abandonner",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "oisillon",
+   "oiseaux",
+   "nid",
+   "odorat",
+   "idée reçue",
+   "faune sauvage"
+  ],
+  "hook": "On entend souvent qu'il ne faut jamais toucher un oisillon tombé au sol, car l'odeur humaine pousserait sa mère à le rejeter.",
+  "core": [
+   "La grande majorité des oiseaux possèdent un odorat très peu développé et ne détectent pas l'odeur laissée par un contact humain bref.",
+   "Les parents oiseaux identifient principalement leur progéniture par la vue et, surtout, grâce aux cris de réclamation des petits.",
+   "L'investissement parental est fort : des parents ne renoncent pas à nourrir leur oisillon simplement parce qu'une main humaine l'a effleuré."
+  ],
+  "ex": "Si tu trouves un oisillon presque nu ou peu emplumé au sol, tu peux le replacer délicatement dans son nid d'origine : ses parents continueront à s'en occuper sans problème.",
+  "deep": "Attention à la distinction : si l'oisillon a déjà des plumes et sautille au sol, il s'agit souvent d'un jeune qui apprend à voler sous la surveillance discrète de ses parents. Dans ce cas, il ne faut pas le déplacer, sauf pour le percher sur une branche basse s'il est menacé par un prédateur immédiat comme un chat.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi les oiseaux n'abandonnent-ils pas un oisillon touché par un humain ?",
+    "o": [
+     "Parce qu'ils ont un odorat très peu développé pour détecter l'odeur",
+     "Parce qu'ils apprécient le contact humain",
+     "Parce qu'ils comptent leurs petits chaque jour"
+    ],
+    "a": 0,
+    "w": "La plupart des oiseaux ont un sens olfactif très réduit et se repèrent avant tout grâce à la vue et aux cris."
+   }
+  ],
+  "src": [
+   [
+    "LPO (Ligue pour la Protection des Oiseaux) — Secourir un animal en détresse",
+    "https://www.lpo.fr/"
+   ],
+   [
+    "Wikipédia — Oisillon",
+    "https://fr.wikipedia.org/wiki/Oisillon"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "astrologie-tropicale-vs-siderale",
+  "cat": "astro",
+  "fmt": "comparaison",
+  "title": "Astrologie tropicale ou sidérale : laquelle a raison ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "astrologie tropicale",
+   "astrologie sidérale",
+   "zodiaque",
+   "précession des équinoxes"
+  ],
+  "hook": "Savais-tu que la plupart des Occidentaux ne sont pas nés sous la constellation qu'indique leur horoscope ? C'est le résultat d'un grand désaccord entre deux manières de diviser le ciel.",
+  "core": [
+   "L'astrologie tropicale (occidentale) fixe le début du Bélier au moment de l'équinoxe de printemps, en se basant sur les saisons.",
+   "L'astrologie sidérale (utilisée en Inde et par certains astrologues) calcule la position des signes en fonction des constellations réelles visibles dans le ciel.",
+   "En raison d'un phénomène astronomique appelé la précession des équinoxes, l'axe de la Terre se décale lentement au fil des millénaires.",
+   "Aujourd'hui, ce décalage entre les deux zodiaques est d'environ 24 jours (estimation basée sur le décalage actuel d'environ 24°), ce qui fait que ton signe tropical ne correspond plus à ta position dans les constellations sidérales."
+  ],
+  "ex": "Si tu es né sous le signe du Bélier en astrologie tropicale (vers le mois d'avril), tu es très probablement né sous le signe des Poissons en astrologie sidérale.",
+  "deep": "La précession des équinoxes a été découverte par l'astronome grec Hipparque dans l'Antiquité. L'astrologie occidentale a choisi de rester calée sur le cycle du Soleil et des saisons, tandis que l'astrologie védique a préféré suivre le mouvement réel des étoiles.",
+  "cmp": [
+   [
+    "Astrologie tropicale",
+    "Zodiaque fixe lié aux saisons et à l'équinoxe de printemps, principalement utilisé en Occident."
+   ],
+   [
+    "Astrologie sidérale",
+    "Zodiaque mobile qui tient compte du décalage de la Terre et aligne les signes avec les constellations réelles, très utilisé en Inde."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Quel phénomène astronomique provoque le décalage entre astrologie tropicale et sidérale ?",
+    "o": [
+     "La précession des équinoxes",
+     "L'accélération de la vitesse de la lumière",
+     "La dérive des continents"
+    ],
+    "a": 0,
+    "w": "La précession des équinoxes est le lent changement de direction de l'axe de rotation de la Terre au fil des millénaires."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Précession des équinoxes",
+    "https://fr.wikipedia.org/wiki/Pr%C3%A9cession_des_%C3%A9quinoxes"
+   ],
+   [
+    "Encyclopædia Universalis - Zodiaque",
+    "https://www.universalis.fr/"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "prix-cacao-fluctuations-marche",
+  "cat": "economie",
+  "fmt": "lecon",
+  "title": "Pourquoi le prix du cacao fluctue-t-il autant en supermarché ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "cacao",
+   "chocolat",
+   "prix",
+   "marchés à terme",
+   "agriculture"
+  ],
+  "hook": "Le prix de ta tablette de chocolat favorite peut grimper du jour au lendemain. Derrière cette hausse se cache un marché mondial très sensible aux aléas de la nature et de la spéculation.",
+  "core": [
+   "La grande majorité du cacao mondial est produite par de petits exploitants, principalement en Afrique de l'Ouest, ce qui rend la récolte très vulnérable aux conditions climatiques et aux maladies des cacaoyers.",
+   "Les prix ne se fixent pas directement entre producteurs et fabricants, mais sur des bourses de commerce internationales (marchés à terme) où l'on achète et vend du cacao à l'avance.",
+   "Lorsqu'une mauvaise récolte est annoncée, l'offre diminue, la demande reste forte et les cours s'envolent, répercutant le coût de la matière première sur les tablettes vendues en supermarché."
+  ],
+  "ex": "Si une sécheresse ou de fortes pluies détruisent une partie des récoltes en Côte d'Ivoire, les acheteurs se battent pour obtenir le cacao restant, ce qui fait exploser le prix de la tonne sur les marchés boursiers.",
+  "deep": "Entre le moment où le cacao est récolté dans les champs et le moment où le chocolat fini arrive en rayon, de nombreux intermédiaires interviennent (négociants, transporteurs, industriels), ce qui retarde et amplifie l'impact des variations de prix.",
+  "quiz": [
+   {
+    "q": "Où se fixent principalement les grands mouvements du prix du cacao ?",
+    "o": [
+     "Directement dans les supermarchés",
+     "Sur des bourses de commerce internationales (marchés à terme)",
+     "Par décret des gouvernements européens"
+    ],
+    "a": 1,
+    "w": "Le prix du cacao est coté sur des marchés financiers spécialisés où s'échangent des contrats à terme."
+   },
+   {
+    "q": "Quel facteur climatique ou agricole fragilise particulièrement la production mondiale ?",
+    "o": [
+     "La surproduction d'électricité en zone rurale",
+     "La dépendance à un très petit nombre de pays producteurs et aux aléas météo",
+     "L'interdiction mondiale de cultiver les cacaoyers"
+    ],
+    "a": 1,
+    "w": "La production dépend fortement de petits exploitants situés dans quelques pays d'Afrique de l'Ouest, très exposés aux intempéries."
+   }
+  ],
+  "src": [
+   [
+    "Organisation Internationale du Cacao (ICCO) — Production et marchés",
+    "https://www.icco.org/"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "pourquoi-noms-lieux-repete",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Pourquoi les noms de lieux se répètent-ils autant ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "toponymie",
+   "géographie",
+   "migration",
+   "colonisation",
+   "villes"
+  ],
+  "hook": "Il n'y a pas qu'en France que l'on trouve des villes nommées Paris ou Saint-Denis. Comment s'explique cette grande répétition de noms à travers le monde ?",
+  "core": [
+   "Les êtres humains ont l'habitude de donner à leur nouveau lieu de vie le nom de leur région d'origine.",
+   "Ce phénomène s'est intensifié lors des grandes vagues de migration et de colonisation, où les colons ont recréé des repères familiers.",
+   "La traduction littérale de noms descriptifs (comme 'rivière noire' ou 'grand pont') dans différentes langues produit également des doublons parfaits."
+  ],
+  "ex": "Il existe ainsi des dizaines de villes nommées Springfield aux États-Unis, et des communes portant le nom de Paris au Texas ou au Canada.",
+  "deep": "Cette étude des noms de lieux, appelée la toponymie, permet aux historiens de retracer les routes des explorateurs et les origines des populations locales.",
+  "quiz": [
+   {
+    "q": "Quel est le principal moteur historique de la duplication des noms de villes européennes à l'étranger ?",
+    "o": [
+     "Un tirage au sort international",
+     "Les vagues de migration et la colonisation",
+     "Une loi de l'ONU imposant l'unicité"
+    ],
+    "a": 1,
+    "w": "En migrant, les populations ont souvent nommé leurs nouveaux foyers en hommage à leur terre d'origine."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Toponymie",
+    "https://fr.wikipedia.org/wiki/Toponymie"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "signatures-dissimulees-tableaux",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi les signatures d'artistes sont-elles parfois dissimulées dans les tableaux ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "signature",
+   "peinture",
+   "art",
+   "Renaissance",
+   "artiste"
+  ],
+  "hook": "As-tu déjà cherché le nom d'un peintre caché au milieu d'un décor de toile ou sur un faux graffiti ?",
+  "core": [
+   "À la Renaissance et lors des siècles suivants, les peintres intégraient parfois leur signature de manière très discrète dans les objets du tableau.",
+   "Cette pratique artistique permettait d'inscrire le nom de l'auteur sans briser l'illusion de la scène représentée.",
+   "La signature pouvait ainsi se glisser sur le pli d'un vêtement, le bois d'un meuble, ou imiter une inscription gravée sur un mur."
+  ],
+  "ex": "Dans le célèbre tableau « Les Époux Arnolfini » peint par Jan van Eyck en 1434, la signature de l'artiste apparaît en petites lettres discrètes sur le mur du fond, rappelant ainsi son rôle d'auteur sans rompre l'illusion de la scène.",
+  "deep": "Cette démarche oscille entre la fierté naissante de l'artiste, qui souhaite authentifier son travail et affirmer son statut intellectuel, et la modestie requise face aux thèmes religieux souvent représentés.",
+  "quiz": [
+   {
+    "q": "Pourquoi certains peintres dissimulaient-ils leur signature dans le décor ?",
+    "o": [
+     "Pour éviter de payer des taxes sur l'art",
+     "Pour signer l'œuvre sans casser l'illusion de la scène",
+     "Pour obliger le public à utiliser une loupe"
+    ],
+    "a": 1,
+    "w": "Intégrer le nom dans les objets du décor permettait de préserver l'harmonie et l'immersion dans le tableau."
+   },
+   {
+    "q": "À partir de quelle grande période historique les artistes ont-ils cherché à affirmer davantage leur statut ?",
+    "o": [
+     "La Préhistoire",
+     "La Renaissance",
+     "Le XXe siècle"
+    ],
+    "a": 1,
+    "w": "C'est à la Renaissance que le statut de l'artiste évolue, passant d'un simple artisan à un créateur reconnu."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Jan van Eyck",
+    "https://fr.wikipedia.org/wiki/Jan_van_Eyck"
+   ]
+  ],
+  "created": "2026-12-29"
+ },
+ {
+  "id": "biais-de-confirmation",
+  "cat": "philo",
+  "fmt": "serie",
+  "title": "Pourquoi on ne voit que ce qui nous donne raison",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "biais de confirmation",
+   "psychologie",
+   "esprit critique",
+   "croyances"
+  ],
+  "hook": "Ton cerveau cherche en permanence à te prouver que tu as raison, même quand tu as tort.",
+  "core": [
+   "Le biais de confirmation est un mécanisme inconscient qui nous pousse à privilégier les informations qui confirment nos idées.",
+   "À l'inverse, nous avons tendance à ignorer, oublier ou rejeter les faits qui contredisent ce que nous pensons déjà.",
+   "Ce filtre mental s'applique dans nos choix politiques, nos lectures, mais aussi dans nos relations de tous les jours.",
+   "Pour le contrer, il suffit d'un geste simple : se demander activement « Et si j'avais tort ? » et chercher des arguments contraires."
+  ],
+  "ex": "Quand tu es persuadé qu'un modèle de voiture est rare, tu ne remarques que lui sur la route alors qu'il y en a partout.",
+  "deep": "En philosophie des sciences, Karl Popper insistait déjà sur l'importance de chercher à falsifier (réfuter) ses propres hypothèses plutôt que de chercher des exemples qui les confirment.",
+  "series": {
+   "id": "pieges-de-ton-cerveau",
+   "name": "Les pièges de ton cerveau",
+   "ep": 1,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Qu'est-ce que le biais de confirmation ?",
+    "o": [
+     "La capacité à changer d'avis facilement",
+     "La tendance à retenir uniquement ce qui va dans le sens de nos croyances",
+     "Une méthode scientifique pour valider une théorie"
+    ],
+    "a": 1,
+    "w": "C'est un automatisme cérébral qui sélectionne les preuves validant nos opinions."
+   },
+   {
+    "q": "Quelle attitude permet de lutter contre ce biais ?",
+    "o": [
+     "S'entourer uniquement de personnes d'accord avec soi",
+     "Chercher volontairement des arguments opposés aux nôtres",
+     "Ignorer les faits qui nous dérangent"
+    ],
+    "a": 1,
+    "w": "Examiner la contradiction aide à nuancer sa pensée et à corriger ses erreurs."
+   }
+  ],
+  "src": [
+   [
+    "Article Wikipédia - Biais de confirmation",
+    "https://fr.wikipedia.org/wiki/Biais_de_confirmation"
+   ],
+   [
+    "Encyclopædia Universalis",
+    "https://www.universalis.fr"
+   ]
+  ],
+  "created": "2026-12-29"
+ }
+]

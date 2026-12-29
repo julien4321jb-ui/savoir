@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-29",
+ "runs": [
+  {
+   "date": "2026-12-29",
+   "started": "2026-12-29T08:55:37.069Z",
+   "finished": "2026-12-29T09:08:10.525Z",
+   "dry": false,
+   "target": 13,
+   "generated": 11,
+   "validated": 9,
+   "rejected": 2,
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Le sang dans nos veines est bleu",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Sang",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "sang-veineux-bleu"
+    },
+    {
+     "cat": "tech",
+     "title": "Fermer ses applications en arrière-plan économise la batterie de son smartphone",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://support.apple.com",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Multit%C3%A2che",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "fermer-apps-arriere-plan-batterie"
+    },
+    {
+     "cat": "geo",
+     "title": "Fleuves transfrontaliers : à qui appartient l'eau ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Fleuve_international",
+       "ok": true
+      },
+      {
+       "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-12&chapter=27&clang=_fr",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "fleuves-transfrontaliers-partage-eau"
+    },
+    {
+     "cat": "nature",
+     "title": "Toucher un oisillon tombé du nid pousse ses parents à l'abandonner",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://www.lpo.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Oisillon",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "toucher-oisillon-abandon-nid"
+    },
+    {
+     "cat": "astro",
+     "title": "Astrologie tropicale ou sidérale : laquelle a raison ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9cession_des_%C3%A9quinoxes",
+       "ok": true
+      },
+      {
+       "url": "https://www.universalis.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le titre « Astrologie tropicale ou sidérale : laquelle a raison ? » implique un jugement de valeur et n’est pas neutre.",
+       "Le texte ne précise pas que l’astrologie n’est pas validée scientifiquement, ce qui est obligatoire pour la catégorie Astrologie.",
+       "Le ton donne l’impression que l’astrologie sidérale serait « plus réelle » que l’astrologie tropicale, ce qui constitue un parti‑pris.",
+       "Pour un sujet controversé, la carte doit présenter les deux positions de façon distincte (format faits‑positions‑débat) au lieu d’un simple comparatif qui suggère qu’une position est correcte."
+      ]
+     },
+     "corrected": true,
+     "id": "astrologie-tropicale-vs-siderale",
+     "minorLeft": true
+    },
+    {
+     "cat": "histoire",
+     "title": "D'où vient l'expression « toucher du bois » ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Toucher_du_bois",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "La source citée (https://fr.wikipedia.org/wiki/Wikipédia:Accueil_principal) ne porte pas sur le sujet « toucher du bois » et ne justifie donc pas les faits présentés."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "economie",
+     "title": "Pourquoi le prix du cacao fluctue-t-il autant en supermarché ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.icco.org/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "prix-cacao-fluctuations-marche"
+    },
+    {
+     "cat": "geographie",
+     "title": "Pourquoi les noms de lieux se répètent-ils autant ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Toponymie",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "pourquoi-noms-lieux-repete"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi avons-nous parfois l'impression d'avoir une oreille bouchée en altitude ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Trompe_d%27Eustachie",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le titre de la source ne correspond pas au titre réel de la page web citée (le titre réel de https://www.msdmanuals.com/ est « The Trusted Provider of Medical Information since 1899 »)."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi les signatures d'artistes sont-elles parfois dissimulées dans les tableaux ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Jan_van_Eyck",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "signatures-dissimulees-tableaux"
+    },
+    {
+     "cat": "philo",
+     "title": "Pourquoi on ne voit que ce qui nous donne raison",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Biais_de_confirmation",
+       "ok": true
+      },
+      {
+       "url": "https://www.universalis.fr",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "biais-de-confirmation"
+    }
+   ],
+   "calls": 55,
+   "failedCalls": 12
+  }
+ ]
+}

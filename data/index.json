@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-29-183-25718237",
+ "rev": "2026-12-30-194-0d3208fb",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -75,6 +75,11 @@
    "f": "2026-12-29.json",
    "n": 9,
    "h": "4ef5ab48"
+  },
+  {
+   "f": "2026-12-30.json",
+   "n": 11,
+   "h": "17c2ee35"
   }
  ],
  "cards": [
@@ -1541,6 +1546,94 @@
    "title": "Pourquoi on ne voit que ce qui nous donne raison",
    "created": "2026-12-29",
    "file": "2026-12-29.json"
+  },
+  {
+   "id": "regle-des-cinq-secondes",
+   "cat": "science",
+   "fmt": "vrai-faux",
+   "title": "La règle des cinq secondes protège les aliments tombés au sol",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "reduction-de-bruit-active-ecouteurs",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment fonctionne la réduction de bruit active ?",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "cables-sous-marins-internet",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Les câbles sous-marins : les autoroutes d'Internet",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "formes-nuages",
+   "cat": "nature",
+   "fmt": "lecon",
+   "title": "Pourquoi les nuages ont-ils des formes différentes ?",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "maisons-astrologiques",
+   "cat": "astro",
+   "fmt": "lecon",
+   "title": "Les 12 maisons astrologiques : cartographie du ciel personnel",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "origine-evolution-chiffres-romains",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "L'origine et l'évolution des chiffres romains",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "antipode-ocean-faux",
+   "cat": "geographie",
+   "fmt": "vrai-faux",
+   "title": "Votre point antipodal se trouve toujours dans l'océan",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "peau-rougit-chaleur-stress",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi la peau rougit‑elle quand on a chaud ou qu’on est stressé ?",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "effet-d-ancrage",
+   "cat": "philo",
+   "fmt": "serie",
+   "title": "Quand le premier chiffre te trompe : l'effet d'ancrage",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "determinisme-libertarianisme",
+   "cat": "philo",
+   "fmt": "comparaison",
+   "title": "Déterminisme vs libertarianisme : le libre arbitre en question",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
+  },
+  {
+   "id": "onomatopoeie-creation-mots",
+   "cat": "langues",
+   "fmt": "lecon",
+   "title": "Comment les langues créent des mots à partir de sons onomatopéiques",
+   "created": "2026-12-30",
+   "file": "2026-12-30.json"
   }
  ]
 }

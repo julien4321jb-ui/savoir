@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-30",
+ "runs": [
+  {
+   "date": "2026-12-30",
+   "started": "2026-12-30T08:46:51.494Z",
+   "finished": "2026-12-30T09:10:09.885Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 11,
+   "rejected": 2,
+   "notes": [
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : échec répété, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "La règle des cinq secondes protège les aliments tombés au sol",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A8gle_des_cinq_secondes",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "regle-des-cinq-secondes"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment fonctionne la réduction de bruit active ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Contr%C3%B4le_actif_du_bruit",
+       "ok": true
+      },
+      {
+       "url": "https://www.britannica.com/technology/noise-control",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "reduction-de-bruit-active-ecouteurs"
+    },
+    {
+     "cat": "maths",
+     "title": "Les trois interrupteurs",
+     "fmt": "enigme",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/%C3%89nigme_logique",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Source non pertinente : la page d'accueil de Wikipédia ne traite pas du sujet de l'énigme."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "geo",
+     "title": "Les câbles sous-marins : les autoroutes d'Internet",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.itu.int",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/C%C3%A2ble_sous-marin",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "cables-sous-marins-internet"
+    },
+    {
+     "cat": "nature",
+     "title": "Pourquoi les nuages ont-ils des formes différentes ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Nuage",
+       "ok": true
+      },
+      {
+       "url": "https://www.meteofrance.com/meteorologie/types-de-nuages",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "formes-nuages"
+    },
+    {
+     "cat": "astro",
+     "title": "Les 12 maisons astrologiques : cartographie du ciel personnel",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Maison_(astrologie)",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "maisons-astrologiques"
+    },
+    {
+     "cat": "histoire",
+     "title": "L'origine et l'évolution des chiffres romains",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "origine-evolution-chiffres-romains"
+    },
+    {
+     "cat": "geographie",
+     "title": "Votre point antipodal se trouve toujours dans l'océan",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Antipodes",
+       "ok": true
+      },
+      {
+       "url": "https://www.nationalgeographic.com/science/article/antipodes",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "antipode-ocean-faux"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi la peau rougit‑elle quand on a chaud ou qu’on est stressé ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Vasodilatation",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Thermor%C3%A9gulation",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le premier point du contenu principal est trop technique et contient des inexactitudes physiologiques pour un public débutant. L'affirmation selon laquelle les terminaisons nerveuses libèrent 'surtout de la noradrénaline' est trompeuse (la noradrénaline est un neurotransmetteur, pas le principal médiateur de la vasodilatation thermique). De plus, l'attribution de la vasodilatation cutanée au 'système parasympathique' est discutable et complexe ; la vasodilatation thermique est principalement due à la suppression de la vasoconstriction sympathique et à des facteurs locaux. Ce niveau de détail neurochimique dépasse le niveau 'débutant' et risque de tromper le lecteur avec des mécanismes simplifiés à tort."
+      ]
+     },
+     "corrected": true,
+     "id": "peau-rougit-chaleur-stress",
+     "minorLeft": true
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi les affiches de concerts utilisent souvent des typographies rétro ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 403, HTTP 404)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://www.canva.com/learn/vintage-typography/",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://www.creativebloq.com/inspiration/vintage-typography-trends",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ]
+    },
+    {
+     "cat": "philo",
+     "title": "Quand le premier chiffre te trompe : l'effet d'ancrage",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Effet_d%27ancrage",
+       "ok": true
+      },
+      {
+       "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "effet-d-ancrage"
+    },
+    {
+     "cat": "philo",
+     "title": "Déterminisme vs libertarianisme : le libre arbitre en question",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/entries/determinism/",
+       "ok": false,
+       "why": "HTTP 404"
+      },
+      {
+       "url": "https://plato.stanford.edu/entries/libertarianism/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "determinisme-libertarianisme"
+    },
+    {
+     "cat": "langues",
+     "title": "Comment les langues créent des mots à partir de sons onomatopéiques",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Onomatopoeia",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "onomatopoeie-creation-mots"
+    }
+   ],
+   "calls": 56,
+   "failedCalls": 11
+  }
+ ]
+}

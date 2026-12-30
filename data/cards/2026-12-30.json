@@ -1,0 +1,578 @@
+[
+ {
+  "id": "regle-des-cinq-secondes",
+  "cat": "science",
+  "fmt": "vrai-faux",
+  "title": "La règle des cinq secondes protège les aliments tombés au sol",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "bactéries",
+   "hygiène",
+   "alimentation",
+   "règle des cinq secondes",
+   "microbiologie"
+  ],
+  "hook": "Tout le monde a déjà ramassé un biscuit tombé par terre en invoquant la fameuse « règle des cinq secondes ».",
+  "core": [
+   "Des études montrent que des bactéries peuvent se transférer sur un aliment en quelques secondes dès le contact avec le sol, surtout si l'aliment est humide ou que le sol est poreux.",
+   "Certains chercheurs soulignent que le transfert est quasi instantané, tandis que d'autres constatent que la durée d'exposition augmente progressivement la charge bactérienne.",
+   "Dans tous les cas, les scientifiques s'accordent sur le fait que la règle des cinq secondes ne constitue aucune garantie sanitaire."
+  ],
+  "ex": "Un morceau de pastèque tombé sur du carrelage se retrouve contaminé bien plus rapidement qu'un gâteau sec sur un tapis, car son humidité facilite l'adhérence microbienne.",
+  "deep": "L'humidité de la nourriture et la porosité du sol influencent bien plus le transfert que la durée : les aliments humides captent les bactéries beaucoup plus vite que les aliments secs comme les biscuits.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "À quelle vitesse les bactéries se transfèrent-elles sur un aliment qui tombe au sol ?",
+    "o": [
+     "Après un délai de latence d'environ 5 secondes",
+     "Instantanément, dès le premier contact physique",
+     "Seulement après plusieurs minutes d'exposition"
+    ],
+    "a": 1,
+    "w": "Le transfert des bactéries est quasi instantané dès le contact, rendant le délai de cinq secondes totalement inefficace."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Règle des cinq secondes",
+    "https://fr.wikipedia.org/wiki/R%C3%A8gle_des_cinq_secondes"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "reduction-de-bruit-active-ecouteurs",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment fonctionne la réduction de bruit active ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "réduction de bruit active",
+   "ANC",
+   "ondes sonores",
+   "inversion de phase",
+   "acoustique"
+  ],
+  "hook": "En enfilant ton casque dans le train, le grondement du moteur disparaît comme par magie. En réalité, ton casque n'étouffe pas ce son : il en fabrique un autre pour le détruire.",
+  "core": [
+   "Un son est une onde mécanique composée de variations d'air, avec des pics de pression et des creux.",
+   "Des microphones situés sur tes écouteurs captent en permanence les bruits indésirables de ton environnement.",
+   "Une puce électronique analyse ce signal sonore en une fraction de milliseconde et fabrique son exact opposé, appelé « anti-bruit ».",
+   "Le haut-parleur diffuse cette onde inversée : chaque pic de pression extérieur rencontre un creux généré par le casque, ce qui annule la vibration de l'air avant qu'elle n'atteigne ton tympan."
+  ],
+  "ex": "Imagine deux vagues sur l'eau : si la bosse de la première arrive exactement en même temps que le creux de la seconde, l'eau redevient plate. C'est le principe de l'interférence destructive.",
+  "deep": "Cette technologie fonctionne particulièrement bien avec les sons réguliers et graves (moteur d'avion, roulement d'un train). Elle peine en revanche à neutraliser les bruits soudains et aigus, comme un cri d'enfant ou un claquement de porte, car la puce n'a pas le temps d'anticiper le signal.",
+  "quiz": [
+   {
+    "q": "Comment la réduction de bruit active élimine-t-elle un son extérieur ?",
+    "o": [
+     "En aspirant l'air contenu dans l'écouteur",
+     "En émettant une onde sonore exactement opposée",
+     "En brouillant les fréquences radio ambiantes"
+    ],
+    "a": 1,
+    "w": "Le casque génère un signal en opposition de phase dont les creux compensent les bosses de l'onde sonore extérieure, annulant ainsi la vibration."
+   },
+   {
+    "q": "Quel type de bruit est le plus difficile à bloquer pour cette technologie ?",
+    "o": [
+     "Le ronronnement continu d'un moteur d'avion",
+     "Le bruit de roulement d'un train",
+     "Un claquement de mains soudain"
+    ],
+    "a": 2,
+    "w": "Les bruits imprévisibles et très brefs ne laissent pas le temps au processeur d'analyser le son et de générer l'onde inverse à temps."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Contrôle actif du bruit",
+    "https://fr.wikipedia.org/wiki/Contr%C3%B4le_actif_du_bruit"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "cables-sous-marins-internet",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Les câbles sous-marins : les autoroutes d'Internet",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "câbles sous-marins",
+   "Internet",
+   "géopolitique",
+   "télécommunications",
+   "fonds marins"
+  ],
+  "hook": "Près de la totalité des communications mondiales et des données d'Internet ne transitent pas par les satellites, mais par des centaines de câbles en fibre optique posés au fond des océans.",
+  "facts": [
+   "Plus de 95 % du trafic internet mondial passe par des câbles sous-marins en fibre optique et non par les satellites.",
+   "Le secteur était historiquement dominé par des consortiums d'opérateurs télécoms, mais de grands groupes technologiques comme Google, Meta, Microsoft ou Amazon financent désormais directement de nombreux câbles.",
+   "Ces infrastructures sont vulnérables aux aléas naturels (séismes, tempêtes) mais aussi aux actions humaines (ancres de bateaux, pannes accidentelles)."
+  ],
+  "who": [
+   [
+    "Les puissances occidentales et leurs entreprises technologiques",
+    "Elles cherchent à sécuriser les routes de données et expriment des inquiétudes face au rôle d'équipementiers ou d'opérateurs liés à certains États rivaux dans la pose ou la gestion de ces câbles."
+   ],
+   [
+    "La Chine et ses entreprises spécialisées",
+    "Elles développent rapidement leurs propres réseaux sous-marins pour renforcer leur connectivité internationale et réduire leur dépendance aux infrastructures contrôlées par les pays occidentaux."
+   ]
+  ],
+  "debate": [
+   "Les câbles sous-marins doivent-ils être considérés comme des infrastructures critiques de souveraineté nationale au même titre que l'énergie ou la défense ?",
+   "Le contrôle croissant des câbles par quelques très grandes entreprises du numérique pose-t-il un risque pour la neutralité et la sécurité des communications mondiales ?",
+   "Comment assurer la protection juridique et physique de ces milliers de kilomètres de câbles répartis dans les eaux internationales ?"
+  ],
+  "quiz": [
+   {
+    "q": "Par où transite la grande majorité du trafic internet mondial ?",
+    "o": [
+     "Par des satellites en orbite basse",
+     "Par des câbles sous-marins en fibre optique",
+     "Par des réseaux d'ondes radio terrestres"
+    ],
+    "a": 1,
+    "w": "Plus de 95 % des données mondiales voyagent au fond des océans via des câbles de fibre optique."
+   }
+  ],
+  "src": [
+   [
+    "Union internationale des télécommunications (UIT)",
+    "https://www.itu.int"
+   ],
+   [
+    "Wikipédia - Câble sous-marin",
+    "https://fr.wikipedia.org/wiki/C%C3%A2ble_sous-marin"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "formes-nuages",
+  "cat": "nature",
+  "fmt": "lecon",
+  "title": "Pourquoi les nuages ont-ils des formes différentes ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "nuages",
+   "cumulus",
+   "cirrus",
+   "courants d'air",
+   "condensation"
+  ],
+  "hook": "Regarde le ciel : certains nuages ressemblent à des boules duveteuses, d’autres à des filaments fins. Sais-tu ce qui façonne ces formes ?",
+  "core": [
+   "Les nuages naissent quand l'air chargé d'humidité monte, se refroidit et que la vapeur d'eau se condense en gouttelettes ou en cristaux de glace.",
+   "Si la montée d'air est rapide et locale, les gouttelettes s'accumulent en tas arrondis : on obtient des cumulus, souvent blancs et cotonneux.",
+   "Quand l'air monte lentement dans une atmosphère stable, les gouttelettes s'étalent en couches fines et plates, donnant des stratus ou des altostratus.",
+   "Dans les hautes couches froides, la vapeur se transforme directement en cristaux de glace qui s'alignent avec le vent, créant les filaments légers des cirrus."
+  ],
+  "ex": "Un cumulus se forme souvent au-dessus d'un champ chauffé par le soleil, tandis qu'un cirrus apparaît au-dessus d'une zone où l'air est très froid et stable.",
+  "deep": "Les formes intermédiaires, comme les cumulus congestus ou les cirrostratus, montrent que les nuages évoluent continuellement sous l'influence combinée de la température, de l'humidité et du vent.",
+  "quiz": [
+   {
+    "q": "Quel type de nuage résulte d'une ascension d'air rapide et locale ?",
+    "o": [
+     "Cirrus",
+     "Stratus",
+     "Cumulus"
+    ],
+    "a": 2,
+    "w": "Un ascension rapide crée des gouttelettes qui s'accumulent en tas arrondis, typiques des cumulus."
+   },
+   {
+    "q": "Pourquoi les cirrus sont-ils composés de cristaux de glace ?",
+    "o": [
+     "Parce qu'ils se forment à haute altitude où l'air est très froid",
+     "Parce qu'ils contiennent beaucoup d'eau liquide",
+     "Parce qu'ils sont poussés par des vents forts"
+    ],
+    "a": 0,
+    "w": "À haute altitude la température est bien en dessous de 0 °C, la vapeur d'eau se cristallise directement en glace, formant les filaments des cirrus."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Nuage",
+    "https://fr.wikipedia.org/wiki/Nuage"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "maisons-astrologiques",
+  "cat": "astro",
+  "fmt": "lecon",
+  "title": "Les 12 maisons astrologiques : cartographie du ciel personnel",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "maisons",
+   "astrologie",
+   "thème natal",
+   "domaines de vie",
+   "ciel personnel"
+  ],
+  "hook": "Chaque zone du ciel où naît le Soleil a un sens précis dans ton thème natal, comme des pièces d’une maison qui décrivent ta vie.",
+  "core": [
+   "Les maisons astrologiques sont douze secteurs du ciel découpés à partir de l’horizon et du méridien au moment de la naissance.",
+   "Chaque maison représente un domaine de vie : finances, identité, communication, famille, créativité, travail, partenariat, transformation, philosophie, carrière, amitiés et spiritualité.",
+   "La maison où se trouve un astre indique comment son énergie s’exprime dans ce domaine particulier.",
+   "Les systèmes de maisons (Placidus, égal, etc.) diffèrent dans la façon de calculer les débuts de chaque secteur, mais le principe de base reste le même."
+  ],
+  "ex": "Si Mars se situe en maison 7, il peut dynamiser les relations de couple et les partenariats, parfois avec des conflits ou une forte énergie.",
+  "deep": "L’interprétation des maisons dépend du contexte du thème : les aspects entre planètes, le signe qui les gouverne et le système de maisons choisi. L’astrologie reste une tradition culturelle ; aucune étude scientifique n’a confirmé la validité prédictive de ces symboles.",
+  "quiz": [
+   {
+    "q": "Combien y a‑t‑il de maisons dans un thème natal ?",
+    "o": [
+     "Six",
+     "Douze",
+     "Vingt"
+    ],
+    "a": 1,
+    "w": "Le ciel natal est divisé en douze secteurs, appelés maisons."
+   },
+   {
+    "q": "Quelle maison est généralement associée à la carrière et à la réputation ?",
+    "o": [
+     "Maison 2",
+     "Maison 6",
+     "Maison 10"
+    ],
+    "a": 2,
+    "w": "La maison 10 représente la vocation, la carrière et la reconnaissance publique."
+   }
+  ],
+  "src": [
+   [
+    "Maison (astrologie) – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Maison_(astrologie)"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "origine-evolution-chiffres-romains",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "L'origine et l'évolution des chiffres romains",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "numération",
+   "romain",
+   "histoire",
+   "chiffres",
+   "civilisation"
+  ],
+  "hook": "Tu t'es déjà demandé pourquoi on écrit encore 2023 comme MMXXIII sur les monuments ?",
+  "core": [
+   "Les Romains ont hérité de leurs symboles numériques des Étrusques, qui utilisaient des marques simples comme I, V et X pour compter.",
+   "Au fil des siècles, les Romains ont ajouté les symboles L (50), C (100), D (500) et M (1000) pour représenter des valeurs plus grandes.",
+   "Vers le Ier siècle avant J.-C., ils ont introduit la notation soustractive : placer un chiffre de moindre valeur devant un plus grand (IV pour 4, IX pour 9) afin de réduire le nombre de signes nécessaires.",
+   "Après la chute de l'Empire, le système a continué à servir pour les chronologies, les inscriptions et les titres de souverains, avant d'être largement supplanté par les chiffres arabes au Moyen Âge.",
+   "Aujourd'hui, il reste présent sur les cadrans d'horloge, les chapitres de livres, les noms de rois et les événements sportifs pour donner un effet solennel ou traditionnel."
+  ],
+  "ex": "2023 s’écrit MMXXIII : M=1000, X=10, V=5, I=1. On additionne M+M+X+X+V+I+I+I = 2023.",
+  "deep": "Le système persiste surtout parce qu'il est visuellement compact et qu'il ne nécessite pas de zéro, ce qui le rend pratique pour les gravures où chaque trait compte.",
+  "quiz": [
+   {
+    "q": "Quel symbole romain représente la valeur 5 ?",
+    "o": [
+     "V",
+     "X",
+     "L"
+    ],
+    "a": 0,
+    "w": "Le V, qui ressemble à une main ouverte, a été choisi pour désigner 5."
+   },
+   {
+    "q": "Quelle règle a introduit la notation soustractive (ex. IV pour 4) ?",
+    "o": [
+     "Utiliser un trait au-dessus du chiffre",
+     "Placer un chiffre de valeur inférieure avant un chiffre de valeur supérieure",
+     "Écrire les chiffres à l’envers"
+    ],
+    "a": 1,
+    "w": "En plaçant I avant V, on indique que 1 doit être soustrait de 5, donnant ainsi 4."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Numération romaine",
+    "https://fr.wikipedia.org/wiki/Num%C3%A9ration_romaine"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "antipode-ocean-faux",
+  "cat": "geographie",
+  "fmt": "vrai-faux",
+  "title": "Votre point antipodal se trouve toujours dans l'océan",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "antipode",
+   "géographie",
+   "point opposé",
+   "océan",
+   "terre ferme"
+  ],
+  "hook": "On croit souvent que le point exactement opposé à notre position se cache sous les vagues.",
+  "core": [
+   "L'antipode d'un lieu est le point situé à l'opposé de la Terre, à 180° de longitude et à la latitude opposée.",
+   "Pour le calculer, on inverse le signe de la latitude et on ajoute ou soustrait 180° à la longitude (en respectant le passage de 0° à 360°).",
+   "Environ 71 % des antipodes terrestres tombent dans les océans, mais 29 % se retrouvent sur des surfaces continentales.",
+   "Par exemple, la ville de Madrid (40,4 N, 3,7 W) a pour antipode une zone de la Nouvelle-Zélande, sur l'île du Sud."
+  ],
+  "ex": "Si tu te trouves à Madrid, ton point antipodal se situe près de la ville de Invercargill, en Nouvelle-Zélande, donc sur terre ferme et non dans l'océan.",
+  "deep": "L'idée reçue vient du fait que les océans couvrent 71 % de la surface terrestre, mais les continents ne sont pas répartis uniformément ; certaines régions, comme l'Espagne ou la Chine, ont leurs antipodes sur d'autres terres.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quel est l'antipode de Madrid (Espagne) ?",
+    "o": [
+     "Dans l'océan Pacifique",
+     "Sur l'île du Sud de la Nouvelle-Zélande",
+     "Dans l'océan Indien"
+    ],
+    "a": 1,
+    "w": "L'antipode de Madrid se trouve près d'Invercargill, sur l'île du Sud de la Nouvelle-Zélande, donc sur une terre ferme."
+   }
+  ],
+  "src": [
+   [
+    "Antipodes – Wikipédia",
+    "https://en.wikipedia.org/wiki/Antipodes"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "peau-rougit-chaleur-stress",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi la peau rougit‑elle quand on a chaud ou qu’on est stressé ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "rougeur",
+   "peau",
+   "vasodilatation",
+   "chaleur",
+   "stress",
+   "thermorégulation"
+  ],
+  "hook": "Tu as remarqué que ton visage devient rouge dans un sauna ou quand tu te sens embarrassé ? Découvrons les mécanismes derrière ces deux réactions.",
+  "core": [
+   "Lorsque la température ambiante augmente, les terminaisons nerveuses cutanées libèrent surtout de la noradrénaline, mais la vasodilatation cutanée est principalement déclenchée par le système parasympathique (acétylcholine) et par des médiateurs locaux comme les prostaglandines, ce qui augmente le flux sanguin pour évacuer la chaleur.",
+   "Cette augmentation du débit sanguin amène plus de sang rouge près de la surface de la peau, d’où la rougeur visible et le refroidissement par rayonnement et convection.",
+   "En situation de stress émotionnel intense (par exemple la honte), le système sympathique libère adrénaline et noradrénaline ; dans certains cas ces catécholamines agissent sur des récepteurs spécifiques et peuvent provoquer une vasodilatation locale, entraînant une rougeur, même si le stress aigu entraîne souvent une vasoconstriction et une pâleur générale.",
+   "Ainsi, la rougeur liée à la chaleur est un mécanisme thermorégulateur, tandis que la rougeur liée à certaines émotions est une réponse neurovasculaire plus complexe."
+  ],
+  "ex": "Après une séance de sauna, tes joues deviennent rosées : les vaisseaux cutanés se dilatent pour laisser passer plus de sang et aider le corps à perdre de la chaleur.",
+  "deep": "La même vasodilatation cutanée apparaît lors du « flush » alcoolique, où l’alcool stimule la libération de noradrénaline et de prostaglandines, montrant que plusieurs voies peuvent converger vers le même effet rougeur.",
+  "quiz": [
+   {
+    "q": "Quel phénomène physiologique permet à la peau de refroidir le corps quand il fait chaud ?",
+    "o": [
+     "Vasodilatation",
+     "Vasoconstriction",
+     "Perspiration",
+     "Thermogenèse"
+    ],
+    "a": 0,
+    "w": "La vasodilatation augmente le flux sanguin près de la surface cutanée, facilitant le transfert de chaleur du corps vers l’environnement."
+   }
+  ],
+  "src": [
+   [
+    "Vasodilatation - Wikipédia",
+    "https://fr.wikipedia.org/wiki/Vasodilatation"
+   ],
+   [
+    "Thermorégulation - Wikipédia",
+    "https://fr.wikipedia.org/wiki/Thermor%C3%A9gulation"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "effet-d-ancrage",
+  "cat": "philo",
+  "fmt": "serie",
+  "title": "Quand le premier chiffre te trompe : l'effet d'ancrage",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "effet d'ancrage",
+   "biais cognitif",
+   "jugement",
+   "prix",
+   "négociation"
+  ],
+  "hook": "Saviez‑tu que le tout premier nombre que tu entends peut orienter ton choix, même si c’est un chiffre aléatoire ?",
+  "core": [
+   "L'effet d'ancrage désigne la tendance à se baser sur la première information reçue pour estimer une valeur.",
+   "Dans une négociation, le prix initial proposé devient souvent la référence, même s’il est exagéré.",
+   "Les psychologues Tversky et Kahneman ont démontré que des estimations varient fortement selon l’ancre présentée, même quand les participants savent qu’elle est arbitraire.",
+   "Connaître ce biais permet de questionner l’ancre et d’ajuster son jugement de façon plus objective."
+  ],
+  "ex": "Par exemple, si un vendeur propose 100 €, un acheteur partira souvent d’une estimation autour de 80‑90 €, alors qu’un prix de départ à 30 € aurait mené à une offre bien plus basse.",
+  "deep": "L’ancrage persiste même lorsqu’on présente plusieurs chiffres ; le cerveau retient généralement le premier comme point de départ, ce qui montre la puissance de ce biais même chez les experts.",
+  "series": {
+   "id": "pieges-de-ton-cerveau",
+   "name": "Les pièges de ton cerveau",
+   "ep": 2,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Quel terme désigne la tendance à se laisser influencer par le premier chiffre entendu ?",
+    "o": [
+     "Effet de halo",
+     "Effet d'ancrage",
+     "Biais de confirmation"
+    ],
+    "a": 1,
+    "w": "L'effet d'ancrage correspond à ce phénomène de référence initiale."
+   },
+   {
+    "q": "Dans une négociation, quel rôle joue le prix initial proposé ?",
+    "o": [
+     "Il fixe la valeur de référence",
+     "Il n’a aucune influence",
+     "Il décourage toujours l’autre partie"
+    ],
+    "a": 0,
+    "w": "Le prix de départ crée une ancre qui oriente les estimations ultérieures."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia – Effet d'ancrage",
+    "https://fr.wikipedia.org/wiki/Effet_d%27ancrage"
+   ],
+   [
+    "Nobel Prize – Daniel Kahneman",
+    "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "determinisme-libertarianisme",
+  "cat": "philo",
+  "fmt": "comparaison",
+  "title": "Déterminisme vs libertarianisme : le libre arbitre en question",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "déterminisme",
+   "libertarianisme",
+   "libre arbitre",
+   "philosophie",
+   "débat"
+  ],
+  "hook": "Si chaque action était déjà écrite, pourquoi ressentir la sensation de choisir ?",
+  "core": [
+   "Le déterminisme soutient que nos choix sont le résultat inévitable de causes passées, comme une chaîne de dominos.",
+   "Le libertarianisme, au contraire, affirme que nous pouvons interrompre cette chaîne et agir autrement, même si les mêmes conditions se répètent.",
+   "Ces deux visions opposées conduisent à des implications très différentes pour la responsabilité morale et la justice."
+  ],
+  "ex": "Imagine que tu décides de prendre un café le matin. Un déterministe dira que cette décision découle de ton histoire biologique, de tes habitudes et du contexte du jour. Un libertarien soutiendra que, malgré ces influences, tu as réellement pu choisir de ne pas prendre de café.",
+  "deep": "Bien que la comparaison oppose deux positions radicales, de nombreux philosophes proposent des solutions intermédiaires, comme le compatibilisme, qui tente de concilier liberté et détermination.",
+  "cmp": [
+   [
+    "Déterminisme",
+    "Thèse selon laquelle chaque événement, y compris les décisions humaines, est entièrement causé par des antécédents antérieurs et les lois de la nature."
+   ],
+   [
+    "Libertarianisme",
+    "Position qui affirme que les êtres humains possèdent un libre arbitre véritable, capable de choisir autrement que ce qui est déterminé par le passé."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Quelle position affirme que le libre arbitre est incompatible avec le déterminisme ?",
+    "o": [
+     "Déterminisme",
+     "Libertarianisme",
+     "Compatibilisme"
+    ],
+    "a": 1,
+    "w": "Le libertarianisme soutient que le libre arbitre ne peut exister si le déterminisme est vrai, d'où son incompatibilité avec le déterminisme."
+   }
+  ],
+  "src": [
+   [
+    "Stanford Encyclopedia of Philosophy – Libertarianism (free will)",
+    "https://plato.stanford.edu/entries/libertarianism/"
+   ]
+  ],
+  "created": "2026-12-30"
+ },
+ {
+  "id": "onomatopoeie-creation-mots",
+  "cat": "langues",
+  "fmt": "lecon",
+  "title": "Comment les langues créent des mots à partir de sons onomatopéiques",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "onomatopée",
+   "vocabulaire",
+   "formation des mots",
+   "phonétique",
+   "variations linguistiques"
+  ],
+  "hook": "Tu as déjà entendu « tic‑tic » ou « boum » : comment ces bruits deviennent des mots ?",
+  "core": [
+   "Une onomatopée est un mot qui imite le son qu’il décrit, comme « clic » pour le bruit d’un interrupteur.",
+   "Les langues utilisent ces sons comme base pour créer de nouveaux mots, souvent en les adaptant à leur système phonétique.",
+   "Ainsi, le même bruit d’un chien peut donner « woof » en anglais, « ouaf » en français ou « wan » en japonais.",
+   "Ces créations enrichissent le vocabulaire en offrant des termes courts et évocateurs pour des phénomènes sonores."
+  ],
+  "ex": "En français, le bruit d’une cloche est rendu par « ding », tandis qu’en japonais on dit « チリン (chirin) ».",
+  "deep": "La forme exacte d’une onomatopée dépend de la façon dont chaque langue perçoit et reproduit les fréquences sonores, ce qui explique les différences entre langues même pour le même phénomène auditif.",
+  "quiz": [
+   {
+    "q": "Quel est le rôle principal d’une onomatopée ?",
+    "o": [
+     "Imiter un son",
+     "Décrire une couleur",
+     "Exprimer une émotion"
+    ],
+    "a": 0,
+    "w": "Une onomatopée reproduit phonétiquement le son qu’elle désigne."
+   },
+   {
+    "q": "Quel mot français illustre une onomatopée du bruit d’une cloche ?",
+    "o": [
+     "ding",
+     "tintamarre",
+     "brouhaha"
+    ],
+    "a": 0,
+    "w": "« ding » imite le son aigu d’une cloche."
+   }
+  ],
+  "src": [
+   [
+    "Onomatopoeia – Wikipedia",
+    "https://en.wikipedia.org/wiki/Onomatopoeia"
+   ]
+  ],
+  "created": "2026-12-30"
+ }
+]

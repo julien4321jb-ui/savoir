@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-30-194-0d3208fb",
+ "rev": "2026-12-31-205-ac9baf36",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -80,6 +80,11 @@
    "f": "2026-12-30.json",
    "n": 11,
    "h": "17c2ee35"
+  },
+  {
+   "f": "2026-12-31.json",
+   "n": 11,
+   "h": "92c8802b"
   }
  ],
  "cards": [
@@ -1634,6 +1639,94 @@
    "title": "Comment les langues créent des mots à partir de sons onomatopéiques",
    "created": "2026-12-30",
    "file": "2026-12-30.json"
+  },
+  {
+   "id": "leau-bout-toujours-a-100-c",
+   "cat": "science",
+   "fmt": "vrai-faux",
+   "title": "L'eau bout toujours à 100 °C",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "algorithmes-recommandation-videos",
+   "cat": "tech",
+   "fmt": "lecon",
+   "title": "Comment les algorithmes choisissent nos vidéos ?",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "micro-etats-poids-diplomatique",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Les micro-États : quel poids diplomatique sur la scène internationale ?",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "chats-vision-nocturne-complet",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les chats voient parfaitement dans le noir complet",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "jung-archtypes-astrologie",
+   "cat": "astro",
+   "fmt": "lecon",
+   "title": "Jung et les archétypes astrologiques : quand la psychologie rencontre les astres",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "rome-calendrier-lunaire-julien",
+   "cat": "histoire",
+   "fmt": "lecon",
+   "title": "Pourquoi les Romains utilisaient le calendrier lunaire avant le calendrier julien ?",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "meridiens-distance-egal",
+   "cat": "geographie",
+   "fmt": "vrai-faux",
+   "title": "Vrai ou faux : les méridiens sont toujours à égale distance les uns des autres",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "masques-blancs-theatre",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "Pourquoi les masques de théâtre sont-ils souvent blancs ?",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "couts-irrecuperables-mauvais-projet",
+   "cat": "philo",
+   "fmt": "serie",
+   "title": "Pourquoi on a du mal à abandonner un mauvais projet",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "sophisme-straw-man",
+   "cat": "philo",
+   "fmt": "vrai-faux",
+   "title": "Le sophisme du straw man consiste à déformer l'argument de l'adversaire",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
+  },
+  {
+   "id": "evolution-emojis-communication",
+   "cat": "langues",
+   "fmt": "serie",
+   "title": "Comment les emojis transforment la langue écrite ?",
+   "created": "2026-12-31",
+   "file": "2026-12-31.json"
   }
  ]
 }

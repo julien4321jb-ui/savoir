@@ -1,0 +1,571 @@
+[
+ {
+  "id": "leau-bout-toujours-a-100-c",
+  "cat": "science",
+  "fmt": "vrai-faux",
+  "title": "L'eau bout toujours à 100 °C",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "eau",
+   "ébullition",
+   "pression",
+   "altitude",
+   "physique"
+  ],
+  "hook": "C'est l'une des leçons de cuisine et de physique les plus ancrées : l'eau se met à bouillir dès qu'elle atteint 100 °C.",
+  "core": [
+   "Le point d'ébullition de l'eau dépend directement de la pression atmosphérique qui s'exerce sur elle.",
+   "À mesure que l'on monte en altitude, la pression diminue, ce qui permet à l'eau de s'évaporer à une température plus basse.",
+   "Au sommet du mont Blanc, par exemple, l'eau bout aux alentours de 85 °C en raison de la faible pression."
+  ],
+  "ex": "Si tu tentes de faire cuire des pâtes au sommet d'une haute montagne, l'eau bout plus vite mais elle est moins chaude, ce qui allonge le temps de cuisson des aliments.",
+  "deep": "À l'inverse, dans une cocotte-minute, la pression est artificiellement augmentée : l'eau y dépasse 100 °C sans bouillir, ce qui cuit les aliments beaucoup plus rapidement.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Que se passe-t-il pour le point d'ébullition de l'eau en haute montagne ?",
+    "o": [
+     "Il augmente car l'air est plus froid",
+     "Il diminue car la pression atmosphérique est plus faible",
+     "Il reste strictement à 100 °C partout sur Terre"
+    ],
+    "a": 1,
+    "w": "La baisse de pression en altitude facilite le passage de l'eau à l'état gazeux, abaissant ainsi sa température d'ébullition."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Point d'ébullition",
+    "https://fr.wikipedia.org/wiki/Point_d%27%C3%A9bullition"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "algorithmes-recommandation-videos",
+  "cat": "tech",
+  "fmt": "lecon",
+  "title": "Comment les algorithmes choisissent nos vidéos ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "algorithmes",
+   "recommandation",
+   "intelligence artificielle",
+   "plateformes",
+   "attention"
+  ],
+  "hook": "Pourquoi la prochaine vidéo se lance-t-elle toute seule en semblant deviner exactement ce qui va te captiver ?",
+  "core": [
+   "Les plateformes enregistrent en temps réel toutes tes interactions : les vidéos que tu regardes en entier, celles que tu passes au bout de trois secondes et tes pouces levés.",
+   "L'algorithme compare ensuite ton profil avec celui de millions d'autres utilisateurs pour trouver des goûts similaires.",
+   "Plutôt que de chercher à te faire plaisir, le système vise un objectif principal : maximiser le temps total que tu passes sur l'application."
+  ],
+  "ex": "Si tu regardes souvent des tutoriels de cuisine jusqu'au bout, le système en déduit ton intérêt et te suggère des recettes similaires, mais aussi des vidéos de cuisine plus spectaculaires pour prolonger ton visionnage.",
+  "deep": "Ces systèmes reposent sur des modèles d'apprentissage automatique (machine learning) très complexes qui évoluent en permanence selon tes nouvelles habitudes, sans intervention humaine directe.",
+  "quiz": [
+   {
+    "q": "Quel est l'objectif principal des algorithmes de recommandation ?",
+    "o": [
+     "Te faire découvrir des sujets totalement inconnus",
+     "Maximiser le temps que tu passes sur la plateforme",
+     "Améliorer la qualité technique des vidéos"
+    ],
+    "a": 1,
+    "w": "Le modèle économique repose sur l'attention et le temps d'écoute, favorisant les contenus qui retiennent le spectateur."
+   }
+  ],
+  "src": [
+   [
+    "CNIL — Comment fonctionnent les algorithmes de recommandation",
+    "https://www.cnil.fr/"
+   ],
+   [
+    "Wikipédia — Système de recommandation",
+    "https://fr.wikipedia.org/wiki/Système_de_recommandation"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "micro-etats-poids-diplomatique",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Les micro-États : quel poids diplomatique sur la scène internationale ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "micro-États",
+   "diplomatie",
+   "ONU",
+   "souveraineté",
+   "relations internationales"
+  ],
+  "hook": "Comment des territoires exigus comme Monaco, le Vatican ou Nauru parviennent-ils à peser dans les grandes décisions mondiales ?",
+  "facts": [
+   "Selon le droit international, le principe d'égalité souveraine s'applique à tous les États, qu'ils comptent quelques milliers d'habitants ou plus d'un milliard.",
+   "À l'Assemblée générale de l'Organisation des Nations unies, le vote d'un micro-État comme Tuvalu ou Saint-Marin a exactement le même poids formel que celui des États-Unis ou de la Chine.",
+   "La plupart des micro-États sont membres à part entière de l'ONU, tandis que d'autres possèdent le statut d'observateur (comme le Saint-Siège) et certains délèguent ou coordonnent leur diplomatie à travers des traités particuliers avec des pays voisins (comme Monaco avec la France)."
+  ],
+  "who": [
+   [
+    "Les partisans de la représentation universelle",
+    "Ils affirment que l'égalité des voix protège la souveraineté des nations les plus vulnérables et évite une domination disproportionnée des grandes puissances."
+   ],
+   [
+    "Les critiques du système actuel",
+    "Ils estiment qu'il crée une distorsion démocratique, où des millions de citoyens se retrouvent à égalité numérique avec une poignée d'habitants dans les instances internationales."
+   ]
+  ],
+  "debate": [
+   "Le principe 'un État, une voix' est-il encore adapté face à la complexité des enjeux géopolitiques mondiaux ?",
+   "Les micro-États doivent-ils contribuer aux mêmes obligations financières et logistiques que les grandes puissances au sein des institutions ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel est le principe appliqué à l'Assemblée générale de l'ONU concernant le vote des micro-États ?",
+    "o": [
+     "Leur vote compte proportionnellement à leur nombre d'habitants.",
+     "Ils ont un statut consultatif mais ne peuvent pas voter.",
+     "Leur voix a le même poids formel que celle de n'importe quel autre État membre."
+    ],
+    "a": 2,
+    "w": "Le droit international consacre l'égalité souveraine de tous les États membres, quelle que soit leur taille."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Micro-État",
+    "https://fr.wikipedia.org/wiki/Micro-%C3%89tat"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "chats-vision-nocturne-complet",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les chats voient parfaitement dans le noir complet",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "chat",
+   "vision",
+   "nuit",
+   "tapetum lucidum",
+   "idée reçue"
+  ],
+  "hook": "On dit souvent que les chats se repèrent aussi bien en pleine obscurité qu'en plein jour. Pourtant, la science nuance cette réputation.",
+  "core": [
+   "Les chats possèdent des yeux adaptés pour capturer la moindre lueur grâce à une membrane réfléchissante située au fond de leur œil, le tapetum lucidum.",
+   "Cette particularité leur permet d'avoir besoin de six à huit fois moins de lumière que les humains pour voir.",
+   "Cependant, en l'absence totale de lumière, c'est-à-dire dans le noir complet, ils ne voient rien du tout, exactement comme nous."
+  ],
+  "ex": "Dans une pièce plongée dans l'obscurité absolue sans aucune source lumineuse (fenêtre, veilleuse ou lune), un chat se déplace en s'aidant de ses vibrisses (moustaches) et de son ouïe, mais sa vision ne lui est d'aucune utilité.",
+  "deep": "Le tapetum lucidum est responsable de l'effet de brillance verte ou dorée que l'on observe dans les yeux d'un chat lorsqu'un faisceau lumineux les éclaire la nuit.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Que se passe-t-il pour un chat dans le noir complet ?",
+    "o": [
+     "Il voit aussi bien qu'en plein jour",
+     "Il ne voit rien, comme les humains",
+     "Il voit en noir et blanc"
+    ],
+    "a": 1,
+    "w": "Même avec une excellente vision nocturne, le chat a besoin d'un minimum de lumière pour percevoir son environnement."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis — Chat",
+    "https://www.universalis.fr/encyclopedie/chat/"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "jung-archtypes-astrologie",
+  "cat": "astro",
+  "fmt": "lecon",
+  "title": "Jung et les archétypes astrologiques : quand la psychologie rencontre les astres",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Jung",
+   "archétypes",
+   "astrologie",
+   "inconscient",
+   "psychologie"
+  ],
+  "hook": "Saviez‑vous que Carl Jung a étudié les signes du zodiaque comme des symboles de l’inconscient collectif ?",
+  "core": [
+   "Carl Jung, psychiatre suisse, s’est intéressé aux symboles récurrents dans les rêves et les mythes.",
+   "Il a remarqué que les signes du zodiaque contiennent des archétypes similaires aux figures de l’inconscient collectif.",
+   "Dans ses écrits il parle d’« archétype astrologique » pour désigner ces motifs universels.",
+   "Jung ne considérait pas l’astrologie comme une science, mais comme un langage symbolique pouvant aider à explorer le psychisme.",
+   "Il invitait les patients à réfléchir aux images astrologiques qui résonnaient en eux, sans les prendre comme des prédictions."
+  ],
+  "ex": "Un patient né sous le Scorpion peut identifier le thème du « renouveau après la mort » présent dans le mythe du scorpion, ce qui ouvre la discussion sur ses peurs de transformation.",
+  "deep": "L’approche de Jung reste controversée : la psychologie moderne ne l’utilise pas comme méthode diagnostique et aucune étude scientifique n’a confirmé de lien causal entre les signes zodiacaux et la personnalité.",
+  "quiz": [
+   {
+    "q": "Quel terme Jung a‑t‑il employé pour désigner les motifs communs entre l’astrologie et l’inconscient ?",
+    "o": [
+     "Complexe",
+     "Archétype",
+     "Supra‑ego"
+    ],
+    "a": 1,
+    "w": "Jung parle d’« archétype astrologique » pour ces motifs universels."
+   },
+   {
+    "q": "Selon Jung, l’astrologie doit être utilisée comme quoi ?",
+    "o": [
+     "Une science prédictive",
+     "Un langage symbolique",
+     "Un traitement médical"
+    ],
+    "a": 1,
+    "w": "Jung considérait l’astrologie comme un langage symbolique, pas comme une science."
+   }
+  ],
+  "src": [
+   [
+    "Carl Jung – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Carl_Jung"
+   ],
+   [
+    "Astrologie – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Astrologie"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "rome-calendrier-lunaire-julien",
+  "cat": "histoire",
+  "fmt": "lecon",
+  "title": "Pourquoi les Romains utilisaient le calendrier lunaire avant le calendrier julien ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Rome antique",
+   "calendrier lunaire",
+   "calendrier romain",
+   "réforme julienne",
+   "astronomie ancienne"
+  ],
+  "hook": "Tu t’es déjà demandé comment les Romains décidaient du jour où commencer la nouvelle année ? Leur premier calendrier suivait les phases de la Lune.",
+  "core": [
+   "Le premier calendrier romain, attribué à Romulus, était basé sur le cycle lunaire d’environ 29,5 jours, avec 10 mois et un an de 304 jours.",
+   "Il reflétait la pratique agricole et religieuse, les fêtes étant liées aux phases lunaires et aux saisons.",
+   "Chaque année, le calendrier lunaire accumulait un décalage d’environ 11 jours par rapport à l’année solaire, désynchronisant saisons et célébrations.",
+   "Pour corriger ce glissement, les pontifes inséraient périodiquement un mois intercalaire appelé Mercedonius, décision souvent influencée par des considérations politiques.",
+   "En 46 av. J.-C., Jules César introduit le calendrier julien, un calendrier solaire de 365,25 jours, afin d’harmoniser l’année civile avec l’année astronomique."
+  ],
+  "ex": "En 753 av. J.-C., l’an commençait en mars, mais à cause du glissement, en 50 av. J.-C. les mois de mars pouvaient se situer en plein hiver.",
+  "deep": "Le calendrier julien conservait les noms des mois romains et introduisit l’année bissextile tous les quatre ans, mais il restait encore légèrement inexact (≈ 11 minutes) jusqu’à la réforme grégorienne.",
+  "quiz": [
+   {
+    "q": "Quel problème principal le calendrier lunaire romain présentait‑il ?",
+    "o": [
+     "Il avait trop de mois",
+     "Il décalait les saisons chaque année",
+     "Il était trop compliqué à calculer"
+    ],
+    "a": 1,
+    "w": "Le calendrier lunaire accumulait chaque année un décalage d’environ 11 jours, ce qui faisait glisser les saisons."
+   },
+   {
+    "q": "Comment les Romains tentaient‑ils de rattraper le décalage du calendrier lunaire ?",
+    "o": [
+     "En ajoutant un jour tous les dix ans",
+     "En insérant un mois intercalaire appelé Mercedonius",
+     "En supprimant le mois de février"
+    ],
+    "a": 1,
+    "w": "Le mois intercalaire Mercedonius était ajouté de façon irrégulière pour réaligner le calendrier avec les saisons."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Calendrier romain",
+    "https://fr.wikipedia.org/wiki/Calendrier_romain"
+   ],
+   [
+    "Wikipédia — Calendrier julien",
+    "https://fr.wikipedia.org/wiki/Calendrier_julien"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "meridiens-distance-egal",
+  "cat": "geographie",
+  "fmt": "vrai-faux",
+  "title": "Vrai ou faux : les méridiens sont toujours à égale distance les uns des autres",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "méridiens",
+   "longitude",
+   "géographie",
+   "cartographie",
+   "distance"
+  ],
+  "hook": "Tu penses que les lignes de longitude sont parallèles comme les méridiens d’un globe ? Découvre pourquoi elles se rapprochent.",
+  "core": [
+   "Les méridiens sont des demi‑cercles qui relient le pôle Nord au pôle Sud.",
+   "Ils sont espacés d’un degré d’angle au niveau de l’équateur, mais la distance réelle entre deux méridiens dépend de la latitude.",
+   "Plus on s’éloigne de l’équateur, plus les méridiens se rapprochent, jusqu’à se rejoindre aux pôles.",
+   "Ainsi, ils ne sont pas toujours à égale distance sur la surface terrestre."
+  ],
+  "ex": "À l’équateur, deux méridiens séparés de 1° sont à environ 111 km l’un de l’autre ; à 60° de latitude, la même séparation ne fait que 55,5 km.",
+  "deep": "Cette convergence influence les projections cartographiques : les cartes cylindriques comme Mercator exagèrent les distances près des pôles, tandis que les projections coniques réduisent cet effet.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle affirmation est correcte concernant les méridiens ?",
+    "o": [
+     "Ils restent à la même distance partout sur la Terre",
+     "Ils convergent vers les pôles",
+     "Ils sont parallèles aux parallèles",
+     "Ils ne touchent jamais les pôles"
+    ],
+    "a": 1,
+    "w": "Les méridiens se rapprochent en s’éloignant de l’équateur et se rejoignent aux pôles, donc ils convergent vers les pôles."
+   }
+  ],
+  "src": [
+   [
+    "Longitude – National Geographic Education",
+    "https://www.nationalgeographic.org/encyclopedia/longitude/"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "masques-blancs-theatre",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "Pourquoi les masques de théâtre sont-ils souvent blancs ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "masque",
+   "théâtre",
+   "blanc",
+   "histoire",
+   "symbolisme"
+  ],
+  "hook": "Tu as déjà remarqué que les masques de théâtre sont souvent d’un blanc éclatant. D’où vient cette tradition ?",
+  "core": [
+   "Le masque blanc apparaît d’abord dans le théâtre grec antique : les acteurs portaient des masques en lin enduit de blanc pour être visibles sous le soleil du plein‑air.",
+   "Dans la commedia dell'arte italienne du XVIᵉ siècle, les masques étaient peints de couleurs vives et dotés de traits spécifiques (Pantalone, Arlecchino, Colombina…) afin d’identifier immédiatement chaque personnage, et non pas blancs pour une neutralité.",
+   "Aujourd’hui, certains metteurs en scène utilisent le blanc comme « toile vierge » pour des performances expérimentales ; c’est une interprétation culturelle contemporaine, pas une règle historique."
+  ],
+  "ex": "Dans une tragédie grecque, le masque blanc permettait au public, même assis loin, de distinguer les expressions et les gestes des acteurs sous la lumière du jour.",
+  "deep": "Le blanc n’est donc pas une norme universelle du théâtre occidental ; il a d’abord servi à des fins pratiques, puis a été réapproprié aujourd’hui comme symbole d’ouverture ou de neutralité artistique.",
+  "quiz": [
+   {
+    "q": "Quel était le principal avantage pratique du masque blanc dans le théâtre grec ?",
+    "o": [
+     "Faciliter la visibilité sous la lumière du jour",
+     "Refléter la lumière du théâtre",
+     "Indiquer le rang social"
+    ],
+    "a": 0,
+    "w": "Le blanc rendait le masque plus visible à distance, surtout en plein‑air sous le soleil."
+   },
+   {
+    "q": "Dans la commedia dell'arte, les masques servaient surtout à ?",
+    "o": [
+     "Identifier immédiatement le personnage grâce à des couleurs et des traits caractéristiques",
+     "Exprimer la neutralité pour projeter différentes émotions",
+     "Masquer le visage du comédien"
+    ],
+    "a": 0,
+    "w": "Les masques colorés et stylisés permettaient au public de reconnaître chaque personnage dès le premier regard."
+   }
+  ],
+  "src": [
+   [
+    "Commedia dell'arte – Wikipédia",
+    "https://fr.wikipedia.org/wiki/Commedia_dell%27arte"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "couts-irrecuperables-mauvais-projet",
+  "cat": "philo",
+  "fmt": "serie",
+  "title": "Pourquoi on a du mal à abandonner un mauvais projet",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "coût irrécupérable",
+   "biais cognitif",
+   "décision",
+   "projet",
+   "psychologie"
+  ],
+  "hook": "Saviez‑vous que même quand un projet échoue, on continue souvent à y investir parce qu’on a déjà dépensé du temps ou de l’argent ?",
+  "core": [
+   "Le coût irrécupérable désigne les dépenses déjà engagées qui ne peuvent être récupérées.",
+   "Face à ces pertes, notre cerveau a tendance à vouloir « récupérer » ce qui a été perdu, même si cela n’est plus rationnel.",
+   "Cette aversion à accepter la perte crée un biais qui nous pousse à prolonger ou à relancer un projet voué à l’échec.",
+   "Pour prendre une décision éclairée, il faut ignorer les dépenses passées et ne considérer que les bénéfices attendus à l’avenir."
+  ],
+  "ex": "Imagine que tu as déjà investi 10 000 € dans le développement d’une application, mais les tests montrent qu’elle ne sera pas adoptée ; au lieu d’arrêter, tu continues à y mettre de l’argent pour « récupérer » la perte.",
+  "deep": "Le coût irrécupérable ne doit jamais peser dans le calcul ; la bonne stratégie consiste à évaluer chaque option à partir du moment présent, comme le préconisent les économistes comportementaux.",
+  "series": {
+   "id": "pieges-de-ton-cerveau",
+   "name": "Les pièges de ton cerveau",
+   "ep": 3,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Quel terme désigne la tendance à poursuivre un projet à cause des dépenses déjà engagées ?",
+    "o": [
+     "Biais de confirmation",
+     "Coût irrécupérable",
+     "Effet d'ancrage"
+    ],
+    "a": 1,
+    "w": "Le coût irrécupérable décrit exactement ce phénomène de persistance face aux pertes déjà subies."
+   },
+   {
+    "q": "Quelle stratégie aide à éviter le piège du coût irrécupérable ?",
+    "o": [
+     "Se concentrer sur les gains futurs",
+     "Ignorer les coûts futurs",
+     "Augmenter le budget initial"
+    ],
+    "a": 0,
+    "w": "Se focaliser sur les bénéfices attendus à partir de maintenant permet de prendre des décisions rationnelles."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia – Coût irrécupérable",
+    "https://fr.wikipedia.org/wiki/Coût_irrécupérable"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "sophisme-straw-man",
+  "cat": "philo",
+  "fmt": "vrai-faux",
+  "title": "Le sophisme du straw man consiste à déformer l'argument de l'adversaire",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "sophisme",
+   "straw man",
+   "argumentation",
+   "logique",
+   "fallacy"
+  ],
+  "hook": "Tu penses que critiquer un argument, c’est toujours légitime ? Découvre comment on peut parfois tricher avec les mots.",
+  "core": [
+   "Le straw man est une technique rhétorique où l’on présente une version simplifiée ou déformée de l’argument de son interlocuteur.",
+   "Cette version est ensuite critiquée comme si elle était l’argument réel.",
+   "Le but est de rendre l’adversaire plus facile à attaquer, même si son vrai propos est plus nuancé."
+  ],
+  "ex": "Si quelqu’un dit : « Nous devrions réduire la consommation de viande pour diminuer les émissions de gaz à effet de serre », son opposant répond : « Vous voulez interdire toute forme de viande, même le poulet, ce qui est absurde. »",
+  "deep": "Le sophisme ne repose pas sur la réfutation du vrai argument, mais sur la création d’un argument fictif. Il faut donc toujours vérifier que l’on répond à la position exacte de l’interlocuteur.",
+  "verdict": "VRAI",
+  "quiz": [
+   {
+    "q": "Quel est le principe du sophisme du straw man ?",
+    "o": [
+     "Déformer l'argument de l'adversaire pour le critiquer plus facilement",
+     "Attaquer la personne plutôt que son argument",
+     "Utiliser des statistiques hors contexte",
+     "Faire appel à la peur"
+    ],
+    "a": 0,
+    "w": "Le straw man consiste précisément à déformer ou simplifier l'argument de l'adversaire pour le rendre plus facile à réfuter."
+   }
+  ],
+  "src": [
+   [
+    "Stanford Encyclopedia of Philosophy – Fallacies",
+    "https://plato.stanford.edu/entries/fallacies/"
+   ],
+   [
+    "Wikipedia – Straw man",
+    "https://en.wikipedia.org/wiki/Straw_man"
+   ]
+  ],
+  "created": "2026-12-31"
+ },
+ {
+  "id": "evolution-emojis-communication",
+  "cat": "langues",
+  "fmt": "serie",
+  "title": "Comment les emojis transforment la langue écrite ?",
+  "min": 3,
+  "level": "debutant",
+  "keywords": [
+   "emoji",
+   "communication écrite",
+   "sémantique",
+   "culture digitale",
+   "langage visuel"
+  ],
+  "hook": "Saviez‑vous que le premier emoji a été créé en 1999 au Japon ?",
+  "core": [
+   "Les emojis sont des pictogrammes intégrés aux messages texte depuis la fin des années 1990.",
+   "Ils complètent les mots en ajoutant une nuance émotionnelle ou contextuelle, comme un ton de voix.",
+   "Dans les réseaux sociaux, ils remplacent parfois des mots entiers, créant de nouvelles constructions syntaxiques.",
+   "Leur usage varie selon les cultures : un même symbole peut signifier quelque chose de différent en Asie et en Europe."
+  ],
+  "ex": "Un simple « 👍 » peut signifier « d’accord », « merci » ou même « c’est ironique » selon le contexte.",
+  "deep": "Les emojis enrichissent la communication mais posent aussi des défis d’interprétation, car ils ne sont pas toujours standardisés entre plateformes.",
+  "series": {
+   "id": "emoji-evolution",
+   "name": "Évolution des emojis",
+   "ep": 1,
+   "total": 4
+  },
+  "quiz": [
+   {
+    "q": "Quel pays a introduit le premier emoji commercial ?",
+    "o": [
+     "États‑Unis",
+     "Japon",
+     "Corée du Sud"
+    ],
+    "a": 1,
+    "w": "Le premier emoji a été créé par Shigetaka Kurita pour la société japonaise NTT DoCoMo en 1999."
+   },
+   {
+    "q": "Quel rôle principal les emojis jouent‑ils dans les messages écrits ?",
+    "o": [
+     "Remplacer la grammaire",
+     "Ajouter une nuance émotionnelle",
+     "Corriger les fautes d’orthographe"
+    ],
+    "a": 1,
+    "w": "Ils apportent une dimension affective ou contextuelle, similaire à l’intonation dans la parole."
+   }
+  ],
+  "src": [
+   [
+    "Page Wikipédia – Emoji",
+    "https://fr.wikipedia.org/wiki/Emoji"
+   ],
+   [
+    "Unicode Consortium – Emoji Chart",
+    "https://unicode.org/emoji/"
+   ]
+  ],
+  "created": "2026-12-31"
+ }
+]

@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-31",
+ "runs": [
+  {
+   "date": "2026-12-31",
+   "started": "2026-12-31T08:44:59.477Z",
+   "finished": "2026-12-31T09:00:04.443Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 11,
+   "rejected": 3,
+   "notes": [
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : échec répété, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "D'où vient l'odeur si particulière de la terre après la pluie ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « D'où vient l'odeur de la terre après la pluie ? »"
+    },
+    {
+     "cat": "science",
+     "title": "L'eau bout toujours à 100 °C",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Point_d%27%C3%A9bullition",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "leau-bout-toujours-a-100-c"
+    },
+    {
+     "cat": "tech",
+     "title": "Comment les algorithmes choisissent nos vidéos ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.cnil.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Système_de_recommandation",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "algorithmes-recommandation-videos"
+    },
+    {
+     "cat": "maths",
+     "title": "Le problème des trois prisonniers",
+     "fmt": "enigme",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_trois_prisonniers",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Condition de choix du geôlier non précisée : il faut indiquer que, si les deux prisonniers B et C doivent être exécutés, le geôlier les nomme au hasard avec probabilité égale, condition indispensable pour que la probabilité de A reste 1/3.",
+       "Source trop générale : la page d'accueil de Wikipédia ne couvre pas spécifiquement le problème. Il faut citer la page dédiée « Problème des trois prisonniers » (https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_trois_prisonniers)."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "geo",
+     "title": "Les micro-États : quel poids diplomatique sur la scène internationale ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.un.org/fr/about-us/un-charter",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Micro-%C3%89tat",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "micro-etats-poids-diplomatique"
+    },
+    {
+     "cat": "nature",
+     "title": "Les chats voient parfaitement dans le noir complet",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/encyclopedie/chat/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "chats-vision-nocturne-complet"
+    },
+    {
+     "cat": "astro",
+     "title": "Jung et les archétypes astrologiques : quand la psychologie rencontre les astres",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Carl_Jung",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Astrologie",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "jung-archtypes-astrologie"
+    },
+    {
+     "cat": "histoire",
+     "title": "Pourquoi les Romains utilisaient le calendrier lunaire avant le calendrier julien ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Calendrier_romain",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Calendrier_julien",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "rome-calendrier-lunaire-julien"
+    },
+    {
+     "cat": "geographie",
+     "title": "Vrai ou faux : les méridiens sont toujours à égale distance les uns des autres",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Méridien_(géographie)",
+       "ok": false,
+       "why": "HTTP 404"
+      },
+      {
+       "url": "https://www.nationalgeographic.org/encyclopedia/longitude/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "meridiens-distance-egal"
+    },
+    {
+     "cat": "sante",
+     "title": "La vitamine C prévient le rhume",
+     "fmt": "vrai-faux",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 403, HTTP 412)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://ods.od.nih.gov/factsheet/VitaminC-Consumer/",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD000980.pub4",
+       "ok": false,
+       "why": "HTTP 412"
+      }
+     ]
+    },
+    {
+     "cat": "arts",
+     "title": "Pourquoi les masques de théâtre sont-ils souvent blancs ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Masque_(th%C3%A9%C3%A2tre)",
+       "ok": false,
+       "why": "HTTP 404"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Commedia_dell%27arte",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Erreur factuelle majeure : les masques du théâtre grec antique n'étaient pas blancs. Ils étaient généralement en bois ou en lin, mais peints avec des couleurs vives (rouge, bleu, etc.) et des traits exagérés pour être vus de loin. Le blanc n'était pas la norme historique pour la visibilité sous le soleil ; c'est une idée reçue ou une confusion avec d'autres traditions (comme le Kabuki japonais ou certaines pratiques contemporaines).",
+       "La source citée (Wikipédia sur la Commedia dell'arte) ne couvre pas le théâtre grec antique, qui constitue la première partie centrale de la carte. Une source sur le théâtre antique ou les masques théâtraux en général serait nécessaire pour étayer cette affirmation (même si elle est corrigée)."
+      ]
+     },
+     "corrected": true,
+     "id": "masques-blancs-theatre",
+     "minorLeft": true
+    },
+    {
+     "cat": "philo",
+     "title": "Pourquoi on a du mal à abandonner un mauvais projet",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Coût_irrécupérable",
+       "ok": true
+      },
+      {
+       "url": "https://www.psychologytoday.com/us/basics/sunk-cost-fallacy",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "couts-irrecuperables-mauvais-projet"
+    },
+    {
+     "cat": "philo",
+     "title": "Le sophisme du straw man consiste à déformer l'argument de l'adversaire",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://plato.stanford.edu/entries/fallacies/",
+       "ok": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Straw_man",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "sophisme-straw-man"
+    },
+    {
+     "cat": "langues",
+     "title": "Comment les emojis transforment la langue écrite ?",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Emoji",
+       "ok": true
+      },
+      {
+       "url": "https://unicode.org/emoji/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "evolution-emojis-communication"
+    }
+   ],
+   "calls": 54,
+   "failedCalls": 7
+  }
+ ]
+}

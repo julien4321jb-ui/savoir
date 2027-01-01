@@ -1,5 +1,5 @@
 {
- "rev": "2026-12-31-205-ac9baf36",
+ "rev": "2027-01-01-209-ff57b2cd",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -85,6 +85,11 @@
    "f": "2026-12-31.json",
    "n": 11,
    "h": "92c8802b"
+  },
+  {
+   "f": "2027-01-01.json",
+   "n": 4,
+   "h": "7d5e4e83"
   }
  ],
  "cards": [
@@ -1727,6 +1732,38 @@
    "title": "Comment les emojis transforment la langue écrite ?",
    "created": "2026-12-31",
    "file": "2026-12-31.json"
+  },
+  {
+   "id": "wifi-vs-reseau-mobile",
+   "cat": "tech",
+   "fmt": "comparaison",
+   "title": "Wi-Fi et réseau mobile (4G/5G) : quelle est la différence ?",
+   "created": "2027-01-01",
+   "file": "2027-01-01.json"
+  },
+  {
+   "id": "enigme-trois-interrupteurs",
+   "cat": "maths",
+   "fmt": "enigme",
+   "title": "Les trois interrupteurs",
+   "created": "2027-01-01",
+   "file": "2027-01-01.json"
+  },
+  {
+   "id": "antarctique-statut-revendications",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Antarctique : à qui appartient le continent blanc ?",
+   "created": "2027-01-01",
+   "file": "2027-01-01.json"
+  },
+  {
+   "id": "plantes-carnivores-zones-marecageuses",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les plantes carnivores vivent uniquement dans les zones marécageuses",
+   "created": "2027-01-01",
+   "file": "2027-01-01.json"
   }
  ]
 }

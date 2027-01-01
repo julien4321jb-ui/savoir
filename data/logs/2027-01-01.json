@@ -1,0 +1,158 @@
+{
+ "date": "2027-01-01",
+ "runs": [
+  {
+   "date": "2027-01-01",
+   "started": "2027-01-01T08:59:59.386Z",
+   "finished": "2027-01-01T09:14:56.072Z",
+   "dry": false,
+   "target": 13,
+   "generated": 6,
+   "validated": 4,
+   "rejected": 2,
+   "stopped": "Plus aucune IA disponible pour « review » (hors famille openai).",
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.5-flash-lite : échec répété, passage au suivant.",
+    "groq:qwen/qwen3.8-27b : quota épuisé, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "tech",
+     "title": "Wi-Fi et réseau mobile (4G/5G) : quelle est la différence ?",
+     "fmt": "comparaison",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://www.arcep.fr",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "wifi-vs-reseau-mobile"
+    },
+    {
+     "cat": "maths",
+     "title": "Les trois interrupteurs",
+     "fmt": "enigme",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Pens%C3%A9e_lat%C3%A9rale",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "enigme-trois-interrupteurs"
+    },
+    {
+     "cat": "geo",
+     "title": "Antarctique : à qui appartient le continent blanc ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.ats.aq/index_f.html",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l%27Antarctique",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "antarctique-statut-revendications"
+    },
+    {
+     "cat": "nature",
+     "title": "Les plantes carnivores vivent uniquement dans les zones marécageuses",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Plante_carnivore",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "plantes-carnivores-zones-marecageuses"
+    },
+    {
+     "cat": "astro",
+     "title": "Comment les planètes ont-elles été attribuées aux signes du zodiaque ?",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "aucune source valide (HTTP 404)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9gence_(astrologie)",
+       "ok": false,
+       "why": "HTTP 404"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Erreur factuelle : Pluton a été découvert en 1930 (XXe siècle), pas aux XVIIIe‑XIXe siècles.",
+       "Source trop générale : la page d’accueil de Wikipédia ne couvre pas spécifiquement le sujet de la domiciliation planétaire."
+      ]
+     },
+     "corrected": true
+    },
+    {
+     "cat": "histoire",
+     "title": "L'origine du mot « café » et sa diffusion en Europe",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "interrompue (plus aucune IA disponible)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Café",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Histoire_du_café",
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "calls": 35,
+   "failedCalls": 13
+  }
+ ]
+}

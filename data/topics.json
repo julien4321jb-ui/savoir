@@ -2416,5 +2416,52 @@
    "culture digitale",
    "langage visuel"
   ]
+ },
+ {
+  "id": "wifi-vs-reseau-mobile",
+  "cat": "tech",
+  "title": "Wi-Fi et réseau mobile (4G/5G) : quelle est la différence ?",
+  "keywords": [
+   "wifi",
+   "4G",
+   "5G",
+   "réseau mobile",
+   "ondes radio"
+  ]
+ },
+ {
+  "id": "enigme-trois-interrupteurs",
+  "cat": "maths",
+  "title": "Les trois interrupteurs",
+  "keywords": [
+   "logique",
+   "déduction",
+   "astuce",
+   "pensée latérale"
+  ]
+ },
+ {
+  "id": "antarctique-statut-revendications",
+  "cat": "geo",
+  "title": "Antarctique : à qui appartient le continent blanc ?",
+  "keywords": [
+   "Antarctique",
+   "Traité sur l'Antarctique",
+   "souveraineté",
+   "ressources",
+   "gel des revendications"
+  ]
+ },
+ {
+  "id": "plantes-carnivores-zones-marecageuses",
+  "cat": "nature",
+  "title": "Les plantes carnivores vivent uniquement dans les zones marécageuses",
+  "keywords": [
+   "plantes carnivores",
+   "marécages",
+   "adaptation",
+   "nutrition",
+   "biodiversité"
+  ]
  }
 ]

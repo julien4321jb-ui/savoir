@@ -1,0 +1,202 @@
+[
+ {
+  "id": "wifi-vs-reseau-mobile",
+  "cat": "tech",
+  "fmt": "comparaison",
+  "title": "Wi-Fi et réseau mobile (4G/5G) : quelle est la différence ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "wifi",
+   "4G",
+   "5G",
+   "réseau mobile",
+   "ondes radio"
+  ],
+  "hook": "Pourquoi ton téléphone passe-t-il automatiquement du Wi-Fi à la 4G dès que tu franchis la porte de chez toi ?",
+  "core": [
+   "Le Wi-Fi est un réseau privé et local : il connecte tes appareils à ta box sur une distance de quelques dizaines de mètres tout au plus.",
+   "Le réseau mobile (4G/5G) repose sur un vaste réseau d'antennes-relais installées par les opérateurs pour couvrir des villes et des régions entières.",
+   "Tous deux utilisent des ondes radio, mais le Wi-Fi exploite des fréquences libres et partagées, alors que les opérateurs louent des fréquences exclusives pour le réseau mobile."
+  ],
+  "ex": "Chez toi, ton smartphone se connecte au Wi-Fi de ta box pour naviguer. Dès que tu sors dans la rue, il s'associe à l'antenne-relais la plus proche grâce à ta carte SIM.",
+  "deep": "En Wi-Fi, les box de tes voisins peuvent utiliser les mêmes fréquences libres que la tienne, ce qui peut créer des interférences. Les réseaux mobiles évitent ce problème car l'État attribue à chaque opérateur des bandes de fréquences bien distinctes.",
+  "cmp": [
+   [
+    "Wi-Fi",
+    "Réseau sans fil à courte portée relié directement à une box internet ou un routeur local."
+   ],
+   [
+    "Réseau mobile (4G/5G)",
+    "Réseau cellulaire à grande échelle géré par des opérateurs grâce à un maillage d'antennes-relais."
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Quelle est la principale différence de portée entre le Wi-Fi et le réseau mobile ?",
+    "o": [
+     "Le Wi-Fi porte à plusieurs kilomètres, contrairement à la 4G",
+     "Le Wi-Fi est limité à un espace local, la 4G/5G couvre de vastes territoires",
+     "Le Wi-Fi et la 4G ont exactement la même portée"
+    ],
+    "a": 1,
+    "w": "Le Wi-Fi sert à couvrir un logement ou un bureau, tandis que le réseau mobile s'appuie sur des antennes-relais pour couvrir des zones très étendues."
+   }
+  ],
+  "src": [
+   [
+    "Arcep (Autorité de régulation des communications électroniques)",
+    "https://www.arcep.fr"
+   ]
+  ],
+  "created": "2027-01-01"
+ },
+ {
+  "id": "enigme-trois-interrupteurs",
+  "cat": "maths",
+  "fmt": "enigme",
+  "title": "Les trois interrupteurs",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "logique",
+   "déduction",
+   "astuce",
+   "pensée latérale"
+  ],
+  "hook": "Un défi de logique classique où la clé consiste à penser à un détail physique souvent oublié.",
+  "core": [
+   "Allume le premier interrupteur (A) et laisse-le allumé pendant quelques minutes, puis éteins-le.",
+   "Allume le deuxième interrupteur (B) et entre immédiatement dans la pièce.",
+   "Si l'ampoule est allumée, c'est le B. Si elle est éteinte mais chaude au toucher, c'est le A. Si elle est éteinte et froide, c'est le C."
+  ],
+  "deep": "Cette énigme illustre la pensée latérale : pour résoudre un problème apparemment binaire (allumé ou éteint), il faut exploiter une troisième variable physique transmise par le temps, à savoir la chaleur.",
+  "riddle": "Tu es devant une pièce fermée contenant une ampoule classique. À l'extérieur, il y a trois interrupteurs (A, B et C), tous en position « éteint ». Tu peux manipuler les interrupteurs comme tu le souhaites, mais tu ne peux entrer dans la pièce qu'une seule fois. Comment déterminer quel interrupteur contrôle l'ampoule ?",
+  "hint": "Pense aux autres effets produits par une ampoule en fonctionnement, en plus d'éclairer.",
+  "quiz": [
+   {
+    "q": "Si l'ampoule est éteinte mais chaude au moment où tu entres dans la pièce, quel est le bon interrupteur ?",
+    "o": [
+     "L'interrupteur A",
+     "L'interrupteur B",
+     "L'interrupteur C"
+    ],
+    "a": 0,
+    "w": "L'interrupteur A est le seul à avoir été allumé suffisamment longtemps pour faire chauffer l'ampoule avant d'être éteint."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Pensée latérale",
+    "https://fr.wikipedia.org/wiki/Pens%C3%A9e_lat%C3%A9rale"
+   ]
+  ],
+  "created": "2027-01-01"
+ },
+ {
+  "id": "antarctique-statut-revendications",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Antarctique : à qui appartient le continent blanc ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "Antarctique",
+   "Traité sur l'Antarctique",
+   "souveraineté",
+   "ressources",
+   "gel des revendications"
+  ],
+  "hook": "Le continent antarctique ne dépend d'aucun pays, mais sept États y ont historiquement posé des jalons. Comment ce territoire est-il géré ?",
+  "facts": [
+   "Le Traité sur l'Antarctique a été signé en 1959 par douze pays et est entré en vigueur en 1961. Il gèle toutes les revendications territoriales existantes sur le continent.",
+   "Le traité stipule que l'Antarctique doit être réservé à la recherche scientifique, interdit toute activité militaire et ne reconnaît aucune revendication territoriale, mais ne traite pas de l'exploitation minière.",
+   "Le Protocole de Madrid, adopté en 1991 et entré en vigueur en 1998, interdit l'exploitation minière pour une période de 50 ans, avec une clause de réexamen possible après 2048."
+  ],
+  "who": [
+   [
+    "Les États revendicateurs (Argentine, Australie, Chili, France, Norvège, Nouvelle-Zélande, Royaume-Uni)",
+    "Ils maintiennent leurs titres de souveraineté historiques ou leurs secteurs de revendication en suspens, espérant préserver leurs droits pour l'avenir."
+   ],
+   [
+    "Les grandes puissances non revendicatrices (États-Unis, Russie, Chine)",
+    "Elles ne reconnaissent aucune revendication, maintiennent une présence scientifique active pour garder un droit de regard, et veillent à ce que l'équilibre géopolitique ne soit pas rompu."
+   ],
+   [
+    "Les pays en développement et ONG environnementales",
+    "Ils plaident pour le maintien absolu du statut de réserve naturelle mondiale et craignent qu'une levée du moratoire après 2048 n'ouvre la voie à une ruée sur les ressources."
+   ]
+  ],
+  "debate": [
+   "Le moratoire interdisant l'exploitation minière sera-t-il maintenu ou renégocié à l'approche de l'échéance de 2048 ?",
+   "La multiplication des stations de recherche par de nouvelles puissances (comme la Chine) cache-t-elle des visées stratégiques ou militaires à long terme ?",
+   "L'équilibre actuel entre pays signataires historiques et nouveaux acteurs scientifiques est-il pérenne ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel texte a formellement interdit l'exploitation minière en Antarctique ?",
+    "o": [
+     "Le Traité sur l'Antarctique de 1959",
+     "Le Protocole de Madrid de 1991",
+     "La Convention de Genève"
+    ],
+    "a": 1,
+    "w": "C'est le Protocole de Madrid, adopté en 1991 et entré en vigueur en 1998, qui interdit l'exploitation minière pour une durée de 50 ans."
+   }
+  ],
+  "src": [
+   [
+    "Secrétariat du Traité sur l'Antarctique",
+    "https://www.ats.aq/index_f.html"
+   ],
+   [
+    "Wikipédia - Traité sur l'Antarctique",
+    "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l%27Antarctique"
+   ]
+  ],
+  "created": "2027-01-01"
+ },
+ {
+  "id": "plantes-carnivores-zones-marecageuses",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les plantes carnivores vivent uniquement dans les zones marécageuses",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "plantes carnivores",
+   "marécages",
+   "adaptation",
+   "nutrition",
+   "biodiversité"
+  ],
+  "hook": "On associe souvent les plantes carnivores aux environnements tropicaux humides ou aux marais profonds. Pourtant, leur habitat est un peu plus diversifié.",
+  "core": [
+   "Les plantes carnivores se développent principalement dans des sols pauvres en nutriments, en particulier en azote et en phosphore, comme les tourbières.",
+   "Pour compenser ce manque, elles ont développé des pièges pour capturer des insectes et assimiler leurs nutriments.",
+   "On les trouve donc surtout là où le sol est acide et gorgé d'eau, mais pas exclusivement dans de grands marécages tropicaux."
+  ],
+  "ex": "La dionée attrape-mouche, l'une des espèces les plus connues, pousse naturellement uniquement dans un rayon limité de zones humides et de savanes sablonneuses pauvres en Caroline du Nord et du Sud, aux États-Unis.",
+  "deep": "Ces plantes tirent l'essentiel de leur énergie de la photosynthèse, comme les plantes classiques. Le fait de digérer des insectes ne leur sert pas à se nourrir d'énergie, mais uniquement à récupérer des minéraux rares dans leur environnement.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Pourquoi les plantes carnivores capturent-elles des insectes ?",
+    "o": [
+     "Pour obtenir leur énergie principale à la place du soleil",
+     "Pour compenser la pauvreté du sol en nutriments minéraux",
+     "Pour se défendre contre les herbivores"
+    ],
+    "a": 1,
+    "w": "Elles font de la photosynthèse pour l'énergie, mais mangent des insectes pour pallier le manque de minéraux du sol."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Plante carnivore",
+    "https://fr.wikipedia.org/wiki/Plante_carnivore"
+   ]
+  ],
+  "created": "2027-01-01"
+ }
+]

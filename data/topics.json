@@ -2463,5 +2463,148 @@
    "nutrition",
    "biodiversité"
   ]
+ },
+ {
+  "id": "pourquoi-voix-enregistree-etrange",
+  "cat": "science",
+  "title": "Pourquoi ta voix enregistrée te semble-t-elle si bizarre ?",
+  "keywords": [
+   "voix",
+   "audition",
+   "conduction osseuse",
+   "acoustique",
+   "tympan"
+  ]
+ },
+ {
+  "id": "cables-sous-marins-internet-2",
+  "cat": "tech",
+  "title": "Par où voyage vraiment Internet ?",
+  "keywords": [
+   "internet",
+   "câble sous-marin",
+   "fibre optique",
+   "satellites",
+   "télécommunications"
+  ]
+ },
+ {
+  "id": "ingerence-humanitaire-responsabilite-proteger",
+  "cat": "geo",
+  "title": "Ingérence humanitaire : devoir de secours ou violation de souveraineté ?",
+  "keywords": [
+   "ingérence humanitaire",
+   "responsabilité de protéger",
+   "souveraineté",
+   "ONU",
+   "droit international"
+  ]
+ },
+ {
+  "id": "chauves-souris-aveugles",
+  "cat": "nature",
+  "title": "Les chauves-souris sont totalement aveugles",
+  "keywords": [
+   "chauve-souris",
+   "vue",
+   "écholocalisation",
+   "idée reçue",
+   "chiroptères"
+  ]
+ },
+ {
+  "id": "chefs-d-etat-et-astrologie",
+  "cat": "astro",
+  "title": "Des chefs d'État ont déjà fait appel à des astrologues",
+  "keywords": [
+   "astrologie",
+   "politique",
+   "Ronald Reagan",
+   "François Mitterrand",
+   "histoire"
+  ]
+ },
+ {
+  "id": "ceintures-de-chastete-moyen-age",
+  "cat": "histoire",
+  "title": "Les ceintures de chasteté étaient utilisées au Moyen Âge",
+  "keywords": [
+   "Moyen Âge",
+   "ceinture de chasteté",
+   "idées reçues",
+   "histoire",
+   "légende urbaine"
+  ]
+ },
+ {
+  "id": "revenu-universel-debat",
+  "cat": "economie",
+  "title": "Le revenu universel : sécurité indispensable ou utopie coûteuse ?",
+  "keywords": [
+   "revenu universel",
+   "économie",
+   "protection sociale",
+   "travail",
+   "politique publique"
+  ]
+ },
+ {
+  "id": "bolivie-marine-de-guerre",
+  "cat": "geographie",
+  "title": "Pourquoi la Bolivie a-t-elle une marine de guerre alors qu'elle n'a plus de mer ?",
+  "keywords": [
+   "Bolivie",
+   "marine",
+   "Pacifique",
+   "géographie",
+   "enclavement"
+  ]
+ },
+ {
+  "id": "oreille-bouchee-avion",
+  "cat": "sante",
+  "title": "Pourquoi avons-nous parfois l'impression d'avoir une oreille bouchée en avion ?",
+  "keywords": [
+   "avion",
+   "oreille bouchée",
+   "trompe d'Eustache",
+   "pression",
+   "tympan"
+  ]
+ },
+ {
+  "id": "signature-oeuvres-art",
+  "cat": "arts",
+  "title": "D'où vient l'usage de signer les œuvres d'art ?",
+  "keywords": [
+   "signature",
+   "art",
+   "artiste",
+   "peinture",
+   "histoire"
+  ]
+ },
+ {
+  "id": "aversion-perte-50e",
+  "cat": "philo",
+  "title": "Pourquoi perdre 50 € fait plus mal que gagner 50 € ne fait plaisir",
+  "keywords": [
+   "aversion à la perte",
+   "biais cognitif",
+   "psychologie économique",
+   "prise de décision"
+  ]
+ },
+ {
+  "id": "mythe-de-sisyphe-camus",
+  "cat": "philo",
+  "title": "Le mythe de Sisyphe : quelle leçon d'absurde ?",
+  "keywords": [
+   "mythe",
+   "Sisyphe",
+   "Camus",
+   "absurde",
+   "philosophie"
+  ]
  }
 ]

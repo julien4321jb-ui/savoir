@@ -1,5 +1,5 @@
 {
- "rev": "2027-01-01-209-ff57b2cd",
+ "rev": "2027-01-02-221-b0fde4ee",
  "files": [
   {
    "f": "2026-12-15.json",
@@ -90,6 +90,11 @@
    "f": "2027-01-01.json",
    "n": 4,
    "h": "7d5e4e83"
+  },
+  {
+   "f": "2027-01-02.json",
+   "n": 12,
+   "h": "f9a058e5"
   }
  ],
  "cards": [
@@ -1764,6 +1769,102 @@
    "title": "Les plantes carnivores vivent uniquement dans les zones marécageuses",
    "created": "2027-01-01",
    "file": "2027-01-01.json"
+  },
+  {
+   "id": "pourquoi-voix-enregistree-etrange",
+   "cat": "science",
+   "fmt": "lecon",
+   "title": "Pourquoi ta voix enregistrée te semble-t-elle si bizarre ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "cables-sous-marins-internet-2",
+   "cat": "tech",
+   "fmt": "chiffre",
+   "title": "Par où voyage vraiment Internet ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "ingerence-humanitaire-responsabilite-proteger",
+   "cat": "geo",
+   "fmt": "faits-positions-debats",
+   "title": "Ingérence humanitaire : devoir de secours ou violation de souveraineté ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "chauves-souris-aveugles",
+   "cat": "nature",
+   "fmt": "vrai-faux",
+   "title": "Les chauves-souris sont totalement aveugles",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "chefs-d-etat-et-astrologie",
+   "cat": "astro",
+   "fmt": "vrai-faux",
+   "title": "Des chefs d'État ont déjà fait appel à des astrologues",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "ceintures-de-chastete-moyen-age",
+   "cat": "histoire",
+   "fmt": "vrai-faux",
+   "title": "Les ceintures de chasteté étaient utilisées au Moyen Âge",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "revenu-universel-debat",
+   "cat": "economie",
+   "fmt": "faits-positions-debats",
+   "title": "Le revenu universel : sécurité indispensable ou utopie coûteuse ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "bolivie-marine-de-guerre",
+   "cat": "geographie",
+   "fmt": "lecon",
+   "title": "Pourquoi la Bolivie a-t-elle une marine de guerre alors qu'elle n'a plus de mer ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "oreille-bouchee-avion",
+   "cat": "sante",
+   "fmt": "lecon",
+   "title": "Pourquoi avons-nous parfois l'impression d'avoir une oreille bouchée en avion ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "signature-oeuvres-art",
+   "cat": "arts",
+   "fmt": "lecon",
+   "title": "D'où vient l'usage de signer les œuvres d'art ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "aversion-perte-50e",
+   "cat": "philo",
+   "fmt": "serie",
+   "title": "Pourquoi perdre 50 € fait plus mal que gagner 50 € ne fait plaisir",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
+  },
+  {
+   "id": "mythe-de-sisyphe-camus",
+   "cat": "philo",
+   "fmt": "lecon",
+   "title": "Le mythe de Sisyphe : quelle leçon d'absurde ?",
+   "created": "2027-01-02",
+   "file": "2027-01-02.json"
   }
  ]
 }

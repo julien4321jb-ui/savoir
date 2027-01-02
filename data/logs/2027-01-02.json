@@ -1,0 +1,351 @@
+{
+ "date": "2027-01-02",
+ "runs": [
+  {
+   "date": "2027-01-02",
+   "started": "2027-01-02T08:38:44.367Z",
+   "finished": "2027-01-02T09:03:13.506Z",
+   "dry": false,
+   "target": 13,
+   "generated": 13,
+   "validated": 12,
+   "rejected": 4,
+   "stopped": "Plus aucune IA disponible pour « review » (hors famille openai).",
+   "notes": [
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : The operation was aborted due to timeout — nouvel essai.",
+    "gemini:gemini-3.8-flash : surchargé, nouvel essai dans 40 s.",
+    "gemini:gemini-3.8-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.6-flash : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.6-flash : échec répété, passage au suivant.",
+    "gemini:gemini-3.5-flash-lite : surchargé, nouvel essai dans 20 s.",
+    "gemini:gemini-3.5-flash-lite : Expected ',' or ']' after array element in JSON at position 1627 (line 30 column 8) — nouvel essai.",
+    "gemini:gemini-3.5-flash-lite : échec répété, passage au suivant.",
+    "groq:qwen/qwen3.8-27b : quota épuisé, passage au suivant."
+   ],
+   "cards": [
+    {
+     "cat": "science",
+     "title": "Hibernation et hivernation : quelle est la différence ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Hibernation et hivernation : quelle différence ? »"
+    },
+    {
+     "cat": "science",
+     "title": "Pourquoi ta voix enregistrée te semble-t-elle si bizarre ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Conduction_osseuse",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "pourquoi-voix-enregistree-etrange"
+    },
+    {
+     "cat": "tech",
+     "title": "Par où voyage vraiment Internet ?",
+     "fmt": "chiffre",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://www.itu.int",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/C%C3%A2ble_sous-marin",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "cables-sous-marins-internet-2"
+    },
+    {
+     "cat": "geo",
+     "title": "Ingérence humanitaire : devoir de secours ou violation de souveraineté ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.8-flash",
+     "links": [
+      {
+       "url": "https://www.un.org/fr/genocideprevention/about-responsibility-to-protect.shtml",
+       "ok": false,
+       "why": "HTTP 403"
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Responsabilit%C3%A9_de_prot%C3%A9ger",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "ingerence-humanitaire-responsabilite-proteger"
+    },
+    {
+     "cat": "nature",
+     "title": "Pourquoi l'eau de mer est-elle salée ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Pourquoi l'eau de mer est-elle salée ? »"
+    },
+    {
+     "cat": "nature",
+     "title": "Venin ou poison : quelle différence ?",
+     "status": "rejetée",
+     "step": "sujet",
+     "reason": "trop proche de « Venimeux ou vénéneux : quelle est la différence ? »"
+    },
+    {
+     "cat": "nature",
+     "title": "Les chauves-souris sont totalement aveugles",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Chiroptera",
+       "ok": true
+      },
+      {
+       "url": "https://www.mnhn.fr",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "chauves-souris-aveugles"
+    },
+    {
+     "cat": "astro",
+     "title": "Des chefs d'État ont déjà fait appel à des astrologues",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Ronald_Reagan",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Teissier",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "corriger",
+      "problems": [
+       "Le sujet de la prétendue relation entre François Mitterrand et l'astrologue Élizabeth Teissier est controversé et présenté comme un fait sans mention des positions opposées.",
+       "Absence du format « faits-positions-debats » requis pour les sujets controversés (géopolitique, société)."
+      ]
+     },
+     "corrected": true,
+     "id": "chefs-d-etat-et-astrologie",
+     "minorLeft": true
+    },
+    {
+     "cat": "histoire",
+     "title": "Les ceintures de chasteté étaient utilisées au Moyen Âge",
+     "fmt": "vrai-faux",
+     "status": "validée",
+     "generator": "gemini:gemini-3.6-flash",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Ceinture_de_chastet%C3%A9",
+       "ok": true
+      },
+      {
+       "url": "https://www.britishmuseum.org/collection/object/H_1856-0627-1",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "ceintures-de-chastete-moyen-age"
+    },
+    {
+     "cat": "economie",
+     "title": "Le revenu universel : sécurité indispensable ou utopie coûteuse ?",
+     "fmt": "faits-positions-debats",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/",
+       "ok": true
+      },
+      {
+       "url": "https://www.un.org/",
+       "ok": false,
+       "why": "HTTP 403"
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "corrected": true,
+     "id": "revenu-universel-debat"
+    },
+    {
+     "cat": "geographie",
+     "title": "Pourquoi la Bolivie a-t-elle une marine de guerre alors qu'elle n'a plus de mer ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "bolivie-marine-de-guerre"
+    },
+    {
+     "cat": "sante",
+     "title": "Pourquoi avons-nous parfois l'impression d'avoir une oreille bouchée en avion ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.msdmanuals.com/",
+       "ok": true
+      },
+      {
+       "url": "https://fr.wikipedia.org/wiki/Trompe_d%27Eustache",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "oreille-bouchee-avion"
+    },
+    {
+     "cat": "arts",
+     "title": "D'où vient l'usage de signer les œuvres d'art ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "gemini:gemini-3.5-flash-lite",
+     "links": [
+      {
+       "url": "https://www.universalis.fr/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:openai/gpt-oss-120b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "signature-oeuvres-art"
+    },
+    {
+     "cat": "philo",
+     "title": "Pourquoi perdre 50 € fait plus mal que gagner 50 € ne fait plaisir",
+     "fmt": "serie",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Aversion_%C3%A0_la_perte",
+       "ok": true
+      },
+      {
+       "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "aversion-perte-50e"
+    },
+    {
+     "cat": "philo",
+     "title": "Le mythe de Sisyphe : quelle leçon d'absurde ?",
+     "fmt": "lecon",
+     "status": "validée",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://fr.wikipedia.org/wiki/Le_Myth%C3%A8de_Sisyphe",
+       "ok": false,
+       "why": "HTTP 404"
+      },
+      {
+       "url": "https://plato.stanford.edu/entries/camus/",
+       "ok": true
+      }
+     ],
+     "reviewer": "groq:qwen/qwen3.8-27b",
+     "review": {
+      "verdict": "ok",
+      "problems": []
+     },
+     "id": "mythe-de-sisyphe-camus"
+    },
+    {
+     "cat": "langues",
+     "title": "Le calque lexical et grammatical : comment les langues se copient mutuellement",
+     "fmt": "lecon",
+     "status": "rejetée",
+     "reason": "interrompue (plus aucune IA disponible)",
+     "generator": "groq:openai/gpt-oss-120b",
+     "links": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Calque_(linguistics)",
+       "ok": true
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Loan_translation",
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "calls": 65,
+   "failedCalls": 11
+  }
+ ]
+}

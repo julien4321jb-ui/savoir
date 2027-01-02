@@ -1,0 +1,602 @@
+[
+ {
+  "id": "pourquoi-voix-enregistree-etrange",
+  "cat": "science",
+  "fmt": "lecon",
+  "title": "Pourquoi ta voix enregistrée te semble-t-elle si bizarre ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "voix",
+   "audition",
+   "conduction osseuse",
+   "acoustique",
+   "tympan"
+  ],
+  "hook": "Quand tu réécoutes un message vocal, tu as sans doute l'impression d'entendre un parfait inconnu avec une voix plus aiguë.",
+  "core": [
+   "Lorsque tu parles, le son de ta voix parvient à tes oreilles par deux voies différentes en même temps.",
+   "D'abord, les ondes sonores sortent de ta bouche et voyagent dans l'air jusqu'à tes tympans : c'est la conduction aérienne.",
+   "En parallèle, les vibrations de tes cordes vocales se propagent directement à travers les os de ton crâne jusqu'à ton oreille interne : c'est la conduction osseuse.",
+   "Les os du crâne conduisent très bien les basses fréquences, ce qui donne à ta voix une tonalité plus grave, plus pleine et plus enveloppante dans ta tête.",
+   "Un micro, lui, ne capte que la voie aérienne : privé de ces basses résonnantes, l'enregistrement te paraît soudainement aigu et étranger."
+  ],
+  "ex": "Pour ressentir la conduction osseuse, bouche-toi les oreilles et parle à voix haute : le son t'apparaît encore plus grave et étouffé, car tu supprimes totalement l'air extérieur.",
+  "deep": "La gêne ressentie est psychologique : ton cerveau est habitué à une version interne de ta voix depuis l'enfance. Découvrir sa version extérieure, bien que plus fidèle à ce qu'entendent les autres, brise cette familiarité.",
+  "quiz": [
+   {
+    "q": "Quelle voie de transmission donne à ta voix sa tonalité plus grave quand tu parles ?",
+    "o": [
+     "La conduction osseuse",
+     "La conduction aérienne",
+     "La circulation sanguine"
+    ],
+    "a": 0,
+    "w": "Les os du crâne font résonner davantage les basses fréquences jusqu'à ton oreille interne."
+   },
+   {
+    "q": "Que capte réellement un microphone quand tu parles ?",
+    "o": [
+     "La conduction osseuse uniquement",
+     "La conduction aérienne uniquement",
+     "Un mélange égal des deux conductions"
+    ],
+    "a": 1,
+    "w": "Le micro ne reçoit que les vibrations transmises par l'air, sans le filtre osseux de ton crâne."
+   }
+  ],
+  "src": [
+   [
+    "Ostéophonie — Wikipédia",
+    "https://fr.wikipedia.org/wiki/Conduction_osseuse"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "cables-sous-marins-internet-2",
+  "cat": "tech",
+  "fmt": "chiffre",
+  "title": "Par où voyage vraiment Internet ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "internet",
+   "câble sous-marin",
+   "fibre optique",
+   "satellites",
+   "télécommunications"
+  ],
+  "hook": "C'est la part écrasante des communications intercontinentales acheminée par des câbles sous-marins, selon les données de l'Union internationale des télécommunications (UIT/ITU).",
+  "core": [
+   "Contrairement à l'expression populaire d'un réseau « dans le cloud » ou passant par l'espace, Internet repose sur une infrastructure physique très concrète.",
+   "Des centaines de câbles de fibre optique serpentent au fond des mers et des océans pour relier les continents entre eux.",
+   "Ce réseau filaire est privilégié car la fibre optique permet un débit beaucoup plus élevé et une latence bien plus faible que les liaisons satellites.",
+   "Les constellations de satellites jouent un rôle complémentaire utile, mais servent surtout à désenclaver les régions isolées ou à équiper les avions et les navires."
+  ],
+  "ex": "Le câble transatlantique Dunant, déployé entre les États-Unis et la France, peut transférer l'équivalent de plusieurs dizaines de millions de vidéos en haute définition simultanément.",
+  "deep": "En haute mer, ces câbles ne sont pas plus épais qu'un tuyau d'arrosage classique (environ 2 à 3 centimètres de diamètre). Leurs principaux ennemis ne sont pas les requins, mais les ancres de navires et les chaluts de pêche, qui causent la majorité des pannes.",
+  "big": "99 %",
+  "guess": {
+   "q": "Quelle part du trafic Internet intercontinental transite au fond des océans plutôt que par satellite ?",
+   "o": [
+    "Environ 30 %",
+    "Environ 65 %",
+    "Environ 99 %"
+   ],
+   "a": 2
+  },
+  "quiz": [
+   {
+    "q": "Pourquoi privilégie-t-on les câbles sous-marins face aux satellites ?",
+    "o": [
+     "Ils sont plus faciles à réparer en cas d'incident",
+     "Ils offrent un débit bien plus massif et un temps de trajet plus court",
+     "Les satellites ne peuvent pas transmettre de données numériques"
+    ],
+    "a": 1,
+    "w": "La fibre optique offre une bande passante gigantesque et un temps de réponse (latence) bien plus court qu'un aller-retour vers un satellite en orbite."
+   }
+  ],
+  "src": [
+   [
+    "ITU – Global Communications – Submarine Cable Statistics (2020)",
+    "https://www.itu.int"
+   ],
+   [
+    "Wikipédia – Câble sous-marin",
+    "https://fr.wikipedia.org/wiki/C%C3%A2ble_sous-marin"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "ingerence-humanitaire-responsabilite-proteger",
+  "cat": "geo",
+  "fmt": "faits-positions-debats",
+  "title": "Ingérence humanitaire : devoir de secours ou violation de souveraineté ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "ingérence humanitaire",
+   "responsabilité de protéger",
+   "souveraineté",
+   "ONU",
+   "droit international"
+  ],
+  "hook": "Un État ou une coalition a-t-il le droit d'intervenir militairement sur le sol d'un pays souverain pour secourir des populations civiles en détresse ?",
+  "facts": [
+   "L'article 2, paragraphe 7, de la Charte des Nations unies établit le principe de non-ingérence dans les affaires intérieures des États souverains.",
+   "Face aux massacres des années 1990 (notamment au Rwanda et en Bosnie), les États membres de l'ONU ont adopté le principe de la « responsabilité de protéger » (R2P) lors du Sommet mondial de 2005.",
+   "Ce principe s'applique à quatre crimes précis : le génocide, les crimes de guerre, le nettoyage ethnique et les crimes contre l'humanité.",
+   "Une intervention coercitive armée au titre de la responsabilité de protéger nécessite obligatoirement un mandat du Conseil de sécurité des Nations unies."
+  ],
+  "who": [
+   [
+    "Partisans de la responsabilité de protéger (plusieurs démocraties occidentales et ONG humanitaires)",
+    "La souveraineté n'est pas un bouclier permettant à un dirigeant de massacrer son peuple : c'est une responsabilité. Si un État faillit à protéger ses citoyens, la communauté internationale a le devoir moral d'intervenir pour empêcher des atrocités de masse."
+   ],
+   [
+    "Défenseurs stricts de la souveraineté (notamment la Chine, la Russie et plusieurs pays du Sud global)",
+    "Le droit international repose sur l'égalité souveraine des États. L'ingérence humanitaire est souvent dénoncée comme un prétexte géopolitique utilisé de manière sélective pour renverser des régimes défavorables (comme lors de la crise en Libye en 2011)."
+   ]
+  ],
+  "debate": [
+   "L'intervention militaire sans feu vert du Conseil de sécurité peut-elle être légitime lorsqu'un veto bloque l'action face à une crise humanitaire aiguë ?",
+   "Le recours à la force armée pour des motifs humanitaires améliore-t-il la sécurité des civils ou aggrave-t-il l'instabilité régionale sur le long terme ?",
+   "Comment éviter une application à deux vitesses, où les interventions ne viseraient que les États faibles ou isolés diplomatiquement ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel organe international doit obligatoirement autoriser l'usage de la force militaire dans le cadre de la responsabilité de protéger ?",
+    "o": [
+     "L'Assemblée générale de l'ONU",
+     "Le Conseil de sécurité des Nations unies",
+     "La Cour pénale internationale"
+    ],
+    "a": 1,
+    "w": "Seul le Conseil de sécurité des Nations unies dispose du pouvoir juridique de voter une résolution autorisant le recours à la force."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia - Responsabilité de protéger",
+    "https://fr.wikipedia.org/wiki/Responsabilit%C3%A9_de_prot%C3%A9ger"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "chauves-souris-aveugles",
+  "cat": "nature",
+  "fmt": "vrai-faux",
+  "title": "Les chauves-souris sont totalement aveugles",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "chauve-souris",
+   "vue",
+   "écholocalisation",
+   "idée reçue",
+   "chiroptères"
+  ],
+  "hook": "L'expression « aveugle comme une chauve-souris » laisse penser que ces animaux nocturnes sont totalement privés de vision. En réalité, aucune espèce connue n'est aveugle.",
+  "core": [
+   "Toutes les chauves-souris possèdent des yeux, mais l'importance de la vision varie selon les espèces.",
+   "Les petites chauves-souris nocturnes s'appuient principalement sur l'écholocalisation (un sonar à ultrasons) pour capturer des insectes, tout en conservant une vue utile pour la navigation globale.",
+   "Les grandes chauves-souris frugivores dépendent en revanche essentiellement d'une vision adaptée à la faible luminosité et de leur odorat."
+  ],
+  "ex": "La roussette d'Égypte possède une vue nocturne efficace pour s'orienter et trouver des fruits. De plus, contrairement à la majorité des roussettes, elle utilise aussi une forme d'écholocalisation spécifique en produisant des cliquetis avec sa langue.",
+  "deep": "Chez les espèces dotées d'un sonar ultrasensible, la vue reste complémentaire : elle permet de repérer l'horizon ou de s'orienter à la tombée du jour, là où l'écholocalisation ne porte qu'à quelques mètres.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "Quelle affirmation décrivant la vision des chauves-souris est exacte ?",
+    "o": [
+     "Elles sont toutes totalement aveugles",
+     "Toutes ont des yeux, mais le rôle de la vue varie selon l'espèce",
+     "Seules les plus petites espèces ont des yeux fonctionnels"
+    ],
+    "a": 1,
+    "w": "Toutes les chauves-souris possèdent des yeux fonctionnels, qu'elles combinent à des degrés divers avec l'odorat ou l'écholocalisation."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Chiroptera",
+    "https://fr.wikipedia.org/wiki/Chiroptera"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "chefs-d-etat-et-astrologie",
+  "cat": "astro",
+  "fmt": "vrai-faux",
+  "title": "Des chefs d'État ont déjà fait appel à des astrologues",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "astrologie",
+   "politique",
+   "Ronald Reagan",
+   "François Mitterrand",
+   "histoire"
+  ],
+  "hook": "On imagine souvent les grandes décisions politiques guidées uniquement par la diplomatie et la raison, mais certains dirigeants modernes ont consulté des astrologues pendant leur mandat.",
+  "core": [
+   "Tout au long de l'histoire, mais aussi à l'époque contemporaine, des chefs d'État ont eu recours à des conseils astrologiques pour planifier leurs agendas ou éclairer leur réflexion.",
+   "Aux États-Unis, après la tentative d'assassinat de 1981, la Première dame Nancy Reagan consultait régulièrement l'astrologue Joan Quigley pour établir le calendrier officiel du président Ronald Reagan.",
+   "En France, le président François Mitterrand a entretenu des échanges réguliers avec l'astrologue Élizabeth Teissier au début des années 1990, notamment durant la guerre du Golfe.",
+   "Bien que l'astrologie ne soit pas validée scientifiquement, ces dirigeants utilisaient parfois ces consultations comme un soutien psychologique ou un éclairage complémentaire face à la pression du pouvoir."
+  ],
+  "ex": "L'astrologue Joan Quigley fixait par exemple les horaires exacts des décollages d'Air Force One ou les dates jugées favorables pour signer des traités de désarmement avec l'URSS.",
+  "deep": "La révélation de ces pratiques dans des mémoires ou des enquêtes journalistiques a souvent suscité de vives controverses publiques, soulevant la question de la place des croyances personnelles au sommet de l'État.",
+  "verdict": "VRAI",
+  "quiz": [
+   {
+    "q": "Pourquoi la Maison-Blanche a-t-elle commencé à consulter régulièrement une astrologue sous la présidence Reagan ?",
+    "o": [
+     "Pour prédire les résultats des élections sénatoriales",
+     "À la suite de la tentative d'assassinat contre le président en 1981",
+     "Pour décider du budget de la recherche spatiale"
+    ],
+    "a": 1,
+    "w": "Après l'attentat de 1981, Nancy Reagan a sollicité l'astrologue Joan Quigley afin d'éviter les périodes jugées astrologiquement défavorables pour le président."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Ronald Reagan",
+    "https://fr.wikipedia.org/wiki/Ronald_Reagan"
+   ],
+   [
+    "Wikipédia — Élisabeth Teissier",
+    "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Teissier"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "ceintures-de-chastete-moyen-age",
+  "cat": "histoire",
+  "fmt": "vrai-faux",
+  "title": "Les ceintures de chasteté étaient utilisées au Moyen Âge",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Moyen Âge",
+   "ceinture de chasteté",
+   "idées reçues",
+   "histoire",
+   "légende urbaine"
+  ],
+  "hook": "L'image du chevalier fermant la ceinture de chasteté de son épouse avant de partir en croisade est très répandue. Pourtant, l'histoire montre qu'il s'agit d'une idée reçue.",
+  "core": [
+   "Aucun texte médiéval ni aucune fouille archéologique n'attestent l'usage de ceintures de chasteté au Moyen Âge.",
+   "D'un point de vue médical et anatomique, le port prolongé d'un tel dispositif en fer aurait provoqué des infections et des blessures rapidement mortelles.",
+   "La grande majorité des objets présentés autrefois dans les musées comme des « ceintures de chasteté médiévales » ont en réalité été fabriqués au XIXe siècle."
+  ],
+  "ex": "En 2002, le British Museum a retiré de ses galeries sa célèbre « ceinture de chasteté » après avoir confirmé qu'il s'agissait d'une fabrication trompeuse datant du XIXe siècle.",
+  "deep": "La plus ancienne représentation connue figure dans le manuscrit militaire « Bellifortis » rédigé en 1405 par Konrad Kyeser, mais l'auteur la présente sous la forme d'un dessin satirique et irréaliste, à prendre au second degré.",
+  "verdict": "FAUX",
+  "quiz": [
+   {
+    "q": "À quelle époque la majorité des faux objets exposés dans les musées ont-ils été fabriqués ?",
+    "o": [
+     "Au XIe siècle, durant la première croisade",
+     "Au XIVe siècle, pendant la peste noire",
+     "Au XIXe siècle, à l'époque romantique"
+    ],
+    "a": 2,
+    "w": "La fascination du XIXe siècle pour un Moyen Âge fantasque a poussé de nombreux faussaires à créer ces objets de toutes pièces."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Ceinture de chasteté",
+    "https://fr.wikipedia.org/wiki/Ceinture_de_chastet%C3%A9"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "revenu-universel-debat",
+  "cat": "economie",
+  "fmt": "faits-positions-debats",
+  "title": "Le revenu universel : sécurité indispensable ou utopie coûteuse ?",
+  "min": 3,
+  "level": "intermediaire",
+  "keywords": [
+   "revenu universel",
+   "économie",
+   "protection sociale",
+   "travail",
+   "politique publique"
+  ],
+  "hook": "Et si chaque citoyen recevait une somme d'argent fixe tous les mois accordée par l'État, sans condition de ressources ni obligation de travailler ?",
+  "facts": [
+   "Le revenu de base universel est un versement inconditionnel attribué à chaque individu, de façon régulière, du début à la fin de sa vie, indépendamment de ses autres revenus.",
+   "Plusieurs expérimentations ont été menées à travers le monde, notamment en Finlande entre 2017 et 2018 auprès de 2 000 demandeurs d'emploi, ou dans des villes comme Stockton en Californie.",
+   "Les résultats des expérimentations pilotes montrent généralement une amélioration du bien-être et de la santé mentale des participants, sans réduction massive de leur participation au marché du travail."
+  ],
+  "who": [
+   [
+    "Partisans (économistes progressistes et défenseurs du projet)",
+    "Ils affirment que le revenu universel éradiquerait la grande pauvreté, simplifierait la bureaucratie des aides sociales et donnerait une liberté de choix face aux mutations technologiques du travail."
+   ],
+   [
+    "Opposants (économistes libéraux et orthodoxes budgétaires)",
+    "Ils soulignent qu'un versement généralisé représenterait un coût budgétaire très élevé nécessitant des hausses d'impôts importantes, tout en risquant d'affaiblir l'incitation à l'emploi et le financement de la solidarité ciblée."
+   ]
+  ],
+  "debate": [
+   "Faut-il verser un montant égal à tous les citoyens ou réserver les aides financières publiques aux plus modestes ?",
+   "Le financement doit-il passer par une réorganisation complète du système d'imposition et de la protection sociale existante ?"
+  ],
+  "quiz": [
+   {
+    "q": "Quel a été l'un des principaux enseignements de l'expérimentation du revenu de base en Finlande (2017-2018) ?",
+    "o": [
+     "Une chute brutale du taux d'emploi chez les bénéficiaires",
+     "Une amélioration du bien-être général sans baisse de l'emploi",
+     "Une hausse incontrôlée de l'inflation nationale"
+    ],
+    "a": 1,
+    "w": "L'étude officielle a conclu que les bénéficiaires ont ressenti un meilleur bien-être et moins de stress, tout en travaillant autant que le groupe témoin."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis",
+    "https://www.universalis.fr/"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "bolivie-marine-de-guerre",
+  "cat": "geographie",
+  "fmt": "lecon",
+  "title": "Pourquoi la Bolivie a-t-elle une marine de guerre alors qu'elle n'a plus de mer ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "Bolivie",
+   "marine",
+   "Pacifique",
+   "géographie",
+   "enclavement"
+  ],
+  "hook": "La Bolivie est un pays enclavé d'Amérique du Sud, sans aucun accès direct à l'océan. Pourtant, elle possède une marine de guerre officielle ! Comment est-ce possible ?",
+  "core": [
+   "Jusqu'à la guerre du Pacifique (1879-1884), la Bolivie disposait d'un littoral sur l'océan Pacifique.",
+   "À la suite de sa défaite face au Chili, elle a perdu sa province côtière et est devenue un pays enclavé.",
+   "Malgré cette perte territoriale, la Bolivie a maintenu une force navale pour patrouiller sur ses lacs intérieurs, comme le lac Titicaca, et sur ses fleuves navigables."
+  ],
+  "ex": "Les marins boliviens s'entraînent et opèrent sur le lac Titicaca (partagé avec le Pérou) ainsi que sur les rivières du bassin amazonien.",
+  "deep": "La marine bolivienne célèbre chaque année la « Journée de la Mer » pour réaffirmer son espoir historique de retrouver un jour un accès souverain à l'océan Pacifique.",
+  "quiz": [
+   {
+    "q": "Où la marine bolivienne opère-t-elle principalement ?",
+    "o": [
+     "Sur l'océan Atlantique",
+     "Sur les lacs et rivières intérieurs du pays",
+     "En Méditerranée"
+    ],
+    "a": 1,
+    "w": "N'ayant plus de littoral, la marine bolivienne patrouille sur les lacs (comme le Titicaca) et les fleuves."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia — Accueil",
+    "https://fr.wikipedia.org/"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "oreille-bouchee-avion",
+  "cat": "sante",
+  "fmt": "lecon",
+  "title": "Pourquoi avons-nous parfois l'impression d'avoir une oreille bouchée en avion ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "avion",
+   "oreille bouchée",
+   "trompe d'Eustache",
+   "pression",
+   "tympan"
+  ],
+  "hook": "Pendant le décollage ou l'atterrissage, cette sensation désagréable d'oreille bouchée s'installe soudainement. Comment l'expliquer ?",
+  "core": [
+   "À l'intérieur de notre tête, un petit canal appelé la trompe d'Eustache relie l'arrière du nez à l'oreille moyenne.",
+   "Son rôle principal est d'égaliser la pression de l'air de chaque côté du tympan.",
+   "Lorsque l'avion monte ou descend rapidement, la pression de l'air extérieur change à toute vitesse, tandis que l'air piégé derrière le tympan met du temps à s'ajuster."
+  ],
+  "ex": "En altitude, la pression extérieure diminue rapidement. L'air à l'intérieur de ton oreille pousse alors le tympan vers l'extérieur, provoquant cette sensation d'inconfort ou de blocage.",
+  "deep": "Pour aider la trompe d'Eustache à s'ouvrir et à rééquilibrer la pression, il suffit souvent de stimuler la déglutition en avalant sa salive, en mâchant un chewing-gum ou en bâillant.",
+  "quiz": [
+   {
+    "q": "Quel organe permet normalement d'égaliser la pression de l'air dans l'oreille ?",
+    "o": [
+     "La cochlée",
+     "La trompe d'Eustache",
+     "Le canal semicirculaire"
+    ],
+    "a": 1,
+    "w": "La trompe d'Eustache relie l'oreille moyenne au pharynx pour équilibrer la pression de part et d'autre du tympan."
+   }
+  ],
+  "src": [
+   [
+    "Manuel MSD — Barotraumatisme de l'oreille",
+    "https://www.msdmanuals.com/"
+   ],
+   [
+    "Trompe d'Eustache - Wikipédia",
+    "https://fr.wikipedia.org/wiki/Trompe_d%27Eustache"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "signature-oeuvres-art",
+  "cat": "arts",
+  "fmt": "lecon",
+  "title": "D'où vient l'usage de signer les œuvres d'art ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "signature",
+   "art",
+   "artiste",
+   "peinture",
+   "histoire"
+  ],
+  "hook": "As-tu remarqué que les peintres et sculpteurs signent presque toujours leurs créations, souvent dans un coin de la toile ?",
+  "core": [
+   "Pendant longtemps, au Moyen Âge, les objets d'art étaient réalisés par des artisans anonymes regroupés en corporations, où l'œuvre collective primait sur l'individu.",
+   "La coutume de signer a réellement pris de l'ampleur à la Renaissance, une période où l'artiste a commencé à être reconnu comme un créateur à part entière et non plus seulement comme un exécutant.",
+   "La signature est alors devenue à la fois une marque de fierté personnelle, un moyen de revendiquer la paternité de l'œuvre et une garantie d'authenticité pour les acheteurs."
+  ],
+  "ex": "Albrecht Dürer, un artiste allemand du tournant des XVe et XVIe siècles, a systématisé l'utilisation d'un monogramme distinctif (« AD ») pour identifier ses peintures et ses gravures.",
+  "deep": "Aujourd'hui, la signature a aussi une valeur marchande et juridique importante sur le marché de l'art, car elle certifie l'origine de l'œuvre et influence sa cote.",
+  "quiz": [
+   {
+    "q": "À quelle période la signature des œuvres d'art s'est-elle réellement développée ?",
+    "o": [
+     "Durant la Renaissance",
+     "Pendant la Préhistoire",
+     "Au XIXe siècle uniquement"
+    ],
+    "a": 0,
+    "w": "C'est à la Renaissance que l'artiste gagne un statut de créateur reconnu, ce qui le pousse à signer ses œuvres."
+   },
+   {
+    "q": "Quel rôle principal joue la signature sur une œuvre d'art ?",
+    "o": [
+     "Elle sert uniquement à cacher un défaut",
+     "Elle certifie l'authenticité et l'auteur de l'œuvre",
+     "Elle indique la date exacte de fabrication du cadre"
+    ],
+    "a": 1,
+    "w": "La signature sert à revendiquer la création de l'œuvre et à garantir son origine aux acquéreurs."
+   }
+  ],
+  "src": [
+   [
+    "Encyclopædia Universalis",
+    "https://www.universalis.fr/"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "aversion-perte-50e",
+  "cat": "philo",
+  "fmt": "serie",
+  "title": "Pourquoi perdre 50 € fait plus mal que gagner 50 € ne fait plaisir",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "aversion à la perte",
+   "biais cognitif",
+   "psychologie économique",
+   "prise de décision"
+  ],
+  "hook": "Saviez‑vous que ton cerveau réagit plus fortement à une perte de 50 € qu’à un gain équivalent ?",
+  "core": [
+   "L’aversion à la perte désigne la tendance à ressentir la douleur d’une perte plus intensément que le plaisir d’un gain de même valeur.",
+   "Cette asymétrie a été mise en évidence par les expériences de Kahneman et Tversky, où les participants refusaient un pari gagnant 50 € pour éviter une perte de 50 € similaire.",
+   "Certains chercheurs, comme les économistes comportementaux récents, estiment que l’effet varie selon le contexte, le revenu ou la culture, et ne serait pas toujours de 2 : 1 comme le suggère le modèle original.",
+   "Comprendre que cette réaction est partielle et débattue aide à mieux gérer ses décisions financières et émotionnelles."
+  ],
+  "ex": "Si tu perds 50 € sur un ticket de loterie, tu te sens frustré ; en revanche, gagner 50 € dans le même jeu te procure souvent moins d’excitation.",
+  "deep": "Le débat porte sur l’amplitude exacte de l’aversion : certaines études récentes trouvent une asymétrie plus faible, voire inexistante, selon les populations étudiées.",
+  "series": {
+   "id": "pieges-de-ton-cerveau",
+   "name": "Les pièges de ton cerveau",
+   "ep": 4,
+   "total": 5
+  },
+  "quiz": [
+   {
+    "q": "Comment s’appelle le phénomène qui rend la perte plus douloureuse que le gain équivalent ?",
+    "o": [
+     "Biais de confirmation",
+     "Aversion à la perte",
+     "Effet d’ancrage"
+    ],
+    "a": 1,
+    "w": "L’aversion à la perte décrit cette asymétrie entre perte et gain."
+   },
+   {
+    "q": "Quel point les chercheurs contestent le plus concernant l’aversion à la perte ?",
+    "o": [
+     "Son existence même",
+     "Son intensité exacte selon les contextes",
+     "Sa présence uniquement chez les enfants"
+    ],
+    "a": 1,
+    "w": "Les débats portent surtout sur l’amplitude de l’effet, qui varie selon les études."
+   }
+  ],
+  "src": [
+   [
+    "Wikipédia – Aversion à la perte",
+    "https://fr.wikipedia.org/wiki/Aversion_%C3%A0_la_perte"
+   ],
+   [
+    "Nobel Prize – Daniel Kahneman",
+    "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/"
+   ]
+  ],
+  "created": "2027-01-02"
+ },
+ {
+  "id": "mythe-de-sisyphe-camus",
+  "cat": "philo",
+  "fmt": "lecon",
+  "title": "Le mythe de Sisyphe : quelle leçon d'absurde ?",
+  "min": 2,
+  "level": "debutant",
+  "keywords": [
+   "mythe",
+   "Sisyphe",
+   "Camus",
+   "absurde",
+   "philosophie"
+  ],
+  "hook": "Pourquoi un roi puni à pousser éternellement un rocher peut-il nous parler du sens de la vie ?",
+  "core": [
+   "Camus décrit le mythe de Sisyphe comme la métaphore de l'homme confronté à l'absurde, c’est‑à‑dire à la quête de sens face à un univers indifférent.",
+   "Le travail sans fin de Sisyphe montre que la vie n’offre aucun but ultime préétabli.",
+   "En reconnaissant l'absurde, l'homme peut choisir de vivre pleinement et même de se sentir heureux.",
+   "Camus invite à imaginer Sisyphe « heureux » lorsqu’il accepte son sort et trouve sa propre liberté dans l’action répétée."
+  ],
+  "ex": "Imagine que chaque matin tu dois refaire le même trajet sans jamais arriver à destination ; en acceptant ce fait, tu décides de profiter du paysage et de la marche elle‑même, comme Sisyphe pourrait le faire en souriant en poussant le rocher.",
+  "deep": "Le bonheur de Sisyphe ne vient pas du rocher, mais de la révolte consciente : il crée son propre sens en embrassant l'absurde plutôt qu'en cherchant une justification extérieure.",
+  "quiz": [
+   {
+    "q": "Selon Camus, que signifie être « heureux » pour Sisyphe ?",
+    "o": [
+     "Il trouve un sens caché dans le rocher",
+     "Il accepte l'absurde et crée son propre sens",
+     "Il obtient finalement la victoire sur le rocher"
+    ],
+    "a": 1,
+    "w": "Camus soutient que le bonheur naît de l'acceptation de l'absurde et de la liberté de donner un sens personnel à l'action répétée."
+   }
+  ],
+  "src": [
+   [
+    "Albert Camus – Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/camus/"
+   ]
+  ],
+  "created": "2027-01-02"
+ }
+]
